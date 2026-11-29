@@ -1,0 +1,202 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_9402",
+ "title": "Progetto per la realizzazione di una centrale eolica offshore denominata \"Montalto di Castro 2\" della potenza di 510 MW e opere di connessione a terra, da realizzarsi in provincia di Viterbo",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9402",
+ "source": "mase",
+ "updated": "2026-11-29",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "510 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9402",
+    "excerpt": "510 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "34",
+   "status": "da documenti",
+   "sub": "15,00 MW ciascuno · altezza mozzo 150 m · diametro rotore 236 m · Valore prevalente negli elaborati; altri valori: 3 (3), 4 (2), 25 (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/766763",
+    "page": 5,
+    "document": "Parere della Capitaneria di porto di Civitavecchia in data 06/02/2023",
+    "excerpt": "impianto denominato Montalto 2 proposto dalla Società Regolo Rinnovabili che prevede l’installazione di 34 turbine eoliche; IV."
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/766763",
+    "page": 1,
+    "document": "Parere della Capitaneria di porto di Civitavecchia in data 06/02/2023",
+    "excerpt": "progetto di una centrale eolica offshore denominata “Montalto di Castro"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Lazio",
+  "provincia": "VT",
+  "comuni": [
+   "Montalto Di Castro"
+  ],
+  "coordinate": {
+   "lat": 42.06,
+   "lon": 11.31,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (3 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/749994",
+    "page": 64,
+    "document": "Relazione_Tecnica_Generale",
+    "excerpt": "una serie temporale, estratta su base trioraria, relativa al periodo 2015 – 2020, in corrispondenza del punto di coordinate Lat 42.06 °N Lon 11.31 °E posto all’interno del sito di progetto. I risultati dell’analisi mostr"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=42.06000,11.31000",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": {
+   "lat": 42.14732,
+   "lon": 11.55346,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/749996",
+    "page": 11,
+    "document": "Relazione_Elettrica",
+    "excerpt": "11°20'56.73\"E 42° 8'50.36\"N GIUNZIONE CAVO MARINO - TERRESTRE"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=42.14732,11.55346"
+  },
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Regolo Rinnovabili S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "regolorinnovabili@legalmail.it",
+     "occurrences": 434,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/773060",
+      "page": 10,
+      "document": "Contributi del Comune di Contributo del Comune di Montalto di Castro in data 17/02/2023",
+      "excerpt": "➢ Regolo Rinnovabili S.r.l. regolorinnovabili@legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9402"
+   }
+  },
+  {
+   "name": "Ing. Paolo Pierangeli",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/750000",
+    "page": 1,
+    "document": "Inquadramento_Su_Ortofoto",
+    "excerpt": "Progettista : Ing. Paolo Pierangeli"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 44,
+  "pagine": 542,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Regolo Rinnovabili S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 510.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "MONTALTO DI CASTRO, MONTALTO, VITERBO",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "VT",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Lazio",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Recapiti",
+   "reason": "111 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
