@@ -1,0 +1,534 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_11245",
+ "title": "Progetto di un impianto eolico denominato \"Med Wind Tramontana\" (lotto Nord) con potenza pari a 698,25 MW e delle relative opere di connessione alla RTN da realizzare nel Canale di Sicilia, nelle Province di Trapani e Palermo.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11245",
+ "source": "mase",
+ "updated": "2026-11-29",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "698,25 MW",
+   "sub": "Suddivisa in 4 lotti",
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11245",
+    "excerpt": "698,25 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "190",
+   "status": "da verificare",
+   "sub": "3,67 MW ciascuno · altezza mozzo 167,6 m · diametro rotore 52 m · Valore più ricorrente negli elaborati; altri valori: 50 (49), 5 (6), 132 (5)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1176811",
+    "page": 7,
+    "document": "P0040634-9-H2-N_MODELL_SEDIMENTI",
+    "excerpt": "• 190 aerogeneratori su fondazioni galleggianti, •"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1176802",
+    "page": 1,
+    "document": "Avviso al Pubblico del 26/11/2024",
+    "excerpt": "“Impianto eolico offshore denominato “Med Wind Tramontana” (lotto Nord) con potenza RTN"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "7 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 6 mesi (5), 24 mesi (4), 6-12 mesi (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1176808",
+    "page": 37,
+    "document": "P0040634-7-H17-N-MOD_DISP_ATM",
+    "excerpt": "ricadute medie giornaliere e orarie, valutate con riferimento al trimestre caratterizzato dal picco di ricaduta orario di NOx, assumendo preliminarmente una durata delle attività di cantiere pari a circa 3 mesi dei 7 mes"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sicilia",
+  "provincia": "PA",
+  "comuni": [
+   "Monreale",
+   "Marineo",
+   "Partanna",
+   "Balestrate",
+   "Santa Ninfa",
+   "Ciminna",
+   "Termini Imerese",
+   "Villafrati",
+   "Cefala' Diana",
+   "Ventimiglia Di Sicilia",
+   "Partinico",
+   "Baucina",
+   "Piana Degli Albanesi",
+   "Alcamo",
+   "Caccamo",
+   "Gibellina",
+   "San Cipirello",
+   "San Giuseppe Jato"
+  ],
+  "coordinate": {
+   "lat": 38.8129,
+   "lon": 8.18806,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (388 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1176512",
+    "page": 50,
+    "document": "Rapporto di Campo Indagini Ambientali Offshore",
+    "excerpt": "4.69599 38.7748"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.81290,8.18806",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": {
+   "lat": 38.00315,
+   "lon": 13.06153,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1176796",
+    "page": 8,
+    "document": "Sopralluogo Ambientale - Report Fotografico",
+    "excerpt": "SS 113 38° 0'11.33\"N 13° 3'41.52\"E"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=38.00315,13.06153"
+  },
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "BiProject S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente",
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1176397",
+    "page": 1,
+    "document": "Ipotesi Fattibilità Elettrodotto380kV CARACOLI-PARTINICO",
+    "excerpt": "PROPONENTE: BiProject Srl"
+   }
+  },
+  {
+   "name": "Med Wind Tramontana S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "medwindtramontana@pec.totoholding.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1251656",
+      "page": 1,
+      "document": "Richiesta integrazioni CTPNRR-PNIEC",
+      "excerpt": "Alla Società Med Wind TramontanaS.r.l. medwindtramontana@pec.totoholding.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "g.cillo@medwind.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1317918",
+      "page": 4,
+      "document": "Integrazioni del 16/10/2025 - Stima di producibilità",
+      "excerpt": "[Phone number] g.cillo@medwind.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0254118173",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1317908",
+      "page": 3,
+      "document": "Integrazioni del 16/10/2025 - Analisi della Gittata Massima",
+      "excerpt": "20143 Milano - Italia Tel: +39 02 54118173"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11245"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Geonautics S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "02522770847",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via N Paganini 9 92100 Agrigento Ag",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "geonautics@pec.it",
+     "occurrences": 31,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176566",
+      "page": 52,
+      "document": "Caratterizzazione Fanerogame Approdi Nord e Sud",
+      "excerpt": "GEONAUTICS SRL . Via Nicolò Paganini 9 92100 AGRIGENTO – Tel/fax 0922 607936 www.geonautics-srl.com info@geonautics-srl.com geonautics@pec.it – p.Iva 02522770847. Capitale Sociale i.v. € 30.000,00"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "bsrc@pec.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176555",
+      "page": 64,
+      "document": "Rapporto Finale Indagini Ambientali Nearshore",
+      "excerpt": "dal Cliente email: amministrazione@bsrc.it pec: bsrc@pec.it - tel. 0564-1828050 C.F.-P.IVA: 01537990531"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@geonautics-srl.com",
+     "occurrences": 31,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176566",
+      "page": 52,
+      "document": "Caratterizzazione Fanerogame Approdi Nord e Sud",
+      "excerpt": "GEONAUTICS SRL . Via Nicolò Paganini 9 92100 AGRIGENTO – Tel/fax 0922 607936 www.geonautics-srl.com info@geonautics-srl.com geonautics@pec.it – p.Iva 02522770847. Capitale Sociale i.v. € 30.000,00"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "amministrazione@bsrc.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176555",
+      "page": 64,
+      "document": "Rapporto Finale Indagini Ambientali Nearshore",
+      "excerpt": "dal Cliente email: amministrazione@bsrc.it pec: bsrc@pec.it - tel. 0564-1828050 C.F.-P.IVA: 01537990531"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "analfino@geonautics-srl.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176565",
+      "page": 35,
+      "document": "Rapporto di Campo Caratterizzazione Fanerogame Approdi Nord e Sud",
+      "excerpt": "Dott. Geol. Alfonso R. Analfino e-mail: analfino@geonautics-srl.com"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "catalano@geonautics-srl.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176565",
+      "page": 35,
+      "document": "Rapporto di Campo Caratterizzazione Fanerogame Approdi Nord e Sud",
+      "excerpt": "Dott. Biol. Giuseppe Catalano e-mail: catalano@geonautics-srl.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Geco - DMC S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "01615070537",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Arno 2 53036 Poggibonsi Si",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "gecodmc@pec.geco-dmc.com",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1317898",
+      "page": 104,
+      "document": "Integrazioni del 16/10/2025 - Relazione Geologica e Idrogeologica",
+      "excerpt": "e.mail - info@geco-dmc.com PEC - gecodmc@pec.geco-dmc.com"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@geco-dmc.com",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1317898",
+      "page": 104,
+      "document": "Integrazioni del 16/10/2025 - Relazione Geologica e Idrogeologica",
+      "excerpt": "C.F. e P.IVA - 01615070537 e.mail - info@geco-dmc.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Geoservice S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "01731340848",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Alessio Di Giovanni 45 92100 Agrigento Ag",
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@geoservicelab.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176566",
+      "page": 87,
+      "document": "Caratterizzazione Fanerogame Approdi Nord e Sud",
+      "excerpt": "Sede Legale: via A. Di Giovanni n°45 — 92100 Agrigento Laboratorio: Contrada Ramalia snc — 92026 Favara (Ag) P. IVA n. 01731340848 Tel. 0922 437803 — e-mail info@geoservicelab.it - www.geoservicelab.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "geoservice.lab@libero.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176566",
+      "page": 84,
+      "document": "Caratterizzazione Fanerogame Approdi Nord e Sud",
+      "excerpt": "Sede Legale: via A. Di Giovanni n°45 - 92100 AGRIGENTO Laboratorio: Contrada Ramalia snc 92026 - FAVARA (AG) Tel. 0922 437803 - email: geoservice.lab@libero.it - www.geoservicelab.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Rina S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "rinaconsulting@rina.org",
+     "occurrences": 67,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176811",
+      "page": 1,
+      "document": "P0040634-9-H2-N_MODELL_SEDIMENTI",
+      "excerpt": "RINA Consulting S.p.A. | Società soggetta a direzione e coordinamento amministrativo e finanziario del socio unico RINA S.p.A. Via Cecchi, 6 - 16129 GENOVA | P. +39 010 31961 | rinaconsulting@rina.org | www.rina.org"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "consulting@rina.org",
+     "occurrences": 21,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176435",
+      "page": 1,
+      "document": "Carta dell'uso del suolo",
+      "excerpt": "RIN A Consulting S.p.A. Società soggetta a direzione e coordinamento amministrativo e finanziario del socio unico RINA S.p.A. Via Cecchi, 6 - 16129 GENOVA | P. +39 010 31961 | rina consulting@rina.org"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Agrolab Ambiente S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "carrara@agrolab.it",
+     "occurrences": 10,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176555",
+      "page": 53,
+      "document": "Rapporto Finale Indagini Ambientali Nearshore",
+      "excerpt": "Tel.: +39 0585 1693231 carrara@agrolab.it www.agrolab.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "05851693231",
+     "occurrences": 6,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1176555",
+      "page": 53,
+      "document": "Rapporto Finale Indagini Ambientali Nearshore",
+      "excerpt": "54033 Carrara MS - Italy Tel.: +39 0585 1693231"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Rina Consulting S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "rinaconsulting@rinaconsulting.org",
+     "occurrences": 13,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1317922",
+      "page": 1,
+      "document": "Integrazioni del 16/10/2025 - Carta Geomorfologica e Geohazard Offshore",
+      "excerpt": "RINA Consulting S.p.A. | Via Cecchi, 6 - 16129 Genova | P. +39 010 31961 | rinaconsulting@rinaconsulting.org | www.rinaconsulting.org"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "7 mesi",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1176441",
+   "page": 10,
+   "document": "Cronoprogramma Generale",
+   "excerpt": ""
+  },
+  "asse": null,
+  "duration": {
+   "text": "1 mese",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 7 mesi (6), 2 mesi (5), 20 giorni (5)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1176808",
+    "page": 11,
+    "document": "P0040634-7-H17-N-MOD_DISP_ATM",
+    "excerpt": "✓ realizzazione aree approdo in modalità trenchless: circa 1 mese, con attività in continuo (24h);"
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "Cronoprogramma Generale",
+   "url": "https://va.mite.gov.it/File/Documento/1176441"
+  },
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente). Il documento è indicato sotto.",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 482,
+  "pagine": 10491,
+  "completa": false,
+  "da_leggere": 182
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Med Wind Tramontana S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 698.25,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "TRAPANI",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "PA",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sicilia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "103 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
