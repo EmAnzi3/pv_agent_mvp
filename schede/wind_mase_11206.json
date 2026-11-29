@@ -1,0 +1,372 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_11206",
+ "title": "Progetto di un impianto eolico denominato \"Scicli\" costituito da 50 aerogeneratori di potenza unitaria 15 MW, per una potenza complessiva di 750 MW e opere di connessione alla RTN, da realizzarsi nei Comuni di Ragusa, Scicli, Modica, Noto, Palazzolo Acreide.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11206",
+ "source": "mase",
+ "updated": "2026-11-29",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "750 MW",
+   "sub": "Suddivisa in 3 lotti",
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11206",
+    "excerpt": "750 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "50",
+   "status": "da documenti",
+   "sub": "15,00 MW ciascuno · altezza mozzo 170 m · diametro rotore 250 m · Valore prevalente negli elaborati; altri valori: 38 (11), 23 (8), 125 (6)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1151945",
+    "page": 3,
+    "document": "Avviso al pubblico del 30/09/2024",
+    "excerpt": "(Comuni di Noto e Palazzolo Acreide) L’energia elettrica è prodotta da 50 aerogeneratori di 15 MW di potenza ciascuno (complessivi 750 MW), aventi altezza complessiva massima pari a 310 m sul livello del mare, mentre il "
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1151945",
+    "page": 1,
+    "document": "Avviso al pubblico del 30/09/2024",
+    "excerpt": "“Progetto per la realizzazione di una centrale eolica offshore denominata “Scicli” e opere di"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "6 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 12 mesi (7), 48 mesi (4), 41 mesi (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1151927",
+    "page": 103,
+    "document": "Studio di Impatto Ambientale - Sezione1 - Introduzione e Descrizione Progettuale",
+    "excerpt": "tipo di imbarcazioni utilizzare. In prima analisi è ragionevole considerare che il cantiere sarà operativo in maniera quasi continuativa per oltre 6 mesi/anno (da maggio a ottobre). Tabella 2-10 Probabilità mensile di al"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sicilia",
+  "provincia": "RG",
+  "comuni": [
+   "Scicli"
+  ],
+  "coordinate": {
+   "lat": 36.78308,
+   "lon": 14.57627,
+   "tipo": "coordinate del sito dichiarate negli elaborati (269 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1151925",
+    "page": 109,
+    "document": "Verifica preventiva dell'interesse archeologico - Parte terrestre",
+    "excerpt": "UBICAZIONE DELL'AREA COORDINATE GPS PUNTO MEDIANO: 36.784124,14.575272"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.78308,14.57627",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": [
+   {
+    "lotto": "Area C",
+    "lat": 36.69162,
+    "lon": 14.48274,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=36.69162,14.48274",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1151917",
+     "page": 97,
+     "document": "Indagine Geofisica e Geotecnica - Scicli",
+     "excerpt": "451829.3275"
+    }
+   },
+   {
+    "lotto": "Area D",
+    "lat": 36.77523,
+    "lon": 14.56536,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=36.77523,14.56536",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1151917",
+     "page": 54,
+     "document": "Indagine Geofisica e Geotecnica - Scicli",
+     "excerpt": "460915.07"
+    }
+   }
+  ]
+ },
+ "soggetti": [
+  {
+   "name": "Ninfea Rinnovabili S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente",
+    "Geologo"
+   ],
+   "vat": "11920550966",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Largo Augusto 3 20122 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "ninfearinnovabili@legalmail.it",
+     "occurrences": 7721,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1151907",
+      "page": 2,
+      "document": "Studio degli impatti del campo eolico su moto ondoso, vento e idrodinamica",
+      "excerpt": "PI 11920550966 Pec ninfearinnovabili@legalmail.it"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "pecninfearinnovabili@legalmail.it",
+     "occurrences": 20,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1280084",
+      "page": 2,
+      "document": "Integrazioni del 03/07/2025 - Addendum alla relazione rel.A8 verifica preventiva dell'interesse archeologico - Parte terrestre",
+      "excerpt": "PI 11920550966 Pecninfearinnovabili@legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11206"
+   }
+  },
+  {
+   "name": "Ing. Paolo Pierangeli",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1280016",
+    "page": 1,
+    "document": "Integrazioni del 03/07/2025 - Layout su Piano di Gestione Spazio Marittimo Italiano",
+    "excerpt": "Progettista : Ing. Paolo Pierangeli"
+   }
+  },
+  {
+   "name": "GeoTeam S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Impresa esecutrice (indicata negli elaborati)"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": [
+    {
+     "ruolo": "Impresa esecutrice",
+     "evidenza": "B",
+     "ambito": "impianto",
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1151917",
+      "page": 12,
+      "document": "Indagine Geofisica e Geotecnica - Scicli",
+      "excerpt": "APPALTATORE GeoTeam S.p.A."
+     }
+    }
+   ],
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1151917",
+    "page": 12,
+    "document": "Indagine Geofisica e Geotecnica - Scicli",
+    "excerpt": "APPALTATORE GeoTeam S.p.A."
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Fichtner Italia S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "francesco.gennaro@fichtner.it",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1280050",
+      "page": 207,
+      "document": "Integrazioni del 03/07/2025 - Risposta alle Richieste di Integrazioni del MASE",
+      "excerpt": "+39 010 5956 902 francesco.gennaro@fichtner.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "davide.medici@fichtner.it",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1280050",
+      "page": 240,
+      "document": "Integrazioni del 03/07/2025 - Risposta alle Richieste di Integrazioni del MASE",
+      "excerpt": "+39 010 5956 902 davide.medici@fichtner.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Roberto La Rocca",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "3346476280",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1279031",
+      "page": 1,
+      "document": "Parere della Regione Siciliana - Soprintendenza Beni Culturali e dell'identità siciliana, in data 22/07/2025",
+      "excerpt": "2 3298190087 - = s È er = Stanza Piano 2 Tel. 3346476280 Durata procedimento (ove non previsto da leggi o regolamenti è di 30 giorni)"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": {
+  "livello": "B",
+  "imprese": [
+   {
+    "impresa": "GeoTeam S.p.A.",
+    "partita_iva": null,
+    "ruolo": "Impresa esecutrice",
+    "ambito": "impianto",
+    "evidenza": "B",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1151917",
+     "page": 12,
+     "document": "Indagine Geofisica e Geotecnica - Scicli",
+     "excerpt": "APPALTATORE GeoTeam S.p.A."
+    }
+   }
+  ],
+  "legenda": {
+   "A": "impresa indicata in un atto di cantiere (comunicazione di inizio lavori, CIL/SCIA, contratto, piano di cantierizzazione) o in una dichiarazione formale",
+   "B": "impresa indicata nel cartiglio o nell'intestazione degli elaborati di progetto: designata, non ancora provata"
+  }
+ },
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "6 mesi",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": {
+   "text": "6 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 12 mesi (7), 48 mesi (4), 41 mesi (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1151927",
+    "page": 103,
+    "document": "Studio di Impatto Ambientale - Sezione1 - Introduzione e Descrizione Progettuale",
+    "excerpt": "tipo di imbarcazioni utilizzare. In prima analisi è ragionevole considerare che il cantiere sarà operativo in maniera quasi continuativa per oltre 6 mesi/anno (da maggio a ottobre). Tabella 2-10 Probabilità mensile di al"
+   }
+  },
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 213,
+  "pagine": 10733,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Ninfea Rinnovabili S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 750.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "RAGUSA, SCICLI, MODICA, NOTO, PALAZZOLO ACREIDE",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "RG",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sicilia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "1369 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  },
+  {
+   "label": "GeoTeam S.p.A.",
+   "reason": "ruolo esecutivo indicato negli elaborati, da confermare"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
