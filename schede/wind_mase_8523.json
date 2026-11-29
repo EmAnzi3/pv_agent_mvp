@@ -1,0 +1,175 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_8523",
+ "title": "Progetto di Impianto Eolico Offshore di tipo galleggiante denominato \"Thalassa\" di potenza di 525 MW da localizzarsi a largo della costa sud-occidentale del Mar di Sardegna",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8523",
+ "source": "mase",
+ "updated": "2026-11-29",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "525 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8523",
+    "excerpt": "525 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "35",
+   "status": "da verificare",
+   "sub": "15,00 MW ciascuno · Valore più ricorrente negli elaborati; altri valori: 15 (7), 20 (6), 5 (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/669718",
+    "page": 13,
+    "document": "Osservazioni della Regione Autonoma della Sardegna in data 22/07/2022",
+    "excerpt": "po 2, costituito da 15 aerogeneratori, suddivisi W, per un totale di 35 aerogeneratori e una pote e cavi terrestri sarà localizzato in prossimità dell"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Fotovoltaico galleggiante",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/669718",
+    "page": 1,
+    "document": "Osservazioni della Regione Autonoma della Sardegna in data 22/07/2022",
+    "excerpt": "Eolico Offshore di tipo galleggiante denominato \"Thalassa\" di potenza di 525 MW da"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sardegna",
+  "provincia": "SU",
+  "comuni": [
+   "Portoscuso"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Portoscuso%2C+SU%2C+Sardegna",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Thalassa Wind S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente",
+    "Geologo"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/669718",
+    "page": 1,
+    "document": "Osservazioni della Regione Autonoma della Sardegna in data 22/07/2022",
+    "excerpt": "localizzarsi a largo della costa sud-occidentale del Mar di Sardegna. Proponente: Thalassa Wind S.r.l. Autorità Competente: Ministero della Transizione Ecologia (Mi.T."
+   }
+  },
+  {
+   "name": "Thalassa Wind",
+   "kind": "persona",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8523"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 46,
+  "pagine": 764,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Thalassa Wind",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 525.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "SU",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sardegna",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "27 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
