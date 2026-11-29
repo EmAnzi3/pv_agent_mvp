@@ -1,0 +1,176 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_11379",
+ "title": "Progetto di un impianto eolico offshore denominato ELFIDA, costituito da 56 aerogeneratori di potenza pari a 670 MW e localizzato nel Canale di Malta, e relative opere connesse nei comuni di Pozzallo (RG) e Modica (RG)",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11379",
+ "source": "mase",
+ "updated": "2026-11-29",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "670 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11379",
+    "excerpt": "670 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "45",
+   "status": "da documenti",
+   "sub": "14,89 MW ciascuno · altezza mozzo 150 m · diametro rotore 250 m · Valore prevalente negli elaborati; altri valori: 56 (8)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1230122",
+    "page": 4,
+    "document": "Integrazioni del 20/02/2025 - Nota integrativa",
+    "excerpt": "le informazioni richieste. Il progetto Elfida consiste nella realizzazione di un parco eolico offshore composto da 45 aerogeneratori tripala da 15 MW per una potenza nominale complessiva di 670 MW, e delle relative opere"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1230122",
+    "page": 4,
+    "document": "Integrazioni del 20/02/2025 - Nota integrativa",
+    "excerpt": "La società proponente 3 Green S.r.l., attiva nello sviluppo di impianti eolici offshore, ha presentato istanza"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sicilia",
+  "provincia": "RG",
+  "comuni": [
+   "Pozzallo",
+   "Modica"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Pozzallo%2C+RG%2C+Sicilia",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Green S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente",
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "mail@pec.3green.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1228583",
+      "page": 2,
+      "document": "Osservazioni del Ministero delle infrastrutture e dei trasporti/Capitaneria di Porto di Siracusa, in data 12/03/2025",
+      "excerpt": "3 GREEN S.R.L. mail@pec.3green.it"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "3rgreen@pec.net",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1247707",
+      "page": 2,
+      "document": "Comunicazione VA esito valutazione",
+      "excerpt": "Alla Società 3 Green S.r.l. 3rgreen@pec.net"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11379"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 32,
+  "pagine": 187,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "3 Green S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 670.0,
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "POZZALLO",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "RG",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sicilia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Recapiti",
+   "reason": "6 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
