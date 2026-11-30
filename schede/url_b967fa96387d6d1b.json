@@ -5,14 +5,14 @@
  "title": "Determinazione n° G01190 del 01/02/2023 Determinazione n°G13197 del 30/09/2022 - Favorevole con prescrizioni Realizzazione impianto fotovoltaico denominato \"Martoni\" della potenza di 8,135 Mwp",
  "source_url": "https://regionelazio.box.com/v/VIA-070-2021",
  "source": "lazio",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sintesi": [
   {
    "key": "potenza",
    "label": "Potenza",
    "status": "verificato",
    "value": "8,135 MWp",
-   "sub": null,
+   "sub": "Suddivisa in 3 lotti",
    "source": {
     "document": "titolo del procedimento",
     "url": "https://regionelazio.box.com/v/VIA-070-2021",
@@ -36,7 +36,7 @@
    "label": "Superficie complessiva",
    "value": "11,107 ha",
    "status": "da documenti",
-   "sub": "Valore prevalente negli elaborati; altri valori: 7 ha (1)",
+   "sub": "Valore prevalente negli elaborati; altri valori: 7 ha (1), 14 ha (1), 13 ha (1)",
    "source": {
     "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_956703595719",
     "page": 2,
@@ -48,8 +48,8 @@
    "key": "cantiere",
    "label": "Durata cantiere",
    "value": "18 mesi",
-   "status": "da documenti",
-   "sub": null,
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 6 mesi (1)",
    "source": {
     "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_953875039181",
     "page": 11,
@@ -67,7 +67,7 @@
   "coordinate": {
    "lat": 42.17437,
    "lon": 12.3281,
-   "tipo": "baricentro dell'impianto dichiarato negli elaborati (6 riferimenti concordi)",
+   "tipo": "baricentro dell'impianto dichiarato negli elaborati (131 riferimenti concordi)",
    "source": {
     "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_956714202488",
     "page": 3,
@@ -97,7 +97,7 @@
     {
      "type": "PEC",
      "value": "vpd.solar.1@legpec.it",
-     "occurrences": 40,
+     "occurrences": 52,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_938664611579",
       "page": 1,
@@ -108,7 +108,7 @@
     {
      "type": "PEC",
      "value": "aiem_srl@legalmail.it",
-     "occurrences": 1,
+     "occurrences": 2,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2234361865919",
       "page": 1,
@@ -117,9 +117,20 @@
      }
     },
     {
+     "type": "PEC",
+     "value": "vpd.solar.1@legpec.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_1973306917238",
+      "page": 3,
+      "document": "Fideiussione - LOCALE 02102-2391676 VPD1.pdf",
+      "excerpt": "Pec: vpd.solar.1@legpec.com"
+     }
+    },
+    {
      "type": "E-mail",
      "value": "vpdsolar1@rubis-photosol.com",
-     "occurrences": 1,
+     "occurrences": 3,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_1643926645532",
       "page": 1,
@@ -133,6 +144,25 @@
     "page": 1,
     "document": "Comune di NEPI NTA PRG 0326381.01-04-2022.pdf",
     "excerpt": "terra da 8,135 MWp denominato Martoni, da realizzare nel Comune di Nepi (VT) -Proponente: Società VPD Solar 1 S.r.l. -Elenco progetti V.LA. n° 070/2021."
+   }
+  },
+  {
+   "name": "Aiem S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "01627320292",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Viale Comb Alleati D'Europa 9/G 45100 Rovigo Ro",
+   "contacts": [],
+   "source": {
+    "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2303756675270",
+    "page": 1,
+    "document": "PIANO_DI_GESTIONE_TERRE_E_ROCCE__DA_SCAVO_IMPIANTO_MARTONI_2026.pdf",
+    "excerpt": "COMMITTENTE: Soc. AIEM srl"
    }
   },
   {
@@ -170,14 +200,113 @@
     "document": "scheda ufficiale del procedimento",
     "url": "https://regionelazio.box.com/v/VIA-070-2021"
    }
+  },
+  {
+   "name": "Eagleprojects S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_1973306510274",
+    "page": 1,
+    "document": "ZINGARIELLO MARTONI_CABINA.pdf.p7m",
+    "excerpt": "SERVICE DI PROGETTAZIONE: EAGLEPROJECTS S.P.A."
+   }
+  },
+  {
+   "name": "Geom. Giuseppe D’Egidio",
+   "kind": "persona",
+   "roles": [
+    "Direttore lavori"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "giuseppe.degidio@geopec.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_1973305261341",
+      "page": 1,
+      "document": "Archeologia - VPD Solar 1_Parere.pdf",
+      "excerpt": "Geom. Giuseppe D’Egidio giuseppe.degidio@geopec.it"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_1973305261341",
+    "page": 1,
+    "document": "Archeologia - VPD Solar 1_Parere.pdf",
+    "excerpt": "c.a. Direttore dei lavori Geom. Giuseppe D’Egidio"
+   }
   }
  ],
  "altri_soggetti": [
   {
-   "name": "VPD Solar 6 S.r.l.",
+   "name": "Setinstudio S.r.l. Societa' TRA Professionisti E Societa' Benef",
    "kind": "società",
    "roles": [],
-   "vat": "03097020212",
+   "vat": "09550730965",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Viale Certosa 26 20155 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "setinstudio@pec.it",
+     "occurrences": 3,
+     "source": {
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2116656520070",
+      "page": 1,
+      "document": "autorizzazione_mod201_177128.pdf.p7m",
+      "excerpt": "Al Delegato Silvano Carone p.e.c. setinstudio@pec.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@setinstudio.com",
+     "occurrences": 11,
+     "source": {
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_1973308688515",
+      "page": 1,
+      "document": "Appendix 13.8.2 - PSC tavole_PV NEPI_ Rev00 del 19.03.2025.pdf",
+      "excerpt": "01 Viale Certosa 26, 20155 Milano | t. 02.66669200 | f. 02.66669203 | info@setinstudio.com | www.setinstudio.com | P.IVA 09550730965"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "s.carone@setinstudio.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_1973307911533",
+      "page": 20,
+      "document": "Appendix 13.8.1 - PSC_PV NEPI_ Rev00 del 19.03.2025.pdf",
+      "excerpt": "E-mail s.carone@setinstudio.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Photosol Energia Italia S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "12960760960",
    "vat_group": false,
    "verified": true,
    "esecuzione": null,
@@ -185,13 +314,13 @@
    "contacts": [
     {
      "type": "PEC",
-     "value": "setinstudio@pec.it",
-     "occurrences": 1,
+     "value": "photosolenergiaitalia@pec.it",
+     "occurrences": 2,
      "source": {
-      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2234354605784",
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2108186812585",
       "page": 1,
-      "document": "VT_TRdS_VPD_Solar_6_Viterbo_Riscontro_Riutilizzo_in_situ__1__timbrato.pdf",
-      "excerpt": "Arch. Silvano Carone setinstudio@pec.it"
+      "document": "VPD1_NEPI_Manutenzione_Generale_Rev00.pdf",
+      "excerpt": "PHOTOSOL ENERGIA ITALIA S.R.L. / Via Santa Maria Segreta 6 - 20123 - Milano (MI) photosolenergiaitalia@pec.it / Partita IVA: 12960760960"
      }
     }
    ],
@@ -213,7 +342,7 @@
     {
      "type": "E-mail",
      "value": "info@hydrocon.it",
-     "occurrences": 15,
+     "occurrences": 30,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2234358957535",
       "page": 26,
@@ -224,7 +353,7 @@
     {
      "type": "Telefono",
      "value": "069043111",
-     "occurrences": 6,
+     "occurrences": 12,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2234358957535",
       "page": 27,
@@ -248,7 +377,7 @@
     {
      "type": "PEC",
      "value": "a.zingariello@pec.ording.roma.it",
-     "occurrences": 7,
+     "occurrences": 14,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_974527948980",
       "page": 1,
@@ -283,7 +412,7 @@
     {
      "type": "PEC",
      "value": "alessandro.mecali@pec.geologilazio.it",
-     "occurrences": 1,
+     "occurrences": 2,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2234358957535",
       "page": 1,
@@ -294,7 +423,7 @@
     {
      "type": "E-mail",
      "value": "alexmecali@yahoo.com",
-     "occurrences": 1,
+     "occurrences": 2,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_2234358957535",
       "page": 1,
@@ -411,7 +540,7 @@
   "duration": {
    "text": "18 mesi",
    "status": "da verificare",
-   "hint": "Valore più ricorrente negli elaborati; altri valori: 30 giorni (1), 50 giorni (1)",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 30 giorni (1), 50 giorni (1), 15 giorni (1)",
    "source": {
     "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-070-2021&file_id=f_953875039181",
     "page": 11,
@@ -450,9 +579,9 @@
  },
  "documentazione": {
   "documenti": 427,
-  "pagine": 909,
+  "pagine": 1884,
   "completa": false,
-  "da_leggere": 307
+  "da_leggere": 189
  },
  "confronto": [
   {
@@ -487,8 +616,12 @@
    "reason": "valore letto (11,1 ha) prossimo all'area totale: non mostrato"
   },
   {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
    "label": "Recapiti",
-   "reason": "35 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "72 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
