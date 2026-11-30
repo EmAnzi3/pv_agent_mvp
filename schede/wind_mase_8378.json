@@ -1,0 +1,591 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_8378",
+ "title": "Progetto di un impianto eolico offshore di tipo floating composto da n. 21 aerogeneratori da 12 MW ciascuno, e dalle relative opere di connessione alla RTN, per una potenza complessiva pari a 250 MW, ricadente in parte in provincia di Trapani, nei Comuni di Marsala, Mazara del Vallo, Salemi, Santa Ninfa, Castelvetrano e Partanna, e in parte nel Mar Mediterraneo, nel Canale di Sicilia, a circa 35 Km in direzione sud-ovest dalla costa di Marsala (TP).",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8378",
+ "source": "mase",
+ "updated": "2026-11-30",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "250 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8378",
+    "excerpt": "250 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "21",
+   "status": "da documenti",
+   "sub": "11,90 MW ciascuno · altezza mozzo 155 m · diametro rotore 250 m · Valore prevalente negli elaborati; altri valori: 25 (4), 2 (2), 42 (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/810549",
+    "page": 2,
+    "document": "Richiesta integrazioni CTVA",
+    "excerpt": "Oggetto: [ID 8044] Progetto di un impianto eolico offshore di tipo floating composto da n. 21 aerogeneratori da 12 MW ciascuno, e dalle relative opere di connessione alla RTN, per una potenza complessiva pari a 250 MW, r"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/810549",
+    "page": 2,
+    "document": "Richiesta integrazioni CTVA",
+    "excerpt": "1.1. Il progetto del parco eolico offshore ID 8044 è relativo ad un impianto di produzione di"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "12 mesi",
+   "status": "da documenti",
+   "sub": "Valore prevalente negli elaborati; altri valori: 52 mesi (2), 24 mesi (1), 10 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1442046",
+    "page": 21,
+    "document": "Allegato al Decreto Direttoriale - Parere ISPRA del 22/07/2026",
+    "excerpt": "Per quanto riguarda la frequenza e la durata, il Proponente prevede: - “Fase ante-operam (AO): semestrale per un anno durante i 12 mesi precedenti la realizzazione dell’opera."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sicilia",
+  "provincia": "TP",
+  "comuni": [
+   "Marsala",
+   "Mazara Del Vallo",
+   "Salemi",
+   "Santa Ninfa",
+   "Castelvetrano",
+   "Partanna",
+   "In Parte Nel Mar Mediterraneo",
+   "Nel Canale Di Sicilia"
+  ],
+  "coordinate": {
+   "lat": 37.77188,
+   "lon": 12.43242,
+   "tipo": "centro dei vertici delle aree d'impianto (92 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/658650",
+    "page": 9,
+    "document": "RAPPORTO SULLE INDAGINI A MARE - PARTE 4 di 4",
+    "excerpt": "274844.31"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.77188,12.43242",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": {
+   "lat": 37.63611,
+   "lon": 12.0575,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/658593",
+    "page": 188,
+    "document": "RELAZIONE GEOLOGICA",
+    "excerpt": "37° 38' 12\" N 12° 04'D7\"E | 1, È E] Bottom depositi pelitici (Pleist. sup.) \\ 203 m fo se a 37° 38'10\" N 12° 03' 27\" E \"i a"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=37.63611,12.05750"
+  },
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "7 Seas MED S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "03187680735",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Corso Venezia 5 20121 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "7seas.med@legalmail.it",
+     "occurrences": 22,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/810549",
+      "page": 1,
+      "document": "Richiesta integrazioni CTVA",
+      "excerpt": "Alla 7SEASmed S.r.l. 7seas.med@legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8378"
+   }
+  },
+  {
+   "name": "Ing. Luigi Severini",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0992017207",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/867461",
+      "page": 107,
+      "document": "Integrazioni del 10/07/2023 - RAPPORTO INTEGRATIVO ALLO STUDIO DI IMPATTO AMBIENTALE - ID 8044",
+      "excerpt": "Via Plinio 127 - Taranto Tel 099 2017207 - Cell 3483238268"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "3483238268",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/867461",
+      "page": 107,
+      "document": "Integrazioni del 10/07/2023 - RAPPORTO INTEGRATIVO ALLO STUDIO DI IMPATTO AMBIENTALE - ID 8044",
+      "excerpt": "Via Plinio 127 - Taranto Tel 099 2017207 - Cell 3483238268"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/658672",
+    "page": 408,
+    "document": "STUDIO IMPATTO AMBIENTALE",
+    "excerpt": "progettista Ing. Luigi Severini."
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Atlantis - Societa' Cooperativa",
+   "kind": "società",
+   "roles": [],
+   "vat": "04513990822",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Dei Cantieri 75 90142 Palermo Pa",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "atlantis@gigapec.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/867461",
+      "page": 150,
+      "document": "Integrazioni del 10/07/2023 - RAPPORTO INTEGRATIVO ALLO STUDIO DI IMPATTO AMBIENTALE - ID 8044",
+      "excerpt": "Via F.do Ferreri, 16 90046 Monreale [Pa] P.Iva 04513990822 - atlantis@gigapec.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Arch. Girolama Fontana",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0923808289",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1442047",
+      "page": 3,
+      "document": "Allegato al Decreto Direttoriale - Parere Soprintendenza di Trapani del 29/11/2023",
+      "excerpt": "x na 7 P + ove non previsto da leggi o Funzionari o incaricato Dott.ssa Giuseppina Mammina stanza 2| piano terra | telefono 0923 808 289 | Durata procedimento tegglamenti è di 30 giorni"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dr. Elena Papale",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "protocollo.ias@pec.cnr.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/658666",
+      "page": 67,
+      "document": "RAPPORTO TECNICO IN MERITO ALL'ATTIVITA' DI CONSULENZA SULLA FAUNA MARINA",
+      "excerpt": "Dr. Elena Papale PEC: protocollo.ias@pec.cnr.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Rina S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "rinaconsulting@rina.org",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/658650",
+      "page": 258,
+      "document": "RAPPORTO SULLE INDAGINI A MARE - PARTE 4 di 4",
+      "excerpt": "RINA Consulting S.p.A. | Società soggetta a direzione e coordinamento amministrativo e finanziario del socio unico RINA S.p.A. Via Cecchi, 6 - 16129 GENOVA | P. +39 010 31961 | rinaconsulting@rina.org | www.rina.org"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "24 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "GALLEGGIANTE NEL CANALE DI",
+    "start": 0.0,
+    "end": 23.62,
+    "level": 0,
+    "summary": true
+   },
+   {
+    "name": "galleggiante",
+    "start": 0.76,
+    "end": 8.31,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "Varo in mare piattaforma",
+    "start": 2.54,
+    "end": 8.98,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "Pre-Assemblaggio del rotore",
+    "start": 1.78,
+    "end": 9.28,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "piattaforma",
+    "start": 3.21,
+    "end": 9.41,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "servizio",
+    "start": 5.17,
+    "end": 9.71,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "Lavori preparatori",
+    "start": 1.05,
+    "end": 17.18,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "Installazione delle ancore",
+    "start": 1.35,
+    "end": 8.3,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "Trasporto della turbina eolica",
+    "start": 6.27,
+    "end": 12.61,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "ormeggio",
+    "start": 2.28,
+    "end": 9.73,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "turbine",
+    "start": 9.71,
+    "end": 14.26,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "Verifiche e ispezioni finali",
+    "start": 8.31,
+    "end": 15.28,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "trasporto terra",
+    "start": 7.76,
+    "end": 17.09,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "consegna",
+    "start": 10.74,
+    "end": 11.12,
+    "level": 1,
+    "summary": false
+   },
+   {
+    "name": "consegna",
+    "start": 15.34,
+    "end": 21.68,
+    "level": 1,
+    "summary": false
+   }
+  ],
+  "unit": "month",
+  "months": 23.62,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/658580",
+   "page": 70,
+   "document": "RELAZIONE GENERALE",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": "MESE",
+   "etichette": [
+    {
+     "label": "1",
+     "start": 0.0,
+     "end": 1.0
+    },
+    {
+     "label": "2",
+     "start": 1.0,
+     "end": 2.0
+    },
+    {
+     "label": "3",
+     "start": 2.0,
+     "end": 3.0
+    },
+    {
+     "label": "4",
+     "start": 3.0,
+     "end": 4.0
+    },
+    {
+     "label": "5",
+     "start": 4.0,
+     "end": 5.0
+    },
+    {
+     "label": "6",
+     "start": 5.0,
+     "end": 6.0
+    },
+    {
+     "label": "7",
+     "start": 6.0,
+     "end": 7.0
+    },
+    {
+     "label": "8",
+     "start": 7.0,
+     "end": 8.0
+    },
+    {
+     "label": "9",
+     "start": 8.0,
+     "end": 9.0
+    },
+    {
+     "label": "10",
+     "start": 9.0,
+     "end": 10.0
+    },
+    {
+     "label": "11",
+     "start": 10.0,
+     "end": 11.0
+    },
+    {
+     "label": "12",
+     "start": 11.0,
+     "end": 12.0
+    },
+    {
+     "label": "13",
+     "start": 12.0,
+     "end": 13.0
+    },
+    {
+     "label": "14",
+     "start": 13.0,
+     "end": 14.0
+    },
+    {
+     "label": "15",
+     "start": 14.0,
+     "end": 15.0
+    },
+    {
+     "label": "16",
+     "start": 15.0,
+     "end": 16.0
+    },
+    {
+     "label": "17",
+     "start": 16.0,
+     "end": 17.0
+    },
+    {
+     "label": "18",
+     "start": 17.0,
+     "end": 18.0
+    },
+    {
+     "label": "19",
+     "start": 18.0,
+     "end": 19.0
+    },
+    {
+     "label": "20",
+     "start": 19.0,
+     "end": 20.0
+    },
+    {
+     "label": "21",
+     "start": 20.0,
+     "end": 21.0
+    },
+    {
+     "label": "22",
+     "start": 21.0,
+     "end": 22.0
+    },
+    {
+     "label": "23",
+     "start": 22.0,
+     "end": 23.0
+    },
+    {
+     "label": "24",
+     "start": 23.0,
+     "end": 24.0
+    }
+   ],
+   "unita": "mesi"
+  },
+  "duration": {
+   "text": "12 mesi",
+   "status": "da documenti",
+   "hint": "Valore prevalente negli elaborati; altri valori: 52 mesi (2), 15 giorni (1), 24 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1442046",
+    "page": 21,
+    "document": "Allegato al Decreto Direttoriale - Parere ISPRA del 22/07/2026",
+    "excerpt": "Per quanto riguarda la frequenza e la durata, il Proponente prevede: - “Fase ante-operam (AO): semestrale per un anno durante i 12 mesi precedenti la realizzazione dell’opera."
+   }
+  },
+  "milestones": [],
+  "document": null,
+  "note": null,
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 309,
+  "pagine": 5592,
+  "completa": false,
+  "da_leggere": 9
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "7SEAS med S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 250.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "MAZARA DEL VALLO, TRAPANI, MARSALA, SALEMI",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "TP",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sicilia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Recapiti",
+   "reason": "129 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
