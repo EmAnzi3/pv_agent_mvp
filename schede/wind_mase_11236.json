@@ -5,7 +5,7 @@
  "title": "Progetto di un impianto eolico offshore, denominato \"Med Wind Scirocco\" (lotto SUD-EST) con potenza RTN pari a 698,25 MW, localizzato nel Canale di Sicilia e nelle Province di Trapani e Palermo",
  "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11236",
  "source": "mase",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sintesi": [
   {
    "key": "potenza",
@@ -24,7 +24,7 @@
    "label": "Aerogeneratori",
    "value": "190",
    "status": "da verificare",
-   "sub": "3,67 MW ciascuno · altezza mozzo 180 m · Valore più ricorrente negli elaborati; altri valori: 50 (49), 5 (9), 132 (7)",
+   "sub": "3,67 MW ciascuno · altezza mozzo 167,6 m · diametro rotore 52 m · Valore più ricorrente negli elaborati; altri valori: 50 (53), 5 (10), 132 (10)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1180072",
     "page": 5,
@@ -49,7 +49,7 @@
    "label": "Durata cantiere",
    "value": "6 mesi",
    "status": "da verificare",
-   "sub": "Valore più ricorrente negli elaborati; altri valori: 7 mesi (8), 5 mesi (6), 190 settimane (circa 44 mesi) (4)",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 7 mesi (9), 5 mesi (7), 190 settimane (circa 44 mesi) (5)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1180082",
     "page": 84,
@@ -93,50 +93,11 @@
  },
  "soggetti": [
   {
-   "name": "Med Wind Scirocco S.r.l.",
-   "kind": "società",
-   "roles": [
-    "Proponente"
-   ],
-   "vat": null,
-   "vat_group": false,
-   "verified": false,
-   "esecuzione": null,
-   "office": null,
-   "contacts": [
-    {
-     "type": "PEC",
-     "value": "medwindscirocco@pec.totoholding.it",
-     "occurrences": 77,
-     "source": {
-      "url": "https://va.mite.gov.it/File/Documento/1251671",
-      "page": 1,
-      "document": "Richiesta integrazioni CTPNRR-PNIEC",
-      "excerpt": "Alla Società Med Wind Scirocco S.r.l. medwindscirocco@pec.totoholding.it"
-     }
-    },
-    {
-     "type": "E-mail",
-     "value": "g.cillo@medwind.it",
-     "occurrences": 1,
-     "source": {
-      "url": "https://va.mite.gov.it/File/Documento/1318225",
-      "page": 4,
-      "document": "Integrazioni del 10/10/2025 - RP24155-D_F608-MedWindSudEst-StudiodiProducibilitaRev1_signed",
-      "excerpt": "[Phone number] g.cillo@medwind.it"
-     }
-    }
-   ],
-   "source": {
-    "document": "scheda ufficiale del procedimento",
-    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11236"
-   }
-  },
-  {
    "name": "BiProject S.r.l.",
    "kind": "società",
    "roles": [
-    "Proponente"
+    "Proponente",
+    "Progettista"
    ],
    "vat": null,
    "vat_group": false,
@@ -152,10 +113,49 @@
    }
   },
   {
+   "name": "Med Wind Scirocco S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "medwindscirocco@pec.totoholding.it",
+     "occurrences": 78,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1251671",
+      "page": 1,
+      "document": "Richiesta integrazioni CTPNRR-PNIEC",
+      "excerpt": "Alla Società Med Wind Scirocco S.r.l. medwindscirocco@pec.totoholding.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "g.cillo@medwind.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1318225",
+      "page": 4,
+      "document": "Integrazioni del 10/10/2025 - RP24155-D_F608-MedWindSudEst-StudiodiProducibilitaRev1_signed",
+      "excerpt": "[Phone number] g.cillo@medwind.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11236"
+   }
+  },
+  {
    "name": "Montana S.p.A.",
    "kind": "società",
    "roles": [
-    "Progettista",
     "Geologo"
    ],
    "vat": "10414270156",
@@ -164,6 +164,17 @@
    "esecuzione": null,
    "office": "Via Angelo Carlo Fumagalli 6 20143 Milano Mi",
    "contacts": [
+    {
+     "type": "PEC",
+     "value": "medwindtramontana@pec.totoholding.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1319382",
+      "page": 2,
+      "document": "Parere della Provincia Regionale di Trapani , in data 28/10/2025",
+      "excerpt": "e, p.c. Alla Società Med Wind Tramontana S.r.l. PEC: medwindtramontana@pec.totoholding.it"
+     }
+    },
     {
      "type": "Telefono",
      "value": "0254118173",
@@ -177,10 +188,10 @@
     }
    ],
    "source": {
-    "url": "https://va.mite.gov.it/File/Documento/1318143",
+    "url": "https://va.mite.gov.it/File/Documento/1318093",
     "page": 3,
-    "document": "Integrazioni del 10/10/2025 - 3542_6890_MDW_VIA_R00_Rev0_ELENCOELABORATI_signed",
-    "excerpt": "Progettista MONTANA S.p.A."
+    "document": "Integrazioni del 10/10/2025 - 01_01_03-Relazionegeologica-signed",
+    "excerpt": "Geologo MONTANA S.p.A."
    }
   }
  ],
@@ -344,7 +355,7 @@
    }
   },
   {
-   "name": "Rina S.p.A.",
+   "name": "Rina Consulting S.p.A.",
    "kind": "società",
    "roles": [],
    "vat": null,
@@ -356,14 +367,38 @@
     {
      "type": "E-mail",
      "value": "rinaconsulting@rina.org",
-     "occurrences": 91,
+     "occurrences": 146,
      "source": {
-      "url": "https://va.mite.gov.it/File/Documento/1180072",
+      "url": "https://va.mite.gov.it/File/Documento/1183545",
       "page": 1,
-      "document": "Progetto Preliminare dei Ripristini Vegetazionali",
+      "document": "PIANO_ESPROPRIO",
       "excerpt": "RINA Consulting S.p.A. | Società soggetta a direzione e coordinamento amministrativo e finanziario del socio unico RINA S.p.A. Via Cecchi, 6 - 16129 GENOVA | P. +39 010 31961 | rinaconsulting@rina.org | www.rina.org"
      }
     },
+    {
+     "type": "E-mail",
+     "value": "rinaconsulting@rinaconsulting.org",
+     "occurrences": 11,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1318221",
+      "page": 1,
+      "document": "Integrazioni del 10/10/2025 - P0047160-1-M31-SE-GEOMORFOLOGICA_OFFS",
+      "excerpt": "RINA Consulting S.p.A. | Via Cecchi, 6 - 16129 Genova | P. +39 010 31961 | rinaconsulting@rinaconsulting.org | www.rinaconsulting.org"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Rina S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
     {
      "type": "E-mail",
      "value": "consulting@rina.org",
@@ -449,8 +484,8 @@
    "source": null
   },
   {
-   "name": "Rina Consulting S.p.A.",
-   "kind": "società",
+   "name": "Dott. Roberto La Rocca",
+   "kind": "persona",
    "roles": [],
    "vat": null,
    "vat_group": false,
@@ -459,14 +494,25 @@
    "office": null,
    "contacts": [
     {
-     "type": "E-mail",
-     "value": "rinaconsulting@rinaconsulting.org",
-     "occurrences": 11,
+     "type": "Telefono",
+     "value": "3346476280",
+     "occurrences": 1,
      "source": {
-      "url": "https://va.mite.gov.it/File/Documento/1318221",
+      "url": "https://va.mite.gov.it/File/Documento/1246182",
+      "page": 4,
+      "document": "Parere della Regione Siciliana - Assessorato dei Beni Culturali e dell'identità siciliana - Soprintendenza del Mare, in data 14/04/2025",
+      "excerpt": "; 3298190087 - \" A ia a ‘ Stanza Piano 2 Tel. 3346476280 Durata procedimento (ove non previsto da leggi o regolamenti è di 30 giorni)"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "3208190087",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1246178",
       "page": 1,
-      "document": "Integrazioni del 10/10/2025 - P0047160-1-M31-SE-GEOMORFOLOGICA_OFFS",
-      "excerpt": "RINA Consulting S.p.A. | Via Cecchi, 6 - 16129 Genova | P. +39 010 31961 | rinaconsulting@rinaconsulting.org | www.rinaconsulting.org"
+      "document": "Parere della Regione Siciliana - Assessorato dei Beni Culturali e dell'identità Siciliana -Soprintendenza del Mare, in data 15/04/2025",
+      "excerpt": "Stanza Piano 2 Tel. 3208190087 . Durata procedimento (ove non previsto da leggi o regolamenti è di 30 giorni)"
      }
     }
    ],
@@ -491,6 +537,30 @@
       "page": 64,
       "document": "Integrazioni del 10/10/2025 - 3542_6890_MDW_VIA_R17_Rev0_INDAGINIGEOTECNICHE-signed",
       "excerpt": "TEL/FAX (+39) 092469903 – P.IVA 02227380819 Email: info@geo3.biz- web: www.geo3.biz"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Concrete S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0498754720",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1179923",
+      "page": 30,
+      "document": "Relazione sulle strutture e opere civili",
+      "excerpt": "http://www.concrete.it Rivenditore: CONCRETE SRL - Via della Pieve 19 - 35121 Padova - tel.049-8754720"
      }
     }
    ],
@@ -542,16 +612,16 @@
   "unit": "month",
   "months": 1,
   "source": {
-   "url": "https://va.mite.gov.it/File/Documento/1318191",
-   "page": 83,
-   "document": "Integrazioni del 10/10/2025 - P0047160-1-H1-SE-SIA",
+   "url": "https://va.mite.gov.it/File/Documento/1179924",
+   "page": 10,
+   "document": "Cronoprogramma Generale del Parco Eolico Offshore Med Wind",
    "excerpt": ""
   },
   "asse": null,
   "duration": {
    "text": "1 mese",
    "status": "da verificare",
-   "hint": "Valore più ricorrente negli elaborati; altri valori: 6 mesi (8), 7 mesi (8), 20 giorni (8)",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 6 mesi (10), 7 mesi (9), 20 giorni (9)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1180082",
     "page": 265,
@@ -565,20 +635,15 @@
    "url": "https://va.mite.gov.it/File/Documento/1179924"
   },
   "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente). Il documento è indicato sotto.",
-  "altri": [
-   {
-    "document": "Cronoprogramma Generale del Parco Eolico Offshore Med Wind",
-    "url": "https://va.mite.gov.it/File/Documento/1179924"
-   }
-  ],
+  "altri": [],
   "durate_fasi": [],
   "metodo": null
  },
  "documentazione": {
   "documenti": 580,
-  "pagine": 14729,
+  "pagine": 18468,
   "completa": false,
-  "da_leggere": 280
+  "da_leggere": 0
  },
  "confronto": [
   {
@@ -589,7 +654,7 @@
   {
    "campo": "power_mw",
    "valore_attuale": 698.25,
-   "esito": "conflittuale"
+   "esito": "confermato"
   },
   {
    "campo": "municipalities",
@@ -618,7 +683,7 @@
   },
   {
    "label": "Recapiti",
-   "reason": "94 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "253 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
