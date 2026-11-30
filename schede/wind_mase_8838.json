@@ -1,0 +1,706 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_8838",
+ "title": "Progetto per centrale eolica offshore \"Rimini\" della potenza complessiva di 330 MW antistante la costa tra Rimini (RN) e Cattolica (RN).",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8838",
+ "source": "mase",
+ "updated": "2026-11-30",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "330 MW",
+   "sub": "Suddivisa in 4 lotti",
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8838",
+    "excerpt": "330 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "51",
+   "status": "da documenti",
+   "sub": "6,47 MW ciascuno · altezza mozzo 119 m · diametro rotore 180 m · Valore prevalente negli elaborati; altri valori: 60 (6), 36 (5), 1 (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1421149",
+    "page": 17,
+    "document": "Relazione tecnica generale dell'impianto",
+    "excerpt": "Aldo Moro 28 - 25043 Breno (BS) _ C.F. P. IVA e Iscrizione al Registro delle Imprese di Brescia n. 03466270984. La Centrale Eolica offshore “Rimini” è composta da 51 aerogeneratori della potenza di 6,45 MW (per 330 MW co"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1421144",
+    "page": 1,
+    "document": "INQUADRAMENTO SU CARTA DEI VINCOLI E TUTELE DI AREA VASTA",
+    "excerpt": "CENTRALE EOLICA OFFSHORE \"RIMINI\" (330 MW)"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "24 mesi",
+   "status": "da verificare",
+   "sub": "Inizio lavori 07/2023 (campo presunto di piano di sicurezza o notifica) · Valore più ricorrente negli elaborati; altri valori: 6 mesi (3), 29 mesi (1), 12 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1421149",
+    "page": 312,
+    "document": "Relazione tecnica generale dell'impianto",
+    "excerpt": "geofisiche, geotecniche e di rischio UXO in mare e a terra, in accordo alle date schedulate i tempi di complessivi necessari per la realizzazione del parco eolico sono stimabili in 24 mesi; ▪"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Emilia-Romagna",
+  "provincia": "RN",
+  "comuni": [
+   "Rimini"
+  ],
+  "coordinate": {
+   "lat": 44.16168,
+   "lon": 12.81941,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (37 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/704221",
+    "page": 227,
+    "document": "Studio di impatto ambientale_parte quinta_scenario di Studio e valutazione della compatibilita' ambientale dell'opera",
+    "excerpt": "WTG20 44.1475"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=44.16168,12.81941",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": {
+   "lat": 44.04803,
+   "lon": 12.62201,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/855556",
+    "page": 1,
+    "document": "Integrazioni del 01/06/2023 - Planimetria con individuazione dei punti di sondaggio per la caratterizzazione delle terre e rocce da scavo _ 3 quadri",
+    "excerpt": "309500"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=44.04803,12.62201"
+  },
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Energia Wind 2020 S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "03466270984",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Aldo Moro 28 25043 Breno Bs",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "energiawind2020@pec.it",
+     "occurrences": 456,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/835714",
+      "page": 2,
+      "document": "Richiesta integrazioni DVA",
+      "excerpt": "Alla Energia Wind 2020 S.r.l. energiawind2020@pec.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "035973276",
+     "occurrences": 431,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/855549",
+      "page": 52,
+      "document": "Integrazioni del 01/06/2023 - Soluzione di connessione e benestare TERNA",
+      "excerpt": "Capitale sociale € 10.000,00 I.V. Tel. 035/973276 - Fax 035/0662191 - energiawind2020@pec.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8838"
+   }
+  },
+  {
+   "name": "Ecotechsystems S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/905826",
+    "page": 342,
+    "document": "Integrazioni del 21/09/2023 - Rapporto tecnico scientifico finale _ Caratterizzazione ambientale della zona di intervento in accordo al D.M. 24/01/1996 (allegato b/2).",
+    "excerpt": "Committente: Ecotechsystems S.r.l."
+   }
+  },
+  {
+   "name": "Arch. Daniela Moderini",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "danielamoderini@gmail.com",
+     "occurrences": 120,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1421144",
+      "page": 1,
+      "document": "INQUADRAMENTO SU CARTA DEI VINCOLI E TUTELE DI AREA VASTA",
+      "excerpt": "Santa Croce 1387, 30135 Venezia _ SP 174 km 3, 76123 Andria (BT) danielamoderini@gmail.com | giovanni.selano@gmail.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "3481467753",
+     "occurrences": 33,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/855558",
+      "page": 9,
+      "document": "Integrazioni del 01/06/2023 - Documentazione relativa agli incontri e ai confronti avuti con gli enti e portatori di interesse sul tema compensazioni.",
+      "excerpt": "e mail danielamoderini@gmail.com tel +39 348 1467753"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1421144",
+    "page": 1,
+    "document": "INQUADRAMENTO SU CARTA DEI VINCOLI E TUTELE DI AREA VASTA",
+    "excerpt": "Coordinamento e supervisione progettazione: Dott. Arch. Daniela Moderini"
+   }
+  },
+  {
+   "name": "Geom. Luigi Maniero",
+   "kind": "persona",
+   "roles": [
+    "Direttore lavori"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/942460",
+    "page": 46,
+    "document": "Integrazioni del 01/12/2023 - Verifica Preventiva dell'Interesse Archeologico _Piano indagini archeologiche in mare _ rif. dpcm 14/02/2022",
+    "excerpt": "Taglio Gagiandra. Direzione scientifica: dott. Alessandro Asta. Direttore dei lavori: Geom. Luigi Maniero. - SITO PALAFITTICOLO DI FIAVE' (TN) – pulizia e verifica del sito. Documentazione"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Consula S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "04370670277",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Hanna Arendt 11 30027 San Dona' Di Piave Ve",
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0421632864",
+     "occurrences": 49,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/905826",
+      "page": 292,
+      "document": "Integrazioni del 21/09/2023 - Rapporto tecnico scientifico finale _ Caratterizzazione ambientale della zona di intervento in accordo al D.M. 24/01/1996 (allegato b/2).",
+      "excerpt": "30020 – Noventa di Piave (VE) Tel +39 0421 632864"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Agnes S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "02637320397",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Del Fringuello 28 48124 Ravenna Ra",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "agnessrl@pec.it",
+     "occurrences": 21,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/721404",
+      "page": 3,
+      "document": "Osservazioni della Società AGNES Srl in data 10/11/2022",
+      "excerpt": "el 9° Via Del Fringuello, 28 — 48124 loc. Fornace Zarattini (RA) — Italia a è Tel. +39 0544 200664 - www.agnespower.com - agnessrl@pec.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@agnespower.com",
+     "occurrences": 15,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/864723",
+      "page": 3,
+      "document": "Osservazioni della AGNAS Srl del 30/06/2023",
+      "excerpt": "Via Del Fringuello, 28 - 48124 Ravenna (località Fornace Zarattini) - Emilia-Romagna - Italia Tel. +39 0544 200664 - www.agnespower.com - agnessrl@pec.it - info@agnespower.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0544200664",
+     "occurrences": 19,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/721404",
+      "page": 3,
+      "document": "Osservazioni della Società AGNES Srl in data 10/11/2022",
+      "excerpt": "el 9° Via Del Fringuello, 28 — 48124 loc. Fornace Zarattini (RA) — Italia a è Tel. +39 0544 200664 - www.agnespower.com - agnessrl@pec.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Studio Associato Bettinardi Cester Archeologi",
+   "kind": "società",
+   "roles": [],
+   "vat": "03181740279",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Sestiere Santa Croce 2206 30135 Venezia Ve",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "studio@pec.giovannibenaglia.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/744904",
+      "page": 4,
+      "document": "Controdeduzioni della Società Energia Wind 2020 s.r.l. ai pareri, osservazioni e contributi istruttori pervenuti in fase dii consultazione pubblica avviata il 10/10/2022 e formalmente conclusa il 09/1",
+      "excerpt": "APS Basta Plastica in Mare Network studio@pec.giovannibenaglia.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "COOP. Bagnini Adriatica Riccione SOC.COOP. A.R.L.",
+   "kind": "società",
+   "roles": [],
+   "vat": "00282980408",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Piazza Igino Righetti 6 47838 Riccione Rn",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "coopbagnini@pec.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/717834",
+      "page": 11,
+      "document": "Osservazioni dell'Associazione Federalberghi Riccione + altri in data 10/11/2022",
+      "excerpt": "Tel. 0541 644800 - coopbagnini@pec.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Energia 2020 S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "energia2020@pec.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/778027",
+      "page": 33,
+      "document": "Controdeduzioni della Società Energia Wind 2020 s.r.l.",
+      "excerpt": "24062 - Costa Volpino (BG) energia2020@pec.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@energia2020.eu",
+     "occurrences": 348,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/744904",
+      "page": 4,
+      "document": "Controdeduzioni della Società Energia Wind 2020 s.r.l. ai pareri, osservazioni e contributi istruttori pervenuti in fase dii consultazione pubblica avviata il 10/10/2022 e formalmente conclusa il 09/1",
+      "excerpt": "Energia Wind 2020 Srl _ Sede legale: Via Aldo Moro 28 _ 25043 Breno (BS) C.F., P.IVA e Iscrizione al Registro delle Imprese di Brescia n.03466270984 Tel +39 035973276 _ e mail: info@energia2020.eu _ PEC: energiawind2020@"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "gabriele.felappi@energia2020.eu",
+     "occurrences": 22,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/744904",
+      "page": 25,
+      "document": "Controdeduzioni della Società Energia Wind 2020 s.r.l. ai pareri, osservazioni e contributi istruttori pervenuti in fase dii consultazione pubblica avviata il 10/10/2022 e formalmente conclusa il 09/1",
+      "excerpt": "Dott. Gabriele Felappi e mail gabriele.felappi@energia2020.eu"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Arch. Giovanni Alessandro Selano",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "giovanni.selano@gmail.com",
+     "occurrences": 87,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1421144",
+      "page": 1,
+      "document": "INQUADRAMENTO SU CARTA DEI VINCOLI E TUTELE DI AREA VASTA",
+      "excerpt": "Santa Croce 1387, 30135 Venezia _ SP 174 km 3, 76123 Andria (BT) danielamoderini@gmail.com | giovanni.selano@gmail.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "3338971075",
+     "occurrences": 33,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/855558",
+      "page": 9,
+      "document": "Integrazioni del 01/06/2023 - Documentazione relativa agli incontri e ai confronti avuti con gli enti e portatori di interesse sul tema compensazioni.",
+      "excerpt": "e mail giovanniselano@gmail.com tel +39 333 8971075"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Gabriele Felappi",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "3487474890",
+     "occurrences": 31,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/855558",
+      "page": 9,
+      "document": "Integrazioni del 01/06/2023 - Documentazione relativa agli incontri e ai confronti avuti con gli enti e portatori di interesse sul tema compensazioni.",
+      "excerpt": "e mail gabriele.felappi@energia2020.eu tel +39 348 7474890"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Nòstoi S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@nostoi-archeologia.it",
+     "occurrences": 22,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/855560",
+      "page": 1,
+      "document": "Integrazioni del 01/06/2023 - MOPR-Sintesi storico archeologica",
+      "excerpt": "Via Dante, 134 - 85024 LAVELLO (PZ) info@nostoi-archeologia.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Luca Gallini",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "luca.gallini@ingpec.eu",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/722838",
+      "page": 1,
+      "document": "Osservazioni del Sig. Ing. Luca Gallini in data 21/11/2022",
+      "excerpt": "tel +39 0541 378109 fax +39 0541 476666 inggalliniluca@gmail.com luca.gallini@ingpec.eu"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "inggalliniluca@gmail.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/722838",
+      "page": 1,
+      "document": "Osservazioni del Sig. Ing. Luca Gallini in data 21/11/2022",
+      "excerpt": "tel +39 0541 378109 fax +39 0541 476666 inggalliniluca@gmail.com luca.gallini@ingpec.eu"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0541378109",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/722838",
+      "page": 1,
+      "document": "Osservazioni del Sig. Ing. Luca Gallini in data 21/11/2022",
+      "excerpt": "Viale Tripoli n.250 - 47921 Rimini (RN) tel +39 0541 378109 fax +39 0541 476666"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "DNV Italy S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "054221859",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/855570",
+      "page": 4,
+      "document": "Integrazioni del 01/06/2023 - Studio di producibilità dell'impianto _ LAYOUT B REV01",
+      "excerpt": "Imola BO, Italy Tel: +39 0542 21859"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Marbella S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "marbella@pec.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/881311",
+      "page": 3,
+      "document": "Osservazioni del Comune di Rimini in data 30/06/2023",
+      "excerpt": "Marbella S.r.l. PEC: marbella@pec.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Oreste D'Addese",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0683138289",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/855549",
+      "page": 10,
+      "document": "Integrazioni del 01/06/2023 - Soluzione di connessione e benestare TERNA",
+      "excerpt": "Contatti: Ing. Oreste D'Addese Tel. 06 8313 8289"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "24 mesi",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": {
+   "text": "24 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 90 giorni (circa 3 mesi) (3), 3 giorni (3), 6 mesi (3)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1421149",
+    "page": 312,
+    "document": "Relazione tecnica generale dell'impianto",
+    "excerpt": "geofisiche, geotecniche e di rischio UXO in mare e a terra, in accordo alle date schedulate i tempi di complessivi necessari per la realizzazione del parco eolico sono stimabili in 24 mesi; ▪"
+   }
+  },
+  "milestones": [
+   {
+    "label": "Inizio lavori",
+    "date": "07/2023",
+    "iso": "2023-07",
+    "nature": "campo presunto di piano di sicurezza o notifica",
+    "certain": false,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/704247",
+     "page": 76,
+     "document": "Sintesi non tecnica dello Studio di Impatto Ambientale",
+     "excerpt": "geotecniche in mare. L’inizio lavori è previsto a luglio 2023 e l’impianto"
+    }
+   },
+   {
+    "label": "Fine lavori",
+    "date": "01/07/2023",
+    "iso": "2023-07-01",
+    "nature": "campo presunto di piano di sicurezza o notifica",
+    "certain": false,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/717907",
+     "page": 4,
+     "document": "Osservazioni del Sig. Marco Magnani in data 08/11/2022",
+     "excerpt": "Con riferimento alla durata della concessione demaniale, essa risulterebbe pari a 30 anni, a decorrere dal 30 giugno 2020. Le date stimate di inizio / fine lavori sono rispettivamente 01/07/2023 e “entro 2025” con relati"
+    }
+   }
+  ],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 263,
+  "pagine": 8744,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Energia Wind 2020 S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 330.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "RN",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Emilia-Romagna",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "641 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
