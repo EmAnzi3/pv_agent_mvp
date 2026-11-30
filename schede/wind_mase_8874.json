@@ -1,0 +1,189 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_8874",
+ "title": "Progetto di una centrale eolica offshore denominata \"Del Toro 2\", di potenza di 292,8 MW, costituita da 24 generatori a turbina eolica con una capacità di 12,2 MW ciascuna, posizionata in uno specchio d'acqua ad una profondità maggiore di 2500 m al largo della Sardegna sudoccidentale.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8874",
+ "source": "mase",
+ "updated": "2026-11-30",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "292,8 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8874",
+    "excerpt": "292,8 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "24",
+   "status": "da verificare",
+   "sub": "12,20 MW ciascuno · diametro rotore 225 m · Valore più ricorrente negli elaborati; altri valori: 12 (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/699635",
+    "page": 16,
+    "document": "Osservazioni della Regione Autonoma della Sardegna assessorato della difesa dell'ambiente in data 29/08/2022",
+    "excerpt": "L'intervento prevede la realizzazione di una centrale eolica off-shore, della potenza installata di 292,8 MVA, basata su n. 24 aerogeneratori della potenza elettrica nominale di 12.200 kW cadauno, su piattaforme galleggi"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Fotovoltaico galleggiante",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/699635",
+    "page": 1,
+    "document": "Osservazioni della Regione Autonoma della Sardegna assessorato della difesa dell'ambiente in data 29/08/2022",
+    "excerpt": "MW, costituita da n. 24 generatori a turbina eolica galleggiante, brevettata da Seawind, della potenza"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sardegna",
+  "provincia": "SU",
+  "comuni": [
+   "Calasetta",
+   "Sant'Anna Arresi",
+   "Carloforte",
+   "Portoscuso"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Calasetta%2C+SU%2C+Sardegna",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Seawind Italia S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "seawinditaliasrl@pec.it",
+     "occurrences": 5,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/696624",
+      "page": 1,
+      "document": "Parere del Ministero della Cultura - Soprintendenza speciale per il Piano Nazionale di Ripresa e Resilienza in data 25/07/2022",
+      "excerpt": "-h Seawind Italia S.r.l. (seawinditaliasrl@pec.it)"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8874"
+   }
+  },
+  {
+   "name": "Dott. Ing. Sesto Avolio",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/663614",
+    "page": 1,
+    "document": "Relazione generale",
+    "excerpt": "Gruppo progettazione: Dott. Ing. Sesto Avolio"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 59,
+  "pagine": 569,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Seawind Italia S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 292.8,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "SU",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sardegna",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "12 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
