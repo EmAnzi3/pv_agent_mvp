@@ -5,7 +5,7 @@
  "title": "Progetto di un impianto eolico offshore denominato \"Med Wind Grecale\" (lotto Nord-Est) con potenza pari a 698,25 MW e relative opere di connessione alla RTN, localizzato nel Canale di Sicilia e nelle Province di Trapani e Palermo.",
  "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11241",
  "source": "mase",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sintesi": [
   {
    "key": "potenza",
@@ -24,7 +24,7 @@
    "label": "Aerogeneratori",
    "value": "190",
    "status": "da verificare",
-   "sub": "3,67 MW ciascuno · altezza mozzo 180 m · Valore più ricorrente negli elaborati; altri valori: 45 (48), 5 (9), 31 (7)",
+   "sub": "3,67 MW ciascuno · altezza mozzo 167,6 m · diametro rotore 52 m · Valore più ricorrente negli elaborati; altri valori: 45 (51), 5 (11), 31 (10)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1181562",
     "page": 5,
@@ -47,14 +47,14 @@
   {
    "key": "cantiere",
    "label": "Durata cantiere",
-   "value": "7 mesi",
+   "value": "6 mesi",
    "status": "da verificare",
-   "sub": "Valore più ricorrente negli elaborati; altri valori: 6 mesi (7), 5 mesi (5), 190 settimane (circa 44 mesi) (3)",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 7 mesi (9), 5 mesi (6), 190 settimane (circa 44 mesi) (4)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1181572",
-    "page": 265,
+    "page": 84,
     "document": "Progetto del Parco Eolico Offshore Med Wind - Lotto Nord Est",
-    "excerpt": " realizzazione Stazioni Elettriche (sezionamento e compensazione e utenza): circa 7 mesi. Per maggiori dettagli si rimanda al Cronoprogramma di progetto (Doc No. P0040634-a-H6)."
+    "excerpt": "necessarie delle navi con delle gru sottomarine con una capacità > 600 tonnellate e il tempo previsto per finalizzare questo lavoro per entrambe le OSS è pari a 5 mesi, arrotondato cautelativamente a 6 mesi. Per maggiori"
    }
   }
  ],
@@ -127,9 +127,9 @@
    "office": null,
    "contacts": [],
    "source": {
-    "url": "https://va.mite.gov.it/File/Documento/1181212",
+    "url": "https://va.mite.gov.it/File/Documento/1179722",
     "page": 1,
-    "document": "Ipotesi Fattibilità Elettrodotto380kV CARACOLI-PARTINICO",
+    "document": "documento",
     "excerpt": "PROPONENTE: BiProject Srl"
    }
   },
@@ -148,7 +148,7 @@
     {
      "type": "PEC",
      "value": "medwindgrecale@pec.totoholding.it",
-     "occurrences": 2,
+     "occurrences": 3,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/1251652",
       "page": 1,
@@ -159,7 +159,7 @@
     {
      "type": "E-mail",
      "value": "g.cillo@medwind.it",
-     "occurrences": 1,
+     "occurrences": 2,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/1318317",
       "page": 4,
@@ -334,7 +334,7 @@
    }
   },
   {
-   "name": "Rina S.p.A.",
+   "name": "Rina Consulting S.p.A.",
    "kind": "società",
    "roles": [],
    "vat": null,
@@ -346,14 +346,38 @@
     {
      "type": "E-mail",
      "value": "rinaconsulting@rina.org",
-     "occurrences": 87,
+     "occurrences": 148,
      "source": {
-      "url": "https://va.mite.gov.it/File/Documento/1181562",
+      "url": "https://va.mite.gov.it/File/Documento/1318340",
       "page": 1,
-      "document": "Progetto Preliminare dei Ripristini Vegetazionali",
+      "document": "Integrazioni del 10/10/2025 - Verifica Interesse Archeologico",
       "excerpt": "RINA Consulting S.p.A. | Società soggetta a direzione e coordinamento amministrativo e finanziario del socio unico RINA S.p.A. Via Cecchi, 6 - 16129 GENOVA | P. +39 010 31961 | rinaconsulting@rina.org | www.rina.org"
      }
     },
+    {
+     "type": "E-mail",
+     "value": "rinaconsulting@rinaconsulting.org",
+     "occurrences": 11,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1318338",
+      "page": 1,
+      "document": "Integrazioni del 10/10/2025 - Carta Geomorfologica e Geohazard Cavidotto Sud",
+      "excerpt": "RINA Consulting S.p.A. | Via Cecchi, 6 - 16129 Genova | P. +39 010 31961 | rinaconsulting@rinaconsulting.org | www.rinaconsulting.org"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Rina S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
     {
      "type": "E-mail",
      "value": "consulting@rina.org",
@@ -404,8 +428,8 @@
    "source": null
   },
   {
-   "name": "Rina Consulting S.p.A.",
-   "kind": "società",
+   "name": "Dott. Roberto La Rocca",
+   "kind": "persona",
    "roles": [],
    "vat": null,
    "vat_group": false,
@@ -414,14 +438,14 @@
    "office": null,
    "contacts": [
     {
-     "type": "E-mail",
-     "value": "rinaconsulting@rinaconsulting.org",
-     "occurrences": 11,
+     "type": "Telefono",
+     "value": "3346476280",
+     "occurrences": 2,
      "source": {
-      "url": "https://va.mite.gov.it/File/Documento/1318338",
-      "page": 1,
-      "document": "Integrazioni del 10/10/2025 - Carta Geomorfologica e Geohazard Cavidotto Sud",
-      "excerpt": "RINA Consulting S.p.A. | Via Cecchi, 6 - 16129 Genova | P. +39 010 31961 | rinaconsulting@rinaconsulting.org | www.rinaconsulting.org"
+      "url": "https://va.mite.gov.it/File/Documento/1246183",
+      "page": 2,
+      "document": "Parere della Regione Siciliana, in data 14/04/2025",
+      "excerpt": "St i 3298190087 - x 5 K er , anza Piano 2 Tel. 3346476280 Durata procedimento (ove non previsto da leggi o regolamenti è di 30 giorni)"
      }
     }
    ],
@@ -438,6 +462,17 @@
    "office": null,
    "contacts": [
     {
+     "type": "PEC",
+     "value": "medwindtramontana@pec.totoholding.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1319384",
+      "page": 2,
+      "document": "Parere della Provincia Regionale di Trapani DEL 28/10/2025",
+      "excerpt": "e, p.c. Alla Società Med Wind Tramontana S.r.l. PEC: medwindtramontana@pec.totoholding.it"
+     }
+    },
+    {
      "type": "Telefono",
      "value": "0254118173",
      "occurrences": 1,
@@ -450,6 +485,30 @@
     }
    ],
    "source": null
+  },
+  {
+   "name": "Concrete S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0498754720",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1181413",
+      "page": 30,
+      "document": "Relazione sulle strutture e opere civili",
+      "excerpt": "http://www.concrete.it Rivenditore: CONCRETE SRL - Via della Pieve 19 - 35121 Padova - tel.049-8754720"
+     }
+    }
+   ],
+   "source": null
   }
  ],
  "stato": null,
@@ -457,7 +516,7 @@
  "registro": null,
  "tempistica": {
   "righe": [],
-  "durata_cantiere": "7 mesi",
+  "durata_cantiere": "6 mesi",
   "autorizzazione": null,
   "note": [
    "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
@@ -473,16 +532,16 @@
   "unit": "month",
   "months": 1,
   "source": {
-   "url": "https://va.mite.gov.it/File/Documento/1318297",
-   "page": 74,
-   "document": "Integrazioni del 10/10/2025 - Rapporto su Impatto Ambientale",
+   "url": "https://va.mite.gov.it/File/Documento/1181414",
+   "page": 10,
+   "document": "Cronoprogramma generale",
    "excerpt": ""
   },
   "asse": null,
   "duration": {
    "text": "1 mese",
    "status": "da verificare",
-   "hint": "Valore più ricorrente negli elaborati; altri valori: 7 mesi (8), 6 mesi (7), 20 giorni (7)",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 6 mesi (9), 7 mesi (9), 20 giorni (8)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1181572",
     "page": 265,
@@ -496,20 +555,15 @@
    "url": "https://va.mite.gov.it/File/Documento/1181414"
   },
   "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente). Il documento è indicato sotto.",
-  "altri": [
-   {
-    "document": "Cronoprogramma generale",
-    "url": "https://va.mite.gov.it/File/Documento/1181414"
-   }
-  ],
+  "altri": [],
   "durate_fasi": [],
   "metodo": null
  },
  "documentazione": {
   "documenti": 488,
-  "pagine": 11181,
-  "completa": false,
-  "da_leggere": 188
+  "pagine": 14704,
+  "completa": true,
+  "da_leggere": 0
  },
  "confronto": [
   {
@@ -520,7 +574,7 @@
   {
    "campo": "power_mw",
    "valore_attuale": 698.25,
-   "esito": "conflittuale"
+   "esito": "confermato"
   },
   {
    "campo": "municipalities",
@@ -549,7 +603,7 @@
   },
   {
    "label": "Recapiti",
-   "reason": "107 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "258 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
