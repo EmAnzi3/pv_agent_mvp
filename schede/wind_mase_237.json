@@ -1,0 +1,396 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_237",
+ "title": "Centrale eolica off-shore Golfo di Manfredonia (FG)",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/237",
+ "source": "mase",
+ "updated": "2026-11-30",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "da documenti",
+   "value": "300 MW",
+   "sub": "Dagli elaborati (13 occorrenze); il titolo non indica la potenza; altri valori: 150 MW, 195 MW, 600 MW",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12809",
+    "page": 129,
+    "document": "SIA - Relazione",
+    "excerpt": "Questa opzione è quella prescelta per lo stato di progetto. La centrale oggetto di questo studio ha una potenza nominale complessiva di 300 MW. Nell’ipotesi di progetto si considera la disposizione di 100 turbine da 3,0 "
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "100",
+   "status": "da verificare",
+   "sub": "3,00 MW ciascuno · altezza mozzo 90 m · diametro rotore 90 m · Valore più ricorrente negli elaborati; altri valori: 65 (17), 35 (7), 36 (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1383952",
+    "page": 2,
+    "document": "Decreto Direttoriale - Centrale eolica offshore nel Golfo di Manfredonia",
+    "excerpt": "comuni di Manfredonia (FG), Zapponeta (FG) e Margherita di Savoia (BT), e prevede l’installazione di 100 aerogeneratori, disposti in 6 file parallele, con una potenza complessiva installata dell’impianto di circa 300 MWe"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1383952",
+    "page": 1,
+    "document": "Decreto Direttoriale - Centrale eolica offshore nel Golfo di Manfredonia",
+    "excerpt": "Progetto di un impianto off-shore per la produzione"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "18 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 24 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/57413",
+    "page": 4,
+    "document": "Allegato C: Relazione di producibilità",
+    "excerpt": "l’operazione di ricostruzione dei dati. Data la consistenza temporale delle rilevazioni disponibili (circa 18 mesi) ed al fine di dare maggior consistenza nel tempo ai risultati, si è provveduto a valutare la ventosità d"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Puglia",
+  "provincia": "FG",
+  "comuni": [
+   "Zapponeta",
+   "Manfredonia",
+   "Margherita Di Savoia"
+  ],
+  "coordinate": {
+   "lat": 41.47361,
+   "lon": 15.93917,
+   "tipo": "coordinate del sito dichiarate negli elaborati (39 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/57407",
+    "page": 75,
+    "document": "Relazione tecnica illustrativa di progetto",
+    "excerpt": "ubicazione del giunto terra-mare, situato all’interno della costa a circa 150-200 m dalla battigia nel punto di coordinate 41°28’25”N 15°56’21”E, anch’esso descritto nel report fotografico dell’Allegato H. Il giunto è co"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.47361,15.93917",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": {
+   "lat": 41.48796,
+   "lon": 16.08625,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/57413",
+    "page": 22,
+    "document": "Allegato C: Relazione di producibilità",
+    "excerpt": "590.752"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.48796,16.08625"
+  },
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Energy S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Proponente",
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "trevienergy@trevispa.com",
+     "occurrences": 880,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12809",
+      "page": 1,
+      "document": "SIA - Relazione",
+      "excerpt": "TREVI – Energy S.p.A. - 201, Via Larga - 47023 Cesena (FC) - Italy - Tel 0547/319311 - Fax 0547/318542 – Email trevienergy@trevispa.com"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "trevienergy@trevienergy.it",
+     "occurrences": 871,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/57407",
+      "page": 1,
+      "document": "Relazione tecnica illustrativa di progetto",
+      "excerpt": "TREVI Energy S.p.A. - 201, Via Larga - 47522 Cesena (FC) - Italy - Tel 0547/319311 - Fax 0547/318542 – Email trevienergy@trevienergy.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "fpallotti@trevispa.com",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12809",
+      "page": 1,
+      "document": "SIA - Relazione",
+      "excerpt": "Fax.0547-318542 e-mail:fpallotti@trevispa.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0547319311",
+     "occurrences": 1752,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12809",
+      "page": 1,
+      "document": "SIA - Relazione",
+      "excerpt": "TREVI – Energy S.p.A. - 201, Via Larga - 47023 Cesena (FC) - Italy - Tel 0547/319311 - Fax 0547/318542 – Email trevienergy@trevispa.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/237"
+   }
+  },
+  {
+   "name": "Ing. Michele Antonio Trovato",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12817",
+    "page": 1,
+    "document": "SIA - Allegato H: Progetto Preliminare delle Infrastrutture Elettriche",
+    "excerpt": "Progettista: Ing. Michele Antonio Trovato"
+   }
+  },
+  {
+   "name": "Ing. Girolamo Mauro Gentile",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12813",
+    "page": 1,
+    "document": "SIA - Allegato D: Individuazione caratteristiche del moto ondoso al largo di Manfredonia",
+    "excerpt": "Progettista: Ing. Girolamo Mauro Gentile"
+   }
+  },
+  {
+   "name": "Italprogetti S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12815",
+    "page": 1,
+    "document": "SIA - Allegato F: Dimensionamento delle fondazioni per gli Aerogeneratori",
+    "excerpt": "Progettista:"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Arch. Piero Aebischer",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "aebischer@benicuiturali.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/106604",
+      "page": 14,
+      "document": "Parere del MIBAC del 15/06/2012",
+      "excerpt": "per Il Dirigente del Servizio IV (Giusta delega D.D.G. del 30 aprile 2012); Arch, Clarice MARSANO | . Responsabile del Procedimento: UO-T.T. n. 1 - Arch. Piero AEBISCHER (tel. 06/58434681|- fax 06/58434416 - 4499; e-mail"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0658434681",
+     "occurrences": 8,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/106603",
+      "page": 2,
+      "document": "Parere del MIBACT del 02/07/2010",
+      "excerpt": "ResponmbDe di Frosedino: Arch. Piero AEBISCHER (tel. 06/58434681 - Pix 06/3 8434616; “e-mail: aisi etisoner@pnbane, benicar) 2"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Finanziaria Industriale S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@trevispa.com",
+     "occurrences": 5,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12809",
+      "page": 263,
+      "document": "SIA - Relazione",
+      "excerpt": "TREVI – Finanziaria Industriale S.p.A. - 201, Via Larga - 47023 Cesena (FC) - Italy - Tel 0547/319311 - Fax 0547/318542 – Email info@trevispa.com"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Michele Cagnazzo",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "051283432",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12806",
+      "page": 1,
+      "document": "Avviso al Pubblico su  \"Italia Oggi\" del 27 Marzo 2008",
+      "excerpt": "Pi Perintormazioni: Dott. Michele Cagnazzo tel. 051 283432"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "18 mesi",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": {
+   "text": "18 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 3 giorni (1), 24 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/57413",
+    "page": 4,
+    "document": "Allegato C: Relazione di producibilità",
+    "excerpt": "l’operazione di ricostruzione dei dati. Data la consistenza temporale delle rilevazioni disponibili (circa 18 mesi) ed al fine di dare maggior consistenza nel tempo ai risultati, si è provveduto a valutare la ventosità d"
+   }
+  },
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 73,
+  "pagine": 2517,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Trevi Energy S.p.A.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 195.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "MATTINATA, MONTE SANT'ANGELO, MANFREDONIA, ZAPPONETA, MARGHERITA DI SAVOIA, LIMITATAMENTE VIESTE, BARLETTA",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "FG",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Puglia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Potenza",
+   "reason": "non indicata nel titolo: valore ricavato dagli elaborati"
+  },
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "188 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
