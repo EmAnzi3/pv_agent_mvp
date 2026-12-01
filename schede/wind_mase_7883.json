@@ -1,0 +1,176 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_7883",
+ "title": "Progetto di un impianto eolico denominato \"Parco eolico di Mazara del Vallo\", della potenza complessiva di 66 MW situato nel comune di Mazara del Vallo (TP). Modifiche progettuali inerente le modalità di attraversamento dei corsi d'acqua.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7883",
+ "source": "mase",
+ "updated": "2026-12-01",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "66 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7883",
+    "excerpt": "66 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "3",
+   "status": "da verificare",
+   "sub": "22,00 MW ciascuno · diametro rotore 132 m · Valore più ricorrente negli elaborati; altri valori: 24 (4), 30 (3)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/490747",
+    "page": 6,
+    "document": "060A-AP11-Lista_di_controllo_signed",
+    "excerpt": "- il secondo gruppo composto da 3 aerogeneratori da 3 MW ciascuno, modello Vestas V126, autorizzato con D.R.S. di A.U. n. 697 del 08/11/2016, rilasciato dal Dipartimento Regionale"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sicilia",
+  "provincia": "TP",
+  "comuni": [
+   "Mazara Del Vallo"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Mazara+Del+Vallo%2C+TP%2C+Sicilia",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "VRG Wind 060 S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "02219610819",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Alessandro Algardi 4 20148 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "vrgwind060@legalmail.it",
+     "occurrences": 35,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/490747",
+      "page": 1,
+      "document": "060A-AP11-Lista_di_controllo_signed",
+      "excerpt": "Piazza Manifattura, 1 – 38068 Rovereto (TN) Tel. +39 0464 625100 - Fax +39 0464 625101 - PEC vrgwind060@legalmail.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0464625100",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/490771",
+      "page": 1,
+      "document": "ALL23_Istanza-Assessorato_Energia-Variante_posa_elettrodotto-tratti_attraversamento_fiumara_Mazaro-torrente_Iu",
+      "excerpt": "38068 Rovereto (TN) Capitale Soc. 10.000,00 euro i.v. ape ie ter i Tel. +39 0464 625100 Reg. Imprese di Trento e C.F. 02219610819 ù fon"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7883"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": {
+   "text": "20 giorni",
+   "status": "da documenti",
+   "hint": null,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/490749",
+    "page": 19,
+    "document": "ALL1_060A-CE01-Relazione_tecnica_Signed",
+    "excerpt": "sinistra dell’area di cantiere, per garantire il pubblico transito in sicurezza I lavori avranno una durata presunta di circa 20 giorni per ciascuna toc comprensive di tutte le lavorazioni."
+   }
+  },
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 30,
+  "pagine": 155,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "vrg wind 060 srl",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 66.0,
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "MAZARA DEL VALLO",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "TP",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sicilia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "47 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
