@@ -1,0 +1,517 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_8348",
+ "title": "Progetto di un impianto eolico denominato \"Piano della Spina\", composto da 10 aerogeneratori di potenza nominali pari a 6,2 MW, per una potenza complessiva di 62 MW, da realizzarsi nei Comuni di Forenza (PZ) e Maschito (PZ), con opere di connessione alla RTN ricadenti anche nel Comune di Palazzo San Gervasio (PZ), come modificato con le integrazioni del 26.06.2024.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8348",
+ "source": "mase",
+ "updated": "2026-12-01",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "da documenti",
+   "value": "6,2 MW",
+   "sub": "Valore ricorrente negli elaborati (19 volte); il titolo riporta 62 MW (probabile refuso).",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1116902",
+    "page": 106,
+    "document": "Integrazioni del 26/06/2024 - Relazione Generale",
+    "excerpt": "L’impianto eolico “Piano della Spina” presenta i seguenti componenti principali: • 10 aerogeneratori Vestas V162 da 6,2MW di potenza nominale con altezza mozzo di 125m;"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "10",
+   "status": "da verificare",
+   "sub": "0,62 MW ciascuno · altezza mozzo 125 m · diametro rotore 162 m · Valore più ricorrente negli elaborati; altri valori: 16 (32), 5 (9), 6 (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1116902",
+    "page": 7,
+    "document": "Integrazioni del 26/06/2024 - Relazione Generale",
+    "excerpt": "La presente revisione del progetto, “Progetto Ottimizzato”, raccoglie tutte le modifiche precedentemente elencate e prevede l’installazione di 10 aerogeneratori di grande taglia. Lo studio del sito ha suggerito di adotta"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "12 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 32 settimane (circa 7 mesi) (2), 20 mesi (2), 3 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1116902",
+    "page": 104,
+    "document": "Integrazioni del 26/06/2024 - Relazione Generale",
+    "excerpt": "La costruzione dell’intero parco eolico prevede circa 12 mesi e la vendita inizia al termine dei collaudi, circa un mese dopo."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Basilicata",
+  "provincia": "PZ",
+  "comuni": [
+   "Forenza",
+   "Maschito"
+  ],
+  "coordinate": {
+   "lat": 40.0,
+   "lon": 10.0,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (20 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1117003",
+    "page": 1,
+    "document": "Integrazioni del 26/06/2024 - Interferenza del progetto con i siti individuati dalla L.R. 54/2015 : Siti UNESCO",
+    "excerpt": "20.000 40.000"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.00000,10.00000",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "EN Power S.r.l.s.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1117043",
+    "page": 3,
+    "document": "Integrazioni del 26/06/2024 - Piano di Manutenzione e Gestione dell'Impianto.",
+    "excerpt": "Committente: EN POWER S.r.l.s."
+   }
+  },
+  {
+   "name": "EN.POWER Energy One S.r.l.s.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "en.powerenergyonesrlr@pec.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1116902",
+      "page": 3,
+      "document": "Integrazioni del 26/06/2024 - Relazione Generale",
+      "excerpt": "Indirizzo PEC: en.powerenergyonesrlr@pec.it"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/657372",
+    "page": 5,
+    "document": "SIA:Quadro programmatico",
+    "excerpt": "Proponente dell’iniziativa è la società EN.POWER Energy One srls. Gli aerogeneratori saranno collegati tra di loro mediante un cavidotto in media tensione interrato"
+   }
+  },
+  {
+   "name": "Dott. Ing. Rocco Sileo",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1116996",
+    "page": 32,
+    "document": "Integrazioni del 26/06/2024 - SIA - Sintesi non Tecnica",
+    "excerpt": "Il Progettista Dott. Ing. Rocco Sileo"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Ing. Paolo Battistella",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "battistella.paolo@gmail.com",
+     "occurrences": 15,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1116902",
+      "page": 2,
+      "document": "Integrazioni del 26/06/2024 - Relazione Generale",
+      "excerpt": "Via Marconi 69 – Casalecchio di Reno battistella.paolo@gmail.com"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ginevra S.r.l.s.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "3473581207",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1116911",
+      "page": 107,
+      "document": "Integrazioni del 26/06/2024 - Relazione Specialistica-Studio Anemologico.",
+      "excerpt": "Via Celso 34 - 83040 - GESUALDO [Avellino] tel. 347.3581207 PI: 030048120640"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "8 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Costruzione Piazzole e fondazioni",
+    "start": 0.0,
+    "end": 4.62,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Installazione delle Torri",
+    "start": 1.84,
+    "end": 6.69,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Verifiche e controlli",
+    "start": 5.76,
+    "end": 7.39,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Costruzione e allaccio sottostazione",
+    "start": 0.0,
+    "end": 4.16,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Entrata in funzione impianto eolico",
+    "start": 7.38,
+    "end": 7.62,
+    "level": 0,
+    "summary": true
+   },
+   {
+    "name": "Ditta/Società",
+    "start": 2.14,
+    "end": 7.63,
+    "level": 1,
+    "summary": false
+   }
+  ],
+  "unit": "month",
+  "months": 7.63,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/657377",
+   "page": 18,
+   "document": "Screening di incidenza",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "1",
+     "start": 0.0,
+     "end": 1.0
+    },
+    {
+     "label": "2",
+     "start": 1.0,
+     "end": 2.0
+    },
+    {
+     "label": "3",
+     "start": 2.0,
+     "end": 3.0
+    },
+    {
+     "label": "4",
+     "start": 3.0,
+     "end": 4.0
+    },
+    {
+     "label": "5",
+     "start": 4.0,
+     "end": 5.0
+    },
+    {
+     "label": "6",
+     "start": 5.0,
+     "end": 6.0
+    },
+    {
+     "label": "7",
+     "start": 6.0,
+     "end": 7.0
+    },
+    {
+     "label": "8",
+     "start": 7.0,
+     "end": 8.0
+    },
+    {
+     "label": "9",
+     "start": 8.0,
+     "end": 9.0
+    },
+    {
+     "label": "10",
+     "start": 9.0,
+     "end": 10.0
+    },
+    {
+     "label": "11",
+     "start": 10.0,
+     "end": 11.0
+    },
+    {
+     "label": "12",
+     "start": 11.0,
+     "end": 12.0
+    },
+    {
+     "label": "13",
+     "start": 12.0,
+     "end": 13.0
+    },
+    {
+     "label": "14",
+     "start": 13.0,
+     "end": 14.0
+    },
+    {
+     "label": "15",
+     "start": 14.0,
+     "end": 15.0
+    },
+    {
+     "label": "16",
+     "start": 15.0,
+     "end": 16.0
+    },
+    {
+     "label": "17",
+     "start": 16.0,
+     "end": 17.0
+    },
+    {
+     "label": "18",
+     "start": 17.0,
+     "end": 18.0
+    },
+    {
+     "label": "19",
+     "start": 18.0,
+     "end": 19.0
+    },
+    {
+     "label": "20",
+     "start": 19.0,
+     "end": 20.0
+    },
+    {
+     "label": "21",
+     "start": 20.0,
+     "end": 21.0
+    },
+    {
+     "label": "22",
+     "start": 21.0,
+     "end": 22.0
+    },
+    {
+     "label": "23",
+     "start": 22.0,
+     "end": 23.0
+    },
+    {
+     "label": "24",
+     "start": 23.0,
+     "end": 24.0
+    },
+    {
+     "label": "25",
+     "start": 24.0,
+     "end": 25.0
+    },
+    {
+     "label": "26",
+     "start": 25.0,
+     "end": 26.0
+    },
+    {
+     "label": "27",
+     "start": 26.0,
+     "end": 27.0
+    },
+    {
+     "label": "28",
+     "start": 27.0,
+     "end": 28.0
+    },
+    {
+     "label": "29",
+     "start": 28.0,
+     "end": 29.0
+    },
+    {
+     "label": "30",
+     "start": 29.0,
+     "end": 30.0
+    },
+    {
+     "label": "31",
+     "start": 30.0,
+     "end": 31.0
+    },
+    {
+     "label": "32",
+     "start": 31.0,
+     "end": 32.0
+    },
+    {
+     "label": "33",
+     "start": 32.0,
+     "end": 33.0
+    }
+   ],
+   "unita": "mesi"
+  },
+  "duration": {
+   "text": "12 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 32 settimane (circa 7 mesi) (2), 20 mesi (2), 3 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1116902",
+    "page": 104,
+    "document": "Integrazioni del 26/06/2024 - Relazione Generale",
+    "excerpt": "La costruzione dell’intero parco eolico prevede circa 12 mesi e la vendita inizia al termine dei collaudi, circa un mese dopo."
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "Integrazioni del 26/06/2024 - Cronoprogramma",
+   "url": "https://va.mite.gov.it/File/Documento/1116920"
+  },
+  "note": null,
+  "altri": [
+   {
+    "document": "Integrazioni del 26/06/2024 - Cronoprogramma",
+    "url": "https://va.mite.gov.it/File/Documento/1116920"
+   },
+   {
+    "document": "Cronoprogramma",
+    "url": "https://va.mite.gov.it/File/Documento/657242"
+   }
+  ],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 496,
+  "pagine": 4145,
+  "completa": false,
+  "da_leggere": 196
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "EN. POWER Energy One S.r.l.s",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 62.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "PALAZZO SAN GERVASIO, FORENZA",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "PZ",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Basilicata",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Potenza",
+   "reason": "il titolo riporta 62 MW, gli elaborati 6,2 MW"
+  },
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "1157 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
