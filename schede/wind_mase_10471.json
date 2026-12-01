@@ -1,0 +1,770 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_10471",
+ "title": "Impianto eolico costituito da 15 aerogeneratori da 6,6 MW per una potenza complessiva di 99 MW denominato \"Monti\" da realizzarsi nei Comuni di Monti e Olbia (OT).",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10471",
+ "source": "mase",
+ "updated": "2026-12-01",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "99 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10471",
+    "excerpt": "99 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "15",
+   "status": "da documenti",
+   "sub": "6,60 MW ciascuno · altezza mozzo 135 m · diametro rotore 172 m · Valore prevalente negli elaborati; altri valori: 3 (5), 12 (2), 16 (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1136195",
+    "page": 7,
+    "document": "Studio di Impatto Ambientale_Monti",
+    "excerpt": "costituisce lo “Studio di Impatto Ambientale” relativo al progetto “Parco eolico di Monti su Frassu”, composto da un totale di 15 aerogeneratori, ricadenti tutti nel territorio comunale di Monti, le cui parti tecnologich"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "57 settimane (circa 13 mesi)",
+   "status": "da documenti",
+   "sub": "Valore prevalente negli elaborati; altri valori: 18 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1136195",
+    "page": 60,
+    "document": "Studio di Impatto Ambientale_Monti",
+    "excerpt": "lavori, sulla scorta di valutazioni fatte relativamente al numero di squadre e di mezzi contemporaneamente presenti in cantiere, è di circa 57 settimane."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sardegna",
+  "provincia": "OT",
+  "comuni": [
+   "Monti",
+   "Olbia"
+  ],
+  "coordinate": {
+   "lat": 40.80161,
+   "lon": 9.36267,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (130 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1136050",
+    "page": 1,
+    "document": "Inquadramento Territoriale",
+    "excerpt": "Inquadramento Territoriale"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.80161,9.36267",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": {
+   "lat": 44.0,
+   "lon": 8.968,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1136126",
+    "page": 41,
+    "document": "Sezioni DIRAMAZIONE MNT05",
+    "excerpt": "re DIST.PARZIALI PROGETTO 2,617 5 8,996 8,720 29,000 44,000 8,968 5 8,996 5,650"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=44.00000,8.96800"
+  },
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Repsol Monti S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "repsolmonti@pec.it",
+     "occurrences": 65,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1136177",
+      "page": 1,
+      "document": "Corografia generale",
+      "excerpt": "F. e P. IVA: 17089551000 PEC: repsolmonti@pec.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10471"
+   }
+  },
+  {
+   "name": "Queequeg Renewables Due S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1136161",
+    "page": 2,
+    "document": "Computo metrico estimativo realizzazione",
+    "excerpt": "COMMITTENTE: Queequeg Renewables Due S.r.l. A R I P O R T A R E"
+   }
+  },
+  {
+   "name": "Ing. Giuseppe Pili",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "pilitec@gmail.com",
+     "occurrences": 30,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1136174",
+      "page": 2,
+      "document": "Relazione_predimensionamento_plinto_eolico_D25",
+      "excerpt": "Via Aosta n.1 – Nuoro pilitec@gmail.com"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1136174",
+    "page": 2,
+    "document": "Relazione_predimensionamento_plinto_eolico_D25",
+    "excerpt": "PROGETTISTA: Ing. Giuseppe Pili"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "13 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Allestimento del cantiere",
+    "start": 0.4,
+    "end": 0.66,
+    "level": 1,
+    "summary": false,
+    "duration": "7 g"
+   },
+   {
+    "name": "Sezionamento impianti e scollegamento della rete",
+    "start": 0.63,
+    "end": 0.89,
+    "level": 1,
+    "summary": false,
+    "duration": "7 g"
+   },
+   {
+    "name": "Disinstallazione aerogeneratori",
+    "start": 0.86,
+    "end": 3.53,
+    "level": 0,
+    "summary": true,
+    "duration": "80 g"
+   },
+   {
+    "name": "Smontaggio aerogeneratori",
+    "start": 0.86,
+    "end": 3.53,
+    "level": 1,
+    "summary": false,
+    "duration": "80 g"
+   },
+   {
+    "name": "Riduzione dimensionale dei componenti",
+    "start": 1.02,
+    "end": 3.37,
+    "level": 1,
+    "summary": false,
+    "duration": "70 g"
+   },
+   {
+    "name": "Rimozione linee elettrcihe interrate",
+    "start": 0.86,
+    "end": 5.84,
+    "level": 0,
+    "summary": true,
+    "duration": "150 g"
+   },
+   {
+    "name": "Aperture trincee di scavo",
+    "start": 0.86,
+    "end": 4.85,
+    "level": 1,
+    "summary": false,
+    "duration": "120 g"
+   },
+   {
+    "name": "Sfilaggio e recupero cavi elettrici",
+    "start": 0.86,
+    "end": 5.84,
+    "level": 1,
+    "summary": false,
+    "duration": "150 g"
+   },
+   {
+    "name": "Demolizione fondazioni",
+    "start": 4.16,
+    "end": 7.98,
+    "level": 0,
+    "summary": true,
+    "duration": "115 g"
+   },
+   {
+    "name": "Apertura scavi fondazioni",
+    "start": 4.16,
+    "end": 6.17,
+    "level": 1,
+    "summary": false,
+    "duration": "60 g"
+   },
+   {
+    "name": "Demolizione fondazioni in c.a.",
+    "start": 6.13,
+    "end": 7.98,
+    "level": 1,
+    "summary": false,
+    "duration": "55 g"
+   },
+   {
+    "name": "Eliminazione viabilità di servizio",
+    "start": 7.95,
+    "end": 12.6,
+    "level": 0,
+    "summary": true,
+    "duration": "140 g"
+   },
+   {
+    "name": "Riduzione/eliminazione di careggiate stradali",
+    "start": 7.95,
+    "end": 8.97,
+    "level": 1,
+    "summary": false,
+    "duration": "30 g"
+   },
+   {
+    "name": "Scavo massicciata stradale",
+    "start": 8.94,
+    "end": 9.96,
+    "level": 1,
+    "summary": false,
+    "duration": "30 g"
+   },
+   {
+    "name": "Riempimenti",
+    "start": 9.93,
+    "end": 10.62,
+    "level": 1,
+    "summary": false,
+    "duration": "20 g"
+   },
+   {
+    "name": "Stabilizzazione scarpate",
+    "start": 10.59,
+    "end": 11.61,
+    "level": 1,
+    "summary": false,
+    "duration": "30 g"
+   },
+   {
+    "name": "Opere di verde",
+    "start": 11.57,
+    "end": 12.6,
+    "level": 1,
+    "summary": false,
+    "duration": "30 g"
+   },
+   {
+    "name": "Dismissione SE Utente (SEU)",
+    "start": 7.95,
+    "end": 9.46,
+    "level": 0,
+    "summary": true,
+    "duration": "45 g"
+   },
+   {
+    "name": "Scavo massicciata stradale",
+    "start": 7.95,
+    "end": 8.08,
+    "level": 1,
+    "summary": false,
+    "duration": "3 g"
+   },
+   {
+    "name": "Eliminazione cavi interrati",
+    "start": 8.04,
+    "end": 8.41,
+    "level": 1,
+    "summary": false,
+    "duration": "10 g"
+   },
+   {
+    "name": "Demolizione opere edili",
+    "start": 8.37,
+    "end": 8.64,
+    "level": 1,
+    "summary": false,
+    "duration": "7 g"
+   },
+   {
+    "name": "Smantellamento apparecciature elettromecchaniche",
+    "start": 8.61,
+    "end": 8.87,
+    "level": 1,
+    "summary": false,
+    "duration": "7 g"
+   },
+   {
+    "name": "Demolizione basamenti in c.a.",
+    "start": 8.84,
+    "end": 9.14,
+    "level": 1,
+    "summary": false,
+    "duration": "8 g"
+   },
+   {
+    "name": "Rinaturalizzazione delle aree",
+    "start": 9.1,
+    "end": 9.46,
+    "level": 1,
+    "summary": false,
+    "duration": "10 g"
+   },
+   {
+    "name": "Chiusura del cantiere",
+    "start": 12.56,
+    "end": 13.22,
+    "level": 0,
+    "summary": true,
+    "duration": "19 g"
+   },
+   {
+    "name": "Rimozione materiali e apprestamenti",
+    "start": 12.56,
+    "end": 12.73,
+    "level": 1,
+    "summary": false,
+    "duration": "4 g"
+   },
+   {
+    "name": "Ripristino aree logistiche di cantiere",
+    "start": 12.69,
+    "end": 13.22,
+    "level": 1,
+    "summary": false,
+    "duration": "15 g"
+   }
+  ],
+  "unit": "month",
+  "months": 13.22,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1136166",
+   "page": 9,
+   "document": "Cronoprogramma dismissione",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": "Week",
+   "etichette": [
+    {
+     "label": "1",
+     "start": 0.0,
+     "end": 0.231
+    },
+    {
+     "label": "2",
+     "start": 0.231,
+     "end": 0.462
+    },
+    {
+     "label": "3",
+     "start": 0.462,
+     "end": 0.692
+    },
+    {
+     "label": "4",
+     "start": 0.692,
+     "end": 0.923
+    },
+    {
+     "label": "5",
+     "start": 0.923,
+     "end": 1.154
+    },
+    {
+     "label": "6",
+     "start": 1.154,
+     "end": 1.385
+    },
+    {
+     "label": "7",
+     "start": 1.385,
+     "end": 1.615
+    },
+    {
+     "label": "8",
+     "start": 1.615,
+     "end": 1.846
+    },
+    {
+     "label": "9",
+     "start": 1.846,
+     "end": 2.077
+    },
+    {
+     "label": "10",
+     "start": 2.077,
+     "end": 2.308
+    },
+    {
+     "label": "11",
+     "start": 2.308,
+     "end": 2.538
+    },
+    {
+     "label": "12",
+     "start": 2.538,
+     "end": 2.769
+    },
+    {
+     "label": "13",
+     "start": 2.769,
+     "end": 3.0
+    },
+    {
+     "label": "14",
+     "start": 3.0,
+     "end": 3.231
+    },
+    {
+     "label": "15",
+     "start": 3.231,
+     "end": 3.462
+    },
+    {
+     "label": "16",
+     "start": 3.462,
+     "end": 3.692
+    },
+    {
+     "label": "17",
+     "start": 3.692,
+     "end": 3.923
+    },
+    {
+     "label": "18",
+     "start": 3.923,
+     "end": 4.154
+    },
+    {
+     "label": "19",
+     "start": 4.154,
+     "end": 4.385
+    },
+    {
+     "label": "20",
+     "start": 4.385,
+     "end": 4.615
+    },
+    {
+     "label": "21",
+     "start": 4.615,
+     "end": 4.846
+    },
+    {
+     "label": "22",
+     "start": 4.846,
+     "end": 5.077
+    },
+    {
+     "label": "23",
+     "start": 5.077,
+     "end": 5.308
+    },
+    {
+     "label": "24",
+     "start": 5.308,
+     "end": 5.538
+    },
+    {
+     "label": "25",
+     "start": 5.538,
+     "end": 5.769
+    },
+    {
+     "label": "26",
+     "start": 5.769,
+     "end": 6.0
+    },
+    {
+     "label": "27",
+     "start": 6.0,
+     "end": 6.231
+    },
+    {
+     "label": "28",
+     "start": 6.231,
+     "end": 6.462
+    },
+    {
+     "label": "29",
+     "start": 6.462,
+     "end": 6.692
+    },
+    {
+     "label": "30",
+     "start": 6.692,
+     "end": 6.923
+    },
+    {
+     "label": "31",
+     "start": 6.923,
+     "end": 7.154
+    },
+    {
+     "label": "32",
+     "start": 7.154,
+     "end": 7.385
+    },
+    {
+     "label": "33",
+     "start": 7.385,
+     "end": 7.615
+    },
+    {
+     "label": "34",
+     "start": 7.615,
+     "end": 7.846
+    },
+    {
+     "label": "35",
+     "start": 7.846,
+     "end": 8.077
+    },
+    {
+     "label": "36",
+     "start": 8.077,
+     "end": 8.308
+    },
+    {
+     "label": "37",
+     "start": 8.308,
+     "end": 8.538
+    },
+    {
+     "label": "38",
+     "start": 8.538,
+     "end": 8.769
+    },
+    {
+     "label": "39",
+     "start": 8.769,
+     "end": 9.0
+    },
+    {
+     "label": "40",
+     "start": 9.0,
+     "end": 9.231
+    },
+    {
+     "label": "41",
+     "start": 9.231,
+     "end": 9.462
+    },
+    {
+     "label": "42",
+     "start": 9.462,
+     "end": 9.692
+    },
+    {
+     "label": "43",
+     "start": 9.692,
+     "end": 9.923
+    },
+    {
+     "label": "44",
+     "start": 9.923,
+     "end": 10.154
+    },
+    {
+     "label": "45",
+     "start": 10.154,
+     "end": 10.385
+    },
+    {
+     "label": "46",
+     "start": 10.385,
+     "end": 10.615
+    },
+    {
+     "label": "47",
+     "start": 10.615,
+     "end": 10.846
+    },
+    {
+     "label": "48",
+     "start": 10.846,
+     "end": 11.077
+    },
+    {
+     "label": "49",
+     "start": 11.077,
+     "end": 11.308
+    },
+    {
+     "label": "50",
+     "start": 11.308,
+     "end": 11.538
+    },
+    {
+     "label": "51",
+     "start": 11.538,
+     "end": 11.769
+    },
+    {
+     "label": "52",
+     "start": 11.769,
+     "end": 12.0
+    },
+    {
+     "label": "53",
+     "start": 12.0,
+     "end": 12.231
+    },
+    {
+     "label": "54",
+     "start": 12.231,
+     "end": 12.462
+    },
+    {
+     "label": "55",
+     "start": 12.462,
+     "end": 12.692
+    },
+    {
+     "label": "56",
+     "start": 12.692,
+     "end": 12.923
+    },
+    {
+     "label": "57",
+     "start": 12.923,
+     "end": 13.154
+    },
+    {
+     "label": "58",
+     "start": 13.154,
+     "end": 13.385
+    }
+   ],
+   "unita": "settimane"
+  },
+  "duration": {
+   "text": "57 settimane (circa 13 mesi)",
+   "status": "da documenti",
+   "hint": "Valore prevalente negli elaborati; altri valori: 18 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1136195",
+    "page": 60,
+    "document": "Studio di Impatto Ambientale_Monti",
+    "excerpt": "lavori, sulla scorta di valutazioni fatte relativamente al numero di squadre e di mezzi contemporaneamente presenti in cantiere, è di circa 57 settimane."
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "Cronoprogramma dei Lavori di Esecuzione",
+   "url": "https://va.mite.gov.it/File/Documento/1136165"
+  },
+  "note": null,
+  "altri": [
+   {
+    "document": "Cronoprogramma dei Lavori di Esecuzione",
+    "url": "https://va.mite.gov.it/File/Documento/1136165"
+   }
+  ],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 163,
+  "pagine": 3398,
+  "completa": false,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Repsol Monti S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 99.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "MONTI, OLBIA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "SS",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sardegna",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Recapiti",
+   "reason": "353 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
