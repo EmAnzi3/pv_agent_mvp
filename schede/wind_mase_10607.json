@@ -1,0 +1,884 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_10607",
+ "title": "Progetto di integrale ricostruzione di un impianto eolico composto da 10 aerogeneratori di potenza unitaria pari 6,6 MW, per una potenza complessiva di 66 MW, e relative opere di connessione alla RTN nei Comuni di Faeto (FG) e Celle di San Vito (FG), nelle località \"Monte S. Vito - Ciuccia - Crepacore\", con smantellamento di 60 aerogeneratori di potenza in esercizio pari a 33,75 MW, come modificato con le integrazioni del 19/05/2025. Codice pratica MYTERNA n. 202202720.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10607",
+ "source": "mase",
+ "updated": "2026-12-01",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "da documenti",
+   "value": "6,6 MW",
+   "sub": "Valore ricorrente negli elaborati (471 volte); il titolo riporta 66 MW (probabile refuso).",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1048654",
+    "page": 2,
+    "document": "Avviso al Pubblico del 22/04/2024",
+    "excerpt": "prevede la realizzazione di un Progetto di Integrale Ricostruzione di n. 1 impianto eolico composto da 14 aerogeneratori da 6,6 MW per una potenza complessiva di 92,4 MW nei Comuni di Faeto e Celle di San Vito ed opere d"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "60",
+   "status": "da verificare",
+   "sub": "0,11 MW ciascuno · altezza mozzo 105 m · diametro rotore 155 m · Valore più ricorrente negli elaborati; altri valori: 10 (409), 14 (336), 9 (162)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1048654",
+    "page": 1,
+    "document": "Avviso al Pubblico del 22/04/2024",
+    "excerpt": "ed opere di connessione nel Comune di Celle di San Vito alle località “Monte S. Vito – Ciuccia-Crepacore” con smantellamento di n. 60 aerogeneratori di potenza in esercizio pari a 33,75 MW."
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "16 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 88 mesi (2), 18 mesi (2), 12 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1414671",
+    "page": 11,
+    "document": "Allegato al Decreto Direttoriale - Parere della CT PNRR-PNIEC dell'8 maggio 2026.",
+    "excerpt": "La durata dei lavori prevista, come da cronoprogramma, è pari a 16 mesi. Il Proponente stima che l’impianto avrà una vita utile di circa 25-30 anni, prevedendo solo interventi di controllo e manutenzione. Alla fine del"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Puglia",
+  "provincia": "FG",
+  "comuni": [
+   "Celle Di San Vito",
+   "Faeto"
+  ],
+  "coordinate": {
+   "lat": 41.30072,
+   "lon": 15.1803,
+   "tipo": "centro della tavola georeferenziata di progetto (92 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1261279",
+    "page": 217,
+    "document": "Integrazioni del 19/05/2025 - Relazione geologica",
+    "excerpt": "Integrazioni del 19/05/2025 - Relazione geologica"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.30072,15.18030",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Edison Rinnovabili S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "12921540154",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Foro Buonaparte 31 20121 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "rinnovabili@pec.edison.it",
+     "occurrences": 11,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1138882",
+      "page": 1,
+      "document": "Richiesta integrazioni MiC",
+      "excerpt": "Alla EDISON Rinnovabili S.p.A. rinnovabili@pec.edison.it"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "posta-certificata@pec.aruba.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1261360",
+      "page": 2,
+      "document": "Integrazioni del 19/05/2025 - Verifica preliminare ENAC",
+      "excerpt": "Da posta-certificata@pec.aruba.it <posta-certificata@pec.aruba.it>"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "opec210312.20250315102433.172902.977.1.53@pec.aruba.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1261360",
+      "page": 2,
+      "document": "Integrazioni del 19/05/2025 - Verifica preliminare ENAC",
+      "excerpt": "è stato consegnato nella casella di destinazione. Identificativo messaggio: opec210312.20250315102433.172902.977.1.53@pec.aruba.it"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "vega@pecditta.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1048623",
+      "page": 2,
+      "document": "Verifica preliminare ENAC",
+      "excerpt": "\"Istanza di valutazione di Parco Eolico di proprietà Edison Rinnovabili Spa, nei comuni di Faeto e Celle di San Vito (FG) Loc. \"Monte San Vito\"\" proveniente da \"vega@pecditta.com\""
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "opec21010.20231106152544.101456.701.1.59@pec.aruba.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1048623",
+      "page": 2,
+      "document": "Verifica preliminare ENAC",
+      "excerpt": "è stato consegnato nella casella di destinazione. Identificativo messaggio: opec21010.20231106152544.101456.701.1.59@pec.aruba.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "nicola.laonigro@edison.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1261360",
+      "page": 5,
+      "document": "Integrazioni del 19/05/2025 - Verifica preliminare ENAC",
+      "excerpt": "lemal sd nicola.laonigro@edison.it PEC rinnovabili@pec.edison.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10607"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Vega S.a.s.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@studiovega.org",
+     "occurrences": 55,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1048630",
+      "page": 10,
+      "document": "Shadow flickering",
+      "excerpt": "+39 0881 756251 VEGA / info@studiovega.org"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "sitvega@gmail.com",
+     "occurrences": 7,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1331359",
+      "page": 1,
+      "document": "Integrazioni del 18/11/2025 - VPIA",
+      "excerpt": "yo 1 SdS & URBAN PLANNING È RF ViaN. delli Carri, 48 - 71121 Foggia (FG) È 3 & S| E-Mail: sitvega@gmail.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0881756251",
+     "occurrences": 9,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1261338",
+      "page": 1,
+      "document": "Integrazioni del 19/05/2025 - Particolari architettonici dell'aerogeneratore",
+      "excerpt": "3 È VEGA sas SUR Ain E S| ViaN. delli Carr, 48 - 71121 Foggia (FG) Wa N / ® Sn a si $| Tel. 0881.756251 | Fax 1784412324 N"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Vincenzo Ficc",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@studiomezzina.net",
+     "occurrences": 14,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1048627",
+      "page": 1,
+      "document": "Relazione Impatto acustico",
+      "excerpt": "e-mail: info@studiomezzina.net HATE i Tel. 0881.750334 (a ‘UA"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@archeologicasrl.co",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1261281",
+      "page": 1,
+      "document": "Integrazioni del 19/05/2025 - Relazione geotecnica",
+      "excerpt": "Es a e-mail: info@studiomezzina.net E Tel. 0881.750334 | hh ete a ° E-Mail: info@archeologicasrl.co i"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0881750334",
+     "occurrences": 6,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1048627",
+      "page": 1,
+      "document": "Relazione Impatto acustico",
+      "excerpt": "e-mail: info@studiomezzina.net HATE i Tel. 0881.750334 (a ‘UA"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Arch. Denora Marianna",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "3315600322",
+     "occurrences": 5,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1261374",
+      "page": 1,
+      "document": "Integrazioni del 19/05/2025 - Studio di incidenza ambientale (VINCA Screening)",
+      "excerpt": "$3 © 8 | Via Savona, 3 70022 Altamura (BA) 58 & 3 | Tel/Fax 080.9162455 | Cell. 3315600322"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Arch. Antonio Demaio",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "antonio.demaio@arubapec.it",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1331360",
+      "page": 2,
+      "document": "Integrazioni del 18/11/2025 - RichiestaCDU_Celle",
+      "excerpt": "A antonio.demaio@arubapec.it <antonio.demaio@arubapec.it>"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Forestale Luigi Lupo",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "luigilupo@libero.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1048627",
+      "page": 1,
+      "document": "Relazione Impatto acustico",
+      "excerpt": "Via Mario Pagano 47 - 71121 Foggia di 3 3 | Viale degli Aviatori, 73-7112 E-Mail: luigilupo@libero.it » 2 i Tel./Fax 0881.070126 | si"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Parco Eolico Faeto S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0881545447",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1048534",
+      "page": 359,
+      "document": "Relazione geologica",
+      "excerpt": "71036 LUCERA (Fé) tel. 0881 545447"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Geol. Gi DEI",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@studioprogettazioneacustica.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1261346",
+      "page": 1,
+      "document": "Integrazioni del 19/05/2025 - Viabilità definitiva - sezioni e profili",
+      "excerpt": "È È Mefisnp ari ci tar, o ZA 2g È TIVE si Tel/Fax 080.9162255 | Cel. 3315600322 E E-Mai: giovannaamedsi@ ao ee? 7 5 < E-Mail: info@studioprogettazioneacustica.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Antonell Giordano",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "igiupo@libero.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1048636",
+      "page": 1,
+      "document": "Monitoraggio FaunisticoVegetazionale",
+      "excerpt": "me | Viebuto Pageno47-TY121 Foggia 3 3 | Viale degli Aviatori, 73-7112 > 38 | E-Mail igiupo@libero.it © = | Tel/Fax 0881.070126 | Cell aa"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": {
+  "level": "potenzialmente_realizzato",
+  "label": "Potenzialmente realizzato",
+  "reason": "La fine lavori prevista (04/11/2026) è passata e non ci sono documenti successivi: verificare se l'impianto è in esercizio."
+ },
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [
+   {
+    "voce": "Cronoprogramma con date",
+    "livello": "documentata",
+    "valore": "26/06/2025 → 04/11/2026",
+    "dettaglio": "date del programma lavori: un piano, non l'avanzamento effettivo",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1048538",
+     "page": 8,
+     "document": "Cronoprogramma di esecuzione dei lavori",
+     "excerpt": ""
+    }
+   }
+  ],
+  "durata_cantiere": "16 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Realizzazione della recinzione e degli accessi al cantiere 1 E 343",
+    "start": 0.0,
+    "end": 16.18,
+    "level": 0,
+    "dates": [
+     "2025-06-26",
+     "2026-10-30"
+    ],
+    "summary": false,
+    "duration": "492 g"
+   },
+   {
+    "name": "Realizzazione di impianto di messa a terra del cantiere 1 E 6",
+    "start": 1.35,
+    "end": 1.61,
+    "level": 0,
+    "dates": [
+     "2025-08-06",
+     "2025-08-13"
+    ],
+    "summary": false,
+    "duration": "8 g"
+   },
+   {
+    "name": "Realizzazione di impianto elettrico del cantiere 1 E 19",
+    "start": 0.16,
+    "end": 0.99,
+    "level": 0,
+    "dates": [
+     "2025-07-01",
+     "2025-07-25"
+    ],
+    "summary": false,
+    "duration": "25 g"
+   },
+   {
+    "name": "Scavo a sezione obbligata 1 E 95",
+    "start": 1.74,
+    "end": 6.22,
+    "level": 0,
+    "dates": [
+     "2025-08-18",
+     "2025-12-31"
+    ],
+    "summary": false,
+    "duration": "136 g"
+   },
+   {
+    "name": "Rinterro di scavo eseguito a macchina 1 E 26",
+    "start": 6.12,
+    "end": 7.37,
+    "level": 0,
+    "dates": [
+     "2025-12-29",
+     "2026-02-04"
+    ],
+    "summary": false,
+    "duration": "38 g"
+   },
+   {
+    "name": "Realizzazione della carpenteria per le strutture in fondazione 1 E 29",
+    "start": 7.14,
+    "end": 8.49,
+    "level": 0,
+    "dates": [
+     "2026-01-29",
+     "2026-03-10"
+    ],
+    "summary": false,
+    "duration": "41 g"
+   },
+   {
+    "name": "Lavorazione e posa ferri di armatura per le strutture in fondazione 1 E 56",
+    "start": 7.3,
+    "end": 9.9,
+    "level": 0,
+    "dates": [
+     "2026-02-03",
+     "2026-04-22"
+    ],
+    "summary": false,
+    "duration": "79 g"
+   },
+   {
+    "name": "Getto in calcestruzzo per le strutture in fondazione 1 E 56",
+    "start": 8.52,
+    "end": 11.22,
+    "level": 0,
+    "dates": [
+     "2026-03-12",
+     "2026-06-01"
+    ],
+    "summary": false,
+    "duration": "82 g"
+   },
+   {
+    "name": "Montaggio componenti di impianto 1 E 32",
+    "start": 12.34,
+    "end": 13.78,
+    "level": 0,
+    "dates": [
+     "2026-07-06",
+     "2026-08-18"
+    ],
+    "summary": false,
+    "duration": "44 g"
+   },
+   {
+    "name": "Installazione di turbina 1 E 47",
+    "start": 13.16,
+    "end": 15.36,
+    "level": 0,
+    "dates": [
+     "2026-07-31",
+     "2026-10-05"
+    ],
+    "summary": false,
+    "duration": "67 g"
+   },
+   {
+    "name": "Realizzazione della carpenteria per opere non strutturali 1 E 13",
+    "start": 6.12,
+    "end": 6.74,
+    "level": 0,
+    "dates": [
+     "2025-12-29",
+     "2026-01-16"
+    ],
+    "summary": false,
+    "duration": "19 g"
+   },
+   {
+    "name": "Lavorazione e posa ferri di armatura per opere non strutturali 1 E 12",
+    "start": 6.45,
+    "end": 6.97,
+    "level": 0,
+    "dates": [
+     "2026-01-08",
+     "2026-01-23"
+    ],
+    "summary": false,
+    "duration": "16 g"
+   },
+   {
+    "name": "Getto in calcestruzzo per opere non strutturali 1 E 10",
+    "start": 7.04,
+    "end": 7.43,
+    "level": 0,
+    "dates": [
+     "2026-01-26",
+     "2026-02-06"
+    ],
+    "summary": false,
+    "duration": "12 g"
+   },
+   {
+    "name": "Posa di recinzioni e cancellate 1 E 30",
+    "start": 0.59,
+    "end": 2.01,
+    "level": 0,
+    "dates": [
+     "2025-07-14",
+     "2025-08-25"
+    ],
+    "summary": false,
+    "duration": "43 g"
+   },
+   {
+    "name": "Smobilizzo del cantiere 1 E 22",
+    "start": 15.36,
+    "end": 16.35,
+    "level": 0,
+    "dates": [
+     "2026-10-06",
+     "2026-11-04"
+    ],
+    "summary": false,
+    "duration": "30 g"
+   },
+   {
+    "name": "Realizzazione muro di recinzione 1 E 3",
+    "start": 0.59,
+    "end": 0.69,
+    "level": 0,
+    "dates": [
+     "2025-07-14",
+     "2025-07-16"
+    ],
+    "summary": false,
+    "duration": "3 g"
+   },
+   {
+    "name": "Realizzazione viabilità e platee 1 E 6",
+    "start": 0.62,
+    "end": 0.89,
+    "level": 0,
+    "dates": [
+     "2025-07-15",
+     "2025-07-22"
+    ],
+    "summary": false,
+    "duration": "8 g"
+   },
+   {
+    "name": "Realizzazione fondazioni cabine 1 E 5",
+    "start": 1.05,
+    "end": 1.22,
+    "level": 0,
+    "dates": [
+     "2025-07-28",
+     "2025-08-01"
+    ],
+    "summary": false,
+    "duration": "5 g"
+   },
+   {
+    "name": "Realizzazione cabine 1 E 10",
+    "start": 0.62,
+    "end": 1.09,
+    "level": 0,
+    "dates": [
+     "2025-07-15",
+     "2025-07-28"
+    ],
+    "summary": false,
+    "duration": "14 g"
+   },
+   {
+    "name": "Realizzazione scavi cavidotti 1 E 83",
+    "start": 3.16,
+    "end": 7.17,
+    "level": 0,
+    "dates": [
+     "2025-09-30",
+     "2026-01-29"
+    ],
+    "summary": false,
+    "duration": "122 g"
+   },
+   {
+    "name": "Realizzazion strutture elettriche 1 E 72",
+    "start": 6.25,
+    "end": 9.67,
+    "level": 0,
+    "dates": [
+     "2026-01-02",
+     "2026-04-15"
+    ],
+    "summary": false,
+    "duration": "104 g"
+   },
+   {
+    "name": "Cablaggio e posa cavi 1 E 119",
+    "start": 9.7,
+    "end": 15.26,
+    "level": 0,
+    "dates": [
+     "2026-04-17",
+     "2026-10-02"
+    ],
+    "summary": false,
+    "duration": "169 g"
+   }
+  ],
+  "unit": "month",
+  "months": 16.35,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1048538",
+   "page": 8,
+   "document": "Cronoprogramma di esecuzione dei lavori",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "giu 25",
+     "start": -0.822,
+     "end": 0.178
+    },
+    {
+     "label": "lug 25",
+     "start": 0.178,
+     "end": 1.178
+    },
+    {
+     "label": "ago 25",
+     "start": 1.178,
+     "end": 2.178
+    },
+    {
+     "label": "set 25",
+     "start": 2.178,
+     "end": 3.178
+    },
+    {
+     "label": "ott 25",
+     "start": 3.178,
+     "end": 4.178
+    },
+    {
+     "label": "nov 25",
+     "start": 4.178,
+     "end": 5.178
+    },
+    {
+     "label": "dic 25",
+     "start": 5.178,
+     "end": 6.178
+    },
+    {
+     "label": "gen 26",
+     "start": 6.178,
+     "end": 7.178
+    },
+    {
+     "label": "feb 26",
+     "start": 7.178,
+     "end": 8.178
+    },
+    {
+     "label": "mar 26",
+     "start": 8.178,
+     "end": 9.178
+    },
+    {
+     "label": "apr 26",
+     "start": 9.178,
+     "end": 10.178
+    },
+    {
+     "label": "mag 26",
+     "start": 10.178,
+     "end": 11.178
+    },
+    {
+     "label": "giu 26",
+     "start": 11.178,
+     "end": 12.178
+    },
+    {
+     "label": "lug 26",
+     "start": 12.178,
+     "end": 13.178
+    },
+    {
+     "label": "ago 26",
+     "start": 13.178,
+     "end": 14.178
+    },
+    {
+     "label": "set 26",
+     "start": 14.178,
+     "end": 15.178
+    },
+    {
+     "label": "ott 26",
+     "start": 15.178,
+     "end": 16.178
+    },
+    {
+     "label": "nov 26",
+     "start": 16.178,
+     "end": 17.178
+    }
+   ],
+   "unita": "mesi"
+  },
+  "duration": {
+   "text": "16 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 88 mesi (2), 18 mesi (2), 10 settimane (circa 2 mesi) (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1414671",
+    "page": 11,
+    "document": "Allegato al Decreto Direttoriale - Parere della CT PNRR-PNIEC dell'8 maggio 2026.",
+    "excerpt": "La durata dei lavori prevista, come da cronoprogramma, è pari a 16 mesi. Il Proponente stima che l’impianto avrà una vita utile di circa 25-30 anni, prevedendo solo interventi di controllo e manutenzione. Alla fine del"
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "Integrazioni del 19/05/2025 - Cronoprogramma di esecuzione dei lavori",
+   "url": "https://va.mite.gov.it/File/Documento/1261283"
+  },
+  "note": null,
+  "altri": [
+   {
+    "document": "Integrazioni del 19/05/2025 - Cronoprogramma di esecuzione dei lavori",
+    "url": "https://va.mite.gov.it/File/Documento/1261283"
+   }
+  ],
+  "durate_fasi": [],
+  "metodo": "tabella con date"
+ },
+ "documentazione": {
+  "documenti": 264,
+  "pagine": 6573,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "EDISON Rinnovabili S.p.A.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 66.0,
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "FAETO",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "FG",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Puglia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Stato del progetto",
+   "reason": "La fine lavori prevista (04/11/2026) è passata e non ci sono documenti successivi: verificare se l'impianto è in esercizio."
+  },
+  {
+   "label": "Potenza",
+   "reason": "il titolo riporta 66 MW, gli elaborati 6,6 MW"
+  },
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "342 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
