@@ -1,0 +1,833 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_10850",
+ "title": "Progetto di un impianto eolico domposto da 17 aerogeneratori della potenza di 7,2 MW ciascuno, per una potenza totale di 122,4 MWp, da installare nei Comuni di Sinnai e Maracalagonis (CA) con opere di connessione nei medesimi Comuni e in quelli di Quartacciu, Settimo San Pietro e Selargius (CA).",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10850",
+ "source": "mase",
+ "updated": "2026-12-01",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "122,4 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10850",
+    "excerpt": "122,4 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "17",
+   "status": "da documenti",
+   "sub": "7,20 MW ciascuno · altezza mozzo 114 m · diametro rotore 172 m · Valore prevalente negli elaborati; altri valori: 3 (7), 5 (7), 14 (5)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1069981",
+    "page": 2,
+    "document": "Avviso al Pubblico del 28/05/2024",
+    "excerpt": "opere di connessione ricadenti nei medesimi comuni e nel Comuni Quartucciu, Settimo San Pietro e Selargius (CA) e prevede la realizzazione di un impianto eolico composto da 17 aerogeneratori della potenza di 7,2 MW ciasc"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1069974",
+    "page": 38,
+    "document": "Studio di Impatto Ambientale - Quadro di riferimento programmatico",
+    "excerpt": "Per l’impiego offshore vengono prodotte turbine con una capacità addirittura di 2000-5000 kW (2-5 MW) e sono"
+   }
+  },
+  {
+   "key": "accumulo",
+   "label": "Accumulo",
+   "value": "25 MW",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 58 MW (5)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1100498",
+    "page": 7,
+    "document": "Osservazioni del Comune di SINNAI, rappresentato dalla Sindaca, Signora Maria Barbara Pusceddu e dal Resp.le Settore Urbanistica, Signor Paolo Monni, in data 27/06/2024",
+    "excerpt": "potenza nominale unitaria pari a 6,6 MWp, per una potenza nominale complessiva pari a 33 MW, integrato con sistema di accumulo di potenza nominale pari a 25 MW per una potenza complessiva pari a 58 MW nel Comune di Calan"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sardegna",
+  "provincia": "CA",
+  "comuni": [
+   "Sinnai",
+   "In Quelli Di Quartacciu",
+   "Settimo San Pietro",
+   "Selargius"
+  ],
+  "coordinate": {
+   "lat": 39.28624,
+   "lon": 9.16896,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (40 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1097570",
+    "page": 179,
+    "document": "Parere della Regione Autonoma della Sardegna assessorato della difesa dell'ambiente in data 28/06/2024",
+    "excerpt": "particelle n. 655 e n.632 (foglio 7) del comune di Selargius, tra le coordinate 39.292721°, 9.145891° e 39.292356°, 9.148225°, per una"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.28624,9.16896",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Ecowind 6 S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "12809780963",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Senato 28 20121 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "ecowind6srl@pecimprese.it",
+     "occurrences": 63,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069974",
+      "page": 1,
+      "document": "Studio di Impatto Ambientale - Quadro di riferimento programmatico",
+      "excerpt": "C.F./P.IVA: 12809780963 email/PEC: ecowind6srl@pecimprese.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "cbsm@cbsm.it",
+     "occurrences": 6,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1097570",
+      "page": 179,
+      "document": "Parere della Regione Autonoma della Sardegna assessorato della difesa dell'ambiente in data 28/06/2024",
+      "excerpt": "AREA AGRARIA cbsm@cbsm.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10850"
+   }
+  },
+  {
+   "name": "Geoprove S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1069921",
+    "page": 3,
+    "document": "Relazione geologica e sismica e studio di compatibilità idrogeologica",
+    "excerpt": "progettista, la Geoprove Srl di Ruffano, nella persona del Dott. Geol. Marcello De Donatis ha redatto una relazione"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Valleverde Energia S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "02118870761",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Foggia 174 85025 Melfi Pz",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "valleverde.energia@pec.it",
+     "occurrences": 61,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069974",
+      "page": 1,
+      "document": "Studio di Impatto Ambientale - Quadro di riferimento programmatico",
+      "excerpt": "email: info@valleverde-energia.it PEC: valleverde.energia@pec.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@valleverde-energia.it",
+     "occurrences": 61,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069974",
+      "page": 1,
+      "document": "Studio di Impatto Ambientale - Quadro di riferimento programmatico",
+      "excerpt": "C.F./P.IVA: 02118870761 email: info@valleverde-energia.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Pheedra S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@pheedra.it",
+     "occurrences": 1527,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069974",
+      "page": 1,
+      "document": "Studio di Impatto Ambientale - Quadro di riferimento programmatico",
+      "excerpt": "Tel. 099.7722302 - Fax 099.9870285 e-mail: info@pheedra.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "s.solito@pheedra.it",
+     "occurrences": 44,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069964",
+      "page": 21,
+      "document": "Relazione sull'evoluzione dell'ombra - fenomeno shadow flickering",
+      "excerpt": "+393807089371 Simone Solito / s.solito@pheedra.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0997722302",
+     "occurrences": 1553,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069974",
+      "page": 1,
+      "document": "Studio di Impatto Ambientale - Quadro di riferimento programmatico",
+      "excerpt": "74121 - Taranto Tel. 099.7722302 - Fax 099.9870285"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Francesco Bistrussu",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "francesco.bistrussu@pec.tutordimpresa.it",
+     "occurrences": 72,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069943",
+      "page": 2,
+      "document": "Relazione sull'Impatto acustico",
+      "excerpt": "Via Campo Pisano, 34 – 09121 Cagliari (CA) – francesco.bistrussu@tutordimpresa.it Posta elettronica certificata: francesco.bistrussu@pec.tutordimpresa.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "francesco.bistrussu@tutordimpresa.it",
+     "occurrences": 72,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069943",
+      "page": 2,
+      "document": "Relazione sull'Impatto acustico",
+      "excerpt": "Via Campo Pisano, 34 – 09121 Cagliari (CA) – francesco.bistrussu@tutordimpresa.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "francesco.bistrussu@aqmail.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1069943",
+      "page": 87,
+      "document": "Relazione sull'Impatto acustico",
+      "excerpt": "Nazionalita italiana Email francesco.bistrussu@aqmail.com"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Maria Cristina Porcu CAG",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "mariacristina.porcu@cittametropolitanacagliari.it",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1104499",
+      "page": 1,
+      "document": "Osservazioni della CITTÀ METROPOLITANA DI CAGLIARI, in data 11/07/2024",
+      "excerpt": "tel. 0704092847 - cell. 3382067028 . mariacristina.porcu@cittametropolitanacagliari.it COMUNITA URBANA DIFFUSA"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0704092847",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1104499",
+      "page": 1,
+      "document": "Osservazioni della CITTÀ METROPOLITANA DI CAGLIARI, in data 11/07/2024",
+      "excerpt": "Ing. Maria Cristina Porcu CAG L | A R | M E | tel. 0704092847 - cell. 3382067028 ."
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "3382067028",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1104499",
+      "page": 1,
+      "document": "Osservazioni della CITTÀ METROPOLITANA DI CAGLIARI, in data 11/07/2024",
+      "excerpt": "Ing. Maria Cristina Porcu CAG L | A R | M E | tel. 0704092847 - cell. 3382067028 ."
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Massimiliano Ponti",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0706062014",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1097570",
+      "page": 170,
+      "document": "Parere della Regione Autonoma della Sardegna assessorato della difesa dell'ambiente in data 28/06/2024",
+      "excerpt": "Ing. Massimiliano Ponti Istruttore: geom. Giangiacomo Brau tel. 070 606 2014"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0706062593",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1097570",
+      "page": 170,
+      "document": "Parere della Regione Autonoma della Sardegna assessorato della difesa dell'ambiente in data 28/06/2024",
+      "excerpt": "Istruttore: geom. Giangiacomo Brau tel. 070 606 2014 Responsabile Settore: ing. Massimiliano Mongelli tel. 070 606 2593"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Geom. Giuseppe Secchi",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "giuseppe.secchi@cbsm.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1097570",
+      "page": 178,
+      "document": "Parere della Regione Autonoma della Sardegna assessorato della difesa dell'ambiente in data 28/06/2024",
+      "excerpt": "Geom. Giuseppe Secchi giuseppe.secchi@cbsm.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Geom. Carlo Monari",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0704095353",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1097570",
+      "page": 184,
+      "document": "Parere della Regione Autonoma della Sardegna assessorato della difesa dell'ambiente in data 28/06/2024",
+      "excerpt": "Carlo Maxia telefono 3381079878, Sezione Canali e reti di dreno/frangivento Geom. Carlo Monari telefono 0704095353 - 3299043390;"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Progetto esecutivo",
+    "start": 0.24,
+    "end": 13.87,
+    "level": 3,
+    "summary": false
+   },
+   {
+    "name": "Convenzioni per attraversamenti e interferenze",
+    "start": 0.24,
+    "end": 13.87,
+    "level": 1,
+    "summary": true
+   },
+   {
+    "name": "Espropri",
+    "start": 0.24,
+    "end": 13.87,
+    "level": 3,
+    "summary": false
+   },
+   {
+    "name": "Affidamento lavori",
+    "start": 11.89,
+    "end": 13.87,
+    "level": 3,
+    "summary": false
+   },
+   {
+    "name": "Allestimento del cantiere",
+    "start": 13.82,
+    "end": 15.81,
+    "level": 3,
+    "summary": false
+   },
+   {
+    "name": "Opere civili - strade",
+    "start": 15.76,
+    "end": 19.91,
+    "level": 3,
+    "summary": false
+   },
+   {
+    "name": "Opere civili - fondazioni torri",
+    "start": 15.76,
+    "end": 29.99,
+    "level": 3,
+    "summary": false
+   },
+   {
+    "name": "Opere civili ed elettriche - cavidotti",
+    "start": 19.88,
+    "end": 32.0,
+    "level": 2,
+    "summary": false
+   },
+   {
+    "name": "Trasporto componenti torri ed aerogeneratori",
+    "start": 25.93,
+    "end": 29.98,
+    "level": 1,
+    "summary": true
+   },
+   {
+    "name": "Montaggio torri ed aerogeneratori",
+    "start": 27.93,
+    "end": 34.02,
+    "level": 2,
+    "summary": false
+   },
+   {
+    "name": "Costruzione SSE e cabina di raccolta - Opere elettriche e di connessione alla RT",
+    "start": 15.76,
+    "end": 36.03,
+    "level": 0,
+    "summary": true
+   },
+   {
+    "name": "Collaudi",
+    "start": 33.98,
+    "end": 39.05,
+    "level": 3,
+    "summary": false
+   },
+   {
+    "name": "Dismissione del cantiere e ripristini ambientali",
+    "start": 39.02,
+    "end": 48.13,
+    "level": 1,
+    "summary": false
+   }
+  ],
+  "unit": "month",
+  "months": 48.13,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1069979",
+   "page": 14,
+   "document": "Screening di Vinca",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "1",
+     "start": 0.0,
+     "end": 1.0
+    },
+    {
+     "label": "2",
+     "start": 1.0,
+     "end": 2.0
+    },
+    {
+     "label": "3",
+     "start": 2.0,
+     "end": 3.0
+    },
+    {
+     "label": "4",
+     "start": 3.0,
+     "end": 4.0
+    },
+    {
+     "label": "5",
+     "start": 4.0,
+     "end": 5.0
+    },
+    {
+     "label": "6",
+     "start": 5.0,
+     "end": 6.0
+    },
+    {
+     "label": "7",
+     "start": 6.0,
+     "end": 7.0
+    },
+    {
+     "label": "8",
+     "start": 7.0,
+     "end": 8.0
+    },
+    {
+     "label": "9",
+     "start": 8.0,
+     "end": 9.0
+    },
+    {
+     "label": "10",
+     "start": 9.0,
+     "end": 10.0
+    },
+    {
+     "label": "11",
+     "start": 10.0,
+     "end": 11.0
+    },
+    {
+     "label": "12",
+     "start": 11.0,
+     "end": 12.0
+    },
+    {
+     "label": "13",
+     "start": 12.0,
+     "end": 13.0
+    },
+    {
+     "label": "14",
+     "start": 13.0,
+     "end": 14.0
+    },
+    {
+     "label": "15",
+     "start": 14.0,
+     "end": 15.0
+    },
+    {
+     "label": "16",
+     "start": 15.0,
+     "end": 16.0
+    },
+    {
+     "label": "17",
+     "start": 16.0,
+     "end": 17.0
+    },
+    {
+     "label": "18",
+     "start": 17.0,
+     "end": 18.0
+    },
+    {
+     "label": "19",
+     "start": 18.0,
+     "end": 19.0
+    },
+    {
+     "label": "20",
+     "start": 19.0,
+     "end": 20.0
+    },
+    {
+     "label": "21",
+     "start": 20.0,
+     "end": 21.0
+    },
+    {
+     "label": "22",
+     "start": 21.0,
+     "end": 22.0
+    },
+    {
+     "label": "23",
+     "start": 22.0,
+     "end": 23.0
+    },
+    {
+     "label": "24",
+     "start": 23.0,
+     "end": 24.0
+    },
+    {
+     "label": "25",
+     "start": 24.0,
+     "end": 25.0
+    },
+    {
+     "label": "26",
+     "start": 25.0,
+     "end": 26.0
+    },
+    {
+     "label": "27",
+     "start": 26.0,
+     "end": 27.0
+    },
+    {
+     "label": "28",
+     "start": 27.0,
+     "end": 28.0
+    },
+    {
+     "label": "29",
+     "start": 28.0,
+     "end": 29.0
+    },
+    {
+     "label": "30",
+     "start": 29.0,
+     "end": 30.0
+    },
+    {
+     "label": "31",
+     "start": 30.0,
+     "end": 31.0
+    },
+    {
+     "label": "32",
+     "start": 31.0,
+     "end": 32.0
+    },
+    {
+     "label": "33",
+     "start": 32.0,
+     "end": 33.0
+    },
+    {
+     "label": "34",
+     "start": 33.0,
+     "end": 34.0
+    },
+    {
+     "label": "35",
+     "start": 34.0,
+     "end": 35.0
+    },
+    {
+     "label": "36",
+     "start": 35.0,
+     "end": 36.0
+    },
+    {
+     "label": "37",
+     "start": 36.0,
+     "end": 37.0
+    },
+    {
+     "label": "38",
+     "start": 37.0,
+     "end": 38.0
+    },
+    {
+     "label": "39",
+     "start": 38.0,
+     "end": 39.0
+    },
+    {
+     "label": "40",
+     "start": 39.0,
+     "end": 40.0
+    },
+    {
+     "label": "41",
+     "start": 40.0,
+     "end": 41.0
+    },
+    {
+     "label": "42",
+     "start": 41.0,
+     "end": 42.0
+    },
+    {
+     "label": "43",
+     "start": 42.0,
+     "end": 43.0
+    },
+    {
+     "label": "44",
+     "start": 43.0,
+     "end": 44.0
+    },
+    {
+     "label": "45",
+     "start": 44.0,
+     "end": 45.0
+    },
+    {
+     "label": "46",
+     "start": 45.0,
+     "end": 46.0
+    },
+    {
+     "label": "47",
+     "start": 46.0,
+     "end": 47.0
+    },
+    {
+     "label": "48",
+     "start": 47.0,
+     "end": 48.0
+    }
+   ],
+   "unita": "settimane"
+  },
+  "duration": null,
+  "milestones": [],
+  "document": {
+   "document": "Cronoprogramma",
+   "url": "https://va.mite.gov.it/File/Documento/1069918"
+  },
+  "note": null,
+  "altri": [
+   {
+    "document": "Cronoprogramma",
+    "url": "https://va.mite.gov.it/File/Documento/1069918"
+   }
+  ],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 145,
+  "pagine": 3114,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "ECOWIND 6 S.R.L.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 122.4,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "SINNAI, MARACALAGONIS",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "CA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sardegna",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Accumulo",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "96 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
