@@ -1,0 +1,165 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_9714",
+ "title": "Istanza di proroga del provvedimento di VIA rilasciato dalla Regione Basilicata, relativamente ad un progetto di un impianto per la produzione di energia elettrica da fonte eolica, denominato \"Corbo\", costituito da 15 aerogeneratori di potenza nominale pari a 3,3 MW per una potenza complessiva pari a 49,5 MW e delle relative opere di connessione alla RTN, da realizzare in agro del Comune di Genzano di Lucania (PZ).",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9714",
+ "source": "mase",
+ "updated": "2026-12-03",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "49,5 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9714",
+    "excerpt": "49,5 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "15",
+   "status": "da verificare",
+   "sub": "3,30 MW ciascuno · altezza mozzo 89 m · diametro rotore 116,8 m · Valore più ricorrente negli elaborati; altri valori: 22 (5), 7 (2), 5 (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1178618",
+    "page": 4,
+    "document": "Determinazione della PCM - Istanza di proroga del provvedimento di VIA rilasciato dalla Regione Basilicata, relativamente ad un progetto di un impianto per la produzione di energia elettrica da fonte ",
+    "excerpt": "di Lucania, nella provincia di Potenza, prevede la realizzazione di un impianto di produzione di energia elettrica da fonte rinnovabile eolica, è costituito da n. 15 aerogeneratori (WTG1, WTG2,"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Basilicata",
+  "provincia": "PZ",
+  "comuni": [
+   "Genzano Di Lucania"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Genzano+Di+Lucania%2C+PZ%2C+Basilicata",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": {
+   "lat": 40.8195,
+   "lon": 16.18758,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/905552",
+    "page": 16,
+    "document": "Integrazioni del 21/09/2023 - PORSIA-PIANO_DI_UTILIZZO-ALVANIA",
+    "excerpt": "600147,571"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.81950,16.18758"
+  },
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Alvania S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "04313810287",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via G Berchet 11 35131 Padova Pd",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "forintertec@pec.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/849527",
+      "page": 1,
+      "document": "Richiesta integrazioni CTVA",
+      "excerpt": "Alla Alvania S.r.l forintertec@pec.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9714"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 26,
+  "pagine": 297,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Alvania s.r.l",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 49.5,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "GENZANO DI LUCANIA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "PZ",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Basilicata",
+   "esito": "confermato"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "42 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
