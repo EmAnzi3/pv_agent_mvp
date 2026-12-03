@@ -1,0 +1,160 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_9519",
+ "title": "Proposta di variante non sostanziale relativa al progetto di un impianto eolico da realizzarsi nel comune di Cairano (AV) e Conza della Campania (AV) costituito da n. 14 aerogeneratori per una potenza complessiva pari a 48.3 MW (con Decreto Dirigenziale della Regione Campania n. 269 del 13.10.2016 è stato emanato il provvedimento di Valutazione di Impatto Ambientale integrato con la Valutazione di Incidenza esprimendo parere favorevole con prescrizioni per 19 aerogeneratori - 9 da 3 MW e 10 da 3.3 MW).",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9519",
+ "source": "mase",
+ "updated": "2026-12-03",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "48,3 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9519",
+    "excerpt": "48,3 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "19",
+   "status": "da verificare",
+   "sub": "2,54 MW ciascuno · Valore più ricorrente negli elaborati; altri valori: 14 (7)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/761349",
+    "page": 2,
+    "document": "Lista di controllo valutazione preliminare",
+    "excerpt": "AMBIENTALE INTEGRATO CON LA VALUTAZIONE DI INCIDENZA ESPRIMENDO PARERE FAVOREVOLE CON PRESCRIZIONE PER 19 AEROGENERATORI – 9 DA 3 MW E 10 DA 3.3 MW)."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Campania",
+  "provincia": "AV",
+  "comuni": [
+   "Cairano",
+   "Bisaccia",
+   "Conza Della Campania"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Cairano%2C+AV%2C+Campania",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Ecoenergia S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9519"
+   }
+  },
+  {
+   "name": "Ing. Saverio Vitagliano",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/761350",
+    "page": 1,
+    "document": "Calcolo gittata massima Vestas V105",
+    "excerpt": "PROGETTISTA Ing. Saverio Vitagliano"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 11,
+  "pagine": 55,
+  "completa": false,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "ECOENERGIA S.R.L.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 48.3,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "CAIRANO",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "AV",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Campania",
+   "esito": "confermato"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
