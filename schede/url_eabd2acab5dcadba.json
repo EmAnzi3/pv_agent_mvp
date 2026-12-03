@@ -5,7 +5,7 @@
  "title": "Provvedimento Autorizzatorio Unico Regionale n° G06559 del 15/05/2026 Determinazione n° G16138 del 28/11/2025 – Favorevole con Prescrizioni Impianto Fotovoltaico Tamarigi della potenza nominale di 7566 kWp con connessione alla RTN",
  "source_url": "https://regionelazio.app.box.com/v/VIA-108-2023",
  "source": "lazio",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "sintesi": [
   {
    "key": "potenza",
@@ -35,8 +35,8 @@
    "key": "area",
    "label": "Superficie complessiva",
    "value": "8,27 ha",
-   "status": "da documenti",
-   "sub": null,
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 7 ha (4), 12 ha (2)",
    "source": {
     "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-108-2023&file_id=f_1386594287265",
     "page": 3,
@@ -54,7 +54,7 @@
   "coordinate": {
    "lat": 41.81737,
    "lon": 12.33862,
-   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (54 riferimenti concordi)",
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (95 riferimenti concordi)",
    "source": {
     "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-108-2023&file_id=f_1386597445544",
     "page": 1,
@@ -84,7 +84,7 @@
     {
      "type": "PEC",
      "value": "newcosolar@pec.it",
-     "occurrences": 47,
+     "occurrences": 89,
      "source": {
       "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-108-2023&file_id=f_2271829112819",
       "page": 1,
@@ -124,7 +124,7 @@
     {
      "type": "E-mail",
      "value": "info@antexgroup.it",
-     "occurrences": 29,
+     "occurrences": 58,
      "source": {
       "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-108-2023&file_id=f_1386592525745",
       "page": 1,
@@ -174,7 +174,7 @@
     {
      "type": "PEC",
      "value": "areti@pec.areti.it",
-     "occurrences": 10,
+     "occurrences": 20,
      "source": {
       "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-108-2023&file_id=f_1386592614113",
       "page": 4,
@@ -198,6 +198,41 @@
     "document": "registro europeo VIES",
     "url": "https://ec.europa.eu/taxation_customs/vies/"
    }
+  },
+  {
+   "name": "Rete ferroviaria italiana S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "rfi-dpr-dtp.rm@pec.rfi.it",
+     "occurrences": 7,
+     "source": {
+      "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-108-2023&file_id=f_1491261007089",
+      "page": 1,
+      "document": "Comunicazione a norma dell’art. 27-bis, comma 4 Avviso al pubblico e coinvolgimento nuovi enti nota del 03.04.2024.pdf",
+      "excerpt": "Rete ferroviaria italiana spa rfi-dpr-dtp.rm@pec.rfi.it"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "cbln@pec.cbln.it",
+     "occurrences": 7,
+     "source": {
+      "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-108-2023&file_id=f_1491261007089",
+      "page": 1,
+      "document": "Comunicazione a norma dell’art. 27-bis, comma 4 Avviso al pubblico e coinvolgimento nuovi enti nota del 03.04.2024.pdf",
+      "excerpt": "Consorzio della bonifica Litorale Nord cbln@pec.cbln.it"
+     }
+    }
+   ],
+   "source": null
   },
   {
    "name": "IM Consulting S.r.l.",
@@ -334,9 +369,9 @@
  },
  "documentazione": {
   "documenti": 556,
-  "pagine": 1503,
+  "pagine": 3070,
   "completa": false,
-  "da_leggere": 436
+  "da_leggere": 321
  },
  "confronto": [
   {
@@ -367,8 +402,12 @@
  ],
  "da_verificare": [
   {
+   "label": "Superficie complessiva",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
    "label": "Recapiti",
-   "reason": "57 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "171 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
