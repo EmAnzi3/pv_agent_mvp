@@ -1,0 +1,942 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_11031",
+ "title": "Progetto per la realizzazione di un impianto eolico, denominato \"Torrettella\", costituito da n. 7 aerogeneratori di potenza unitaria pari a 7.0 MW , per una potenza complessiva di 49 MW e delle relative opere di connessione alle RTN, da realizzarsi nei comuni di Salemi, Santa Ninfa, Gibellina e Calatafimi Segesta (TP)",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11031",
+ "source": "mase",
+ "updated": "2026-12-03",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "49 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11031",
+    "excerpt": "49 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "7",
+   "status": "da documenti",
+   "sub": "7,00 MW ciascuno · altezza mozzo 115 m · diametro rotore 170 m · Valore prevalente negli elaborati; altri valori: 4 (8), 6 (5), 86 (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1109341",
+    "page": 1,
+    "document": "Avviso al pubblico del 23/07/2024",
+    "excerpt": "localizzato nel territorio comunale di Salemi in provincia di Trapani. L’impianto sarà composto da n. 7 aerogeneratori della potenza nominale di 7.0 MW ciascuno, con la potenza complessiva in immissione di 49 MW. Le rela"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1109321",
+    "page": 29,
+    "document": "Studio d'Impatto Ambientale",
+    "excerpt": "▪ Sviluppo di impianti innovativi (incluse soluzioni off-shore), combinando tecnologie ad"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "257 giorni (circa 8 mesi)",
+   "status": "da documenti",
+   "sub": null,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1109321",
+    "page": 282,
+    "document": "Studio d'Impatto Ambientale",
+    "excerpt": "Ipotizzando di dover utilizzare il sistema di bagnatura delle piste di servizio al 100 della propria capacità per circa 257 giorni/durata cantiere (ipotesi di necessità di bagnatura per il 60% dei giorni non piovosi dura"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sicilia",
+  "provincia": "TP",
+  "comuni": [
+   "Salemi",
+   "Santa Ninfa",
+   "Gibellina",
+   "Calatafimi Segesta"
+  ],
+  "coordinate": {
+   "lat": 37.79552,
+   "lon": 12.73187,
+   "tipo": "centro della tavola georeferenziata di progetto (128 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1109328",
+    "page": 2,
+    "document": "RS06SIA0008A0 - SIA - Beni paesaggistici - Piano paesaggistico Provinciale (2 di 3)",
+    "excerpt": "RS06SIA0008A0 - SIA - Beni paesaggistici - Piano paesaggistico Provinciale (2 di 3)"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.79552,12.73187",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": {
+   "lat": 37.80258,
+   "lon": 12.74308,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1109337",
+    "page": 114,
+    "document": "SIA - Piano di Monitoraggio Ambientale",
+    "excerpt": "301257"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=37.80258,12.74308"
+  },
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "RH Salemi 2 Wind S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "rhsalemi2wind@legalmail.it",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1133149",
+      "page": 1,
+      "document": "Osservazioni Libero Consorzio Comunale di Trapani in data 09/08/2024",
+      "excerpt": "e, p.c. Alla Società RH SALEMI 2 WIND S.r.l. PEC: rhsalemi2wind@legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11031"
+   }
+  },
+  {
+   "name": "F4 Ingegneria S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": "01822640767",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Di Giura Centro Dir Le 85100 Potenza Pz",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "f4ingegneria@pec.it",
+     "occurrences": 1689,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109321",
+      "page": 1,
+      "document": "Studio d'Impatto Ambientale",
+      "excerpt": "Tel: +39 0971 1944797 - Fax: +39 0971 55452 www.f4ingegneria.it - f4ingegneria@pec.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@f4ingegneria.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109291",
+      "page": 6,
+      "document": "RS06REL0017A0_Prime indicazioni sulla sicurezza e stima",
+      "excerpt": "Città: Potenza (PZ) Indirizzo e-mail: info@f4ingegneria.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "09711944797",
+     "occurrences": 110,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109321",
+      "page": 1,
+      "document": "Studio d'Impatto Ambientale",
+      "excerpt": "Via Di Giura - Centro direzionale, 85100 Potenza Tel: +39 0971 1944797 - Fax: +39 0971 55452"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1109321",
+    "page": 1,
+    "document": "Studio d'Impatto Ambientale",
+    "excerpt": "Progettazione"
+   }
+  },
+  {
+   "name": "RH Salemi Wind 2 S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1109300",
+    "page": 1,
+    "document": "RS06EPD0003A0 - Planimetrie stradali e profili longitudinali",
+    "excerpt": "Progettazione RH Salemi Wind 2 s.r.l."
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Geoservizi S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "01233290897",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Monti Peloritani 16 96100 Siracusa Sr",
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "tecnica@geoservizi.net",
+     "occurrences": 52,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109277",
+      "page": 88,
+      "document": "Relazione geologica",
+      "excerpt": "M I C R O P A LI - M O N I T O R A G G I A M B I E N T A LI - C O N T R O L LI N O N D I S T R U T T I V I - R I LI E V I S U B A C Q U E I E-mail:tecnica@geoservizi.net - http://www.geoservizi.net – F a x 0 9 3 1 . 1 8 "
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@geoservizi.net",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109277",
+      "page": 88,
+      "document": "Relazione geologica",
+      "excerpt": "Controlli non distruttivi – Indagini e rilievi subacquei e-mail:info@geoservizi.net - http://www.geoservizi.net"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Tecnogaia S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "13029730150",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Matteotti 311 25063 Gardone Val Trompia Bs",
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@tecnogaia.it",
+     "occurrences": 25,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109280",
+      "page": 3,
+      "document": "RS06REL0005A0_Studio anemologico",
+      "excerpt": "E-mail: info@tecnogaia.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Sonora S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "sonora@sonorasrl.com",
+     "occurrences": 13,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109281",
+      "page": 68,
+      "document": "Studio previsionale di impatto acustico",
+      "excerpt": "www.sonorasrl.com - sonora@sonorasrl.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0823351196",
+     "occurrences": 14,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109281",
+      "page": 69,
+      "document": "Studio previsionale di impatto acustico",
+      "excerpt": "4 ‘ Sonora S.rl Tel 0823 351196 - Fax 0823 351196 “Heals LAT N°185"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Rinnovabili Holding S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "andreaquaglieri@rinnovabiliholding.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1274131",
+      "page": 3,
+      "document": "Controdeduzioni della società Salemi 2 Wind S.r.l. alle osservazioni della società E-way AURORA S.r.l. (prot. MASE 147554) del 07/08/2024.",
+      "excerpt": "(e-mail: andreaquaglieri@rinnovabiliholding.com/ cell:331 4066025), l’occasione ci è gradita per porgere"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0302056980",
+     "occurrences": 20,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1109280",
+      "page": 3,
+      "document": "RS06REL0005A0_Studio anemologico",
+      "excerpt": "- Via Matteotti, 311 – SCALA P – Int.10 – 25063 Gardone Val Trompia (BS) Tel. 030 2056980 – Fax 030 831100"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Gruppo E-Way Finance S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "e-wayaurora@legalmail.it",
+     "occurrences": 7,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1155916",
+      "page": 1,
+      "document": "Osservazioni della Società E-WAY AURORA S.r.l , in data 8/10/2024",
+      "excerpt": "Roma – Piazza San Lorenzo in Lucina n°4, 00186 – C.F. e p. Iva 17375301003 Pec : e-wayaurora@legalmail.it"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": {
+  "level": "date_superate",
+  "label": "Date di progetto superate: verificare lo stato",
+  "reason": "Avvio previsto il 19/06/2024, ma l'iter è proseguito; ultimo documento o atto del 18/03/2026: probabile slittamento, non ancora realizzato o in corso."
+ },
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [
+   {
+    "voce": "Cronoprogramma con date",
+    "livello": "documentata",
+    "valore": "19/06/2024 → 08/02/2030",
+    "dettaglio": "date del programma lavori: un piano, non l'avanzamento effettivo",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1109287",
+     "page": 3,
+     "document": "Cronoprogramma",
+     "excerpt": ""
+    }
+   }
+  ],
+  "durata_cantiere": "257 giorni (circa 8 mesi)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Permitting",
+    "start": 0.0,
+    "end": 46.09,
+    "level": 0,
+    "dates": [
+     "2024-06-19",
+     "2028-04-19"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Contratto EPC",
+    "start": 46.05,
+    "end": 48.06,
+    "level": 0,
+    "dates": [
+     "2028-04-19",
+     "2028-06-18"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Cantierizzazione",
+    "start": 48.03,
+    "end": 52.01,
+    "level": 0,
+    "dates": [
+     "2028-06-18",
+     "2028-10-16"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Viabilità",
+    "start": 51.97,
+    "end": 56.94,
+    "level": 0,
+    "dates": [
+     "2028-10-16",
+     "2029-03-15"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Fondazioni",
+    "start": 55.92,
+    "end": 59.9,
+    "level": 0,
+    "dates": [
+     "2029-02-13",
+     "2029-06-13"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Sottostazione Elettrica Opere Civili",
+    "start": 51.97,
+    "end": 54.64,
+    "level": 0,
+    "dates": [
+     "2028-10-16",
+     "2029-01-04"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Sottostazione Elettrica Opere Elettromeccaniche",
+    "start": 52.96,
+    "end": 55.62,
+    "level": 0,
+    "dates": [
+     "2028-11-15",
+     "2029-02-03"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Cavidotti",
+    "start": 54.93,
+    "end": 61.55,
+    "level": 0,
+    "dates": [
+     "2029-01-14",
+     "2029-08-02"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Montaggio Aerogeneratori",
+    "start": 61.51,
+    "end": 65.49,
+    "level": 0,
+    "dates": [
+     "2029-08-02",
+     "2029-11-30"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Energizzazione",
+    "start": 65.46,
+    "end": 66.81,
+    "level": 0,
+    "dates": [
+     "2029-11-30",
+     "2030-01-09"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Avvio produzione",
+    "start": 66.78,
+    "end": 67.8,
+    "level": 0,
+    "dates": [
+     "2030-01-09",
+     "2030-02-08"
+    ],
+    "summary": false
+   }
+  ],
+  "unit": "month",
+  "months": 67.8,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1109287",
+   "page": 3,
+   "document": "Cronoprogramma",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "giu 24",
+     "start": -0.592,
+     "end": 0.408
+    },
+    {
+     "label": "lug 24",
+     "start": 0.408,
+     "end": 1.408
+    },
+    {
+     "label": "ago 24",
+     "start": 1.408,
+     "end": 2.408
+    },
+    {
+     "label": "set 24",
+     "start": 2.408,
+     "end": 3.408
+    },
+    {
+     "label": "ott 24",
+     "start": 3.408,
+     "end": 4.408
+    },
+    {
+     "label": "nov 24",
+     "start": 4.408,
+     "end": 5.408
+    },
+    {
+     "label": "dic 24",
+     "start": 5.408,
+     "end": 6.408
+    },
+    {
+     "label": "gen 25",
+     "start": 6.408,
+     "end": 7.408
+    },
+    {
+     "label": "feb 25",
+     "start": 7.408,
+     "end": 8.408
+    },
+    {
+     "label": "mar 25",
+     "start": 8.408,
+     "end": 9.408
+    },
+    {
+     "label": "apr 25",
+     "start": 9.408,
+     "end": 10.408
+    },
+    {
+     "label": "mag 25",
+     "start": 10.408,
+     "end": 11.408
+    },
+    {
+     "label": "giu 25",
+     "start": 11.408,
+     "end": 12.408
+    },
+    {
+     "label": "lug 25",
+     "start": 12.408,
+     "end": 13.408
+    },
+    {
+     "label": "ago 25",
+     "start": 13.408,
+     "end": 14.408
+    },
+    {
+     "label": "set 25",
+     "start": 14.408,
+     "end": 15.408
+    },
+    {
+     "label": "ott 25",
+     "start": 15.408,
+     "end": 16.408
+    },
+    {
+     "label": "nov 25",
+     "start": 16.408,
+     "end": 17.408
+    },
+    {
+     "label": "dic 25",
+     "start": 17.408,
+     "end": 18.408
+    },
+    {
+     "label": "gen 26",
+     "start": 18.408,
+     "end": 19.408
+    },
+    {
+     "label": "feb 26",
+     "start": 19.408,
+     "end": 20.408
+    },
+    {
+     "label": "mar 26",
+     "start": 20.408,
+     "end": 21.408
+    },
+    {
+     "label": "apr 26",
+     "start": 21.408,
+     "end": 22.408
+    },
+    {
+     "label": "mag 26",
+     "start": 22.408,
+     "end": 23.408
+    },
+    {
+     "label": "giu 26",
+     "start": 23.408,
+     "end": 24.408
+    },
+    {
+     "label": "lug 26",
+     "start": 24.408,
+     "end": 25.408
+    },
+    {
+     "label": "ago 26",
+     "start": 25.408,
+     "end": 26.408
+    },
+    {
+     "label": "set 26",
+     "start": 26.408,
+     "end": 27.408
+    },
+    {
+     "label": "ott 26",
+     "start": 27.408,
+     "end": 28.408
+    },
+    {
+     "label": "nov 26",
+     "start": 28.408,
+     "end": 29.408
+    },
+    {
+     "label": "dic 26",
+     "start": 29.408,
+     "end": 30.408
+    },
+    {
+     "label": "gen 27",
+     "start": 30.408,
+     "end": 31.408
+    },
+    {
+     "label": "feb 27",
+     "start": 31.408,
+     "end": 32.408
+    },
+    {
+     "label": "mar 27",
+     "start": 32.408,
+     "end": 33.408
+    },
+    {
+     "label": "apr 27",
+     "start": 33.408,
+     "end": 34.408
+    },
+    {
+     "label": "mag 27",
+     "start": 34.408,
+     "end": 35.408
+    },
+    {
+     "label": "giu 27",
+     "start": 35.408,
+     "end": 36.408
+    },
+    {
+     "label": "lug 27",
+     "start": 36.408,
+     "end": 37.408
+    },
+    {
+     "label": "ago 27",
+     "start": 37.408,
+     "end": 38.408
+    },
+    {
+     "label": "set 27",
+     "start": 38.408,
+     "end": 39.408
+    },
+    {
+     "label": "ott 27",
+     "start": 39.408,
+     "end": 40.408
+    },
+    {
+     "label": "nov 27",
+     "start": 40.408,
+     "end": 41.408
+    },
+    {
+     "label": "dic 27",
+     "start": 41.408,
+     "end": 42.408
+    },
+    {
+     "label": "gen 28",
+     "start": 42.408,
+     "end": 43.408
+    },
+    {
+     "label": "feb 28",
+     "start": 43.408,
+     "end": 44.408
+    },
+    {
+     "label": "mar 28",
+     "start": 44.408,
+     "end": 45.408
+    },
+    {
+     "label": "apr 28",
+     "start": 45.408,
+     "end": 46.408
+    },
+    {
+     "label": "mag 28",
+     "start": 46.408,
+     "end": 47.408
+    },
+    {
+     "label": "giu 28",
+     "start": 47.408,
+     "end": 48.408
+    },
+    {
+     "label": "lug 28",
+     "start": 48.408,
+     "end": 49.408
+    },
+    {
+     "label": "ago 28",
+     "start": 49.408,
+     "end": 50.408
+    },
+    {
+     "label": "set 28",
+     "start": 50.408,
+     "end": 51.408
+    },
+    {
+     "label": "ott 28",
+     "start": 51.408,
+     "end": 52.408
+    },
+    {
+     "label": "nov 28",
+     "start": 52.408,
+     "end": 53.408
+    },
+    {
+     "label": "dic 28",
+     "start": 53.408,
+     "end": 54.408
+    },
+    {
+     "label": "gen 29",
+     "start": 54.408,
+     "end": 55.408
+    },
+    {
+     "label": "feb 29",
+     "start": 55.408,
+     "end": 56.408
+    },
+    {
+     "label": "mar 29",
+     "start": 56.408,
+     "end": 57.408
+    },
+    {
+     "label": "apr 29",
+     "start": 57.408,
+     "end": 58.408
+    },
+    {
+     "label": "mag 29",
+     "start": 58.408,
+     "end": 59.408
+    },
+    {
+     "label": "giu 29",
+     "start": 59.408,
+     "end": 60.408
+    },
+    {
+     "label": "lug 29",
+     "start": 60.408,
+     "end": 61.408
+    },
+    {
+     "label": "ago 29",
+     "start": 61.408,
+     "end": 62.408
+    },
+    {
+     "label": "set 29",
+     "start": 62.408,
+     "end": 63.408
+    },
+    {
+     "label": "ott 29",
+     "start": 63.408,
+     "end": 64.408
+    },
+    {
+     "label": "nov 29",
+     "start": 64.408,
+     "end": 65.408
+    },
+    {
+     "label": "dic 29",
+     "start": 65.408,
+     "end": 66.408
+    },
+    {
+     "label": "gen 30",
+     "start": 66.408,
+     "end": 67.408
+    },
+    {
+     "label": "feb 30",
+     "start": 67.408,
+     "end": 68.408
+    }
+   ],
+   "unita": null
+  },
+  "duration": {
+   "text": "257 giorni (circa 8 mesi)",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 10 giorni (1), 5 giorni (1), 8 settimane (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1109321",
+    "page": 282,
+    "document": "Studio d'Impatto Ambientale",
+    "excerpt": "Ipotizzando di dover utilizzare il sistema di bagnatura delle piste di servizio al 100 della propria capacità per circa 257 giorni/durata cantiere (ipotesi di necessità di bagnatura per il 60% dei giorni non piovosi dura"
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "Cronoprogramma",
+   "url": "https://va.mite.gov.it/File/Documento/1109287"
+  },
+  "note": null,
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": "tabella con date"
+ },
+ "documentazione": {
+  "documenti": 75,
+  "pagine": 2243,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "RH SALEMI 2 WIND S.R.L.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 49.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "SALEMI, SANTA NINFA, GIBELLINA, CALATAFIMI SEGESTA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "TP",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sicilia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Stato del progetto",
+   "reason": "Avvio previsto il 19/06/2024, ma l'iter è proseguito; ultimo documento o atto del 18/03/2026: probabile slittamento, non ancora realizzato o in corso."
+  },
+  {
+   "label": "Recapiti",
+   "reason": "86 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
