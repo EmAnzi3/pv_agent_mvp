@@ -1,0 +1,145 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_1811",
+ "title": "Variante al progetto di un parco eolico da 57 MW e relative opere connesse da realizzarsi nei comuni di Morcone e Pontelandolfo (BN)",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/1811",
+ "source": "mase",
+ "updated": "2026-12-03",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "57 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/1811",
+    "excerpt": "57 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "19",
+   "status": "da documenti",
+   "sub": "3,00 MW ciascuno · Valore prevalente negli elaborati; altri valori: 32 (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/240538",
+    "page": 13,
+    "document": "Relazione ambientale",
+    "excerpt": "ELETTRICHE DI COLLEGAMENTO ALLA RTN DELL'IMPIANTO EOLICO COMPOSTO DA 19 AEROGENERATORI PER UNA POTENZA COMPLESSIVA DI 57 MW \" DA REALIZZARSI NEI COMUNI DI MORCONE (BN) E PONTELANDOLFO (BN) -"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Campania",
+  "provincia": "BN",
+  "comuni": [
+   "Morcone",
+   "Pontelandolfo"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Morcone%2C+BN%2C+Campania",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Dotto Morcone S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/1811"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": {
+   "text": "30 giorni",
+   "status": "da documenti",
+   "hint": null,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/240538",
+    "page": 36,
+    "document": "Relazione ambientale",
+    "excerpt": "Ai fini della pubblicazione AIP, la Società E.ol s.r.l. dovrà inviare con almeno 90 giorni di anticipo la data di inizio e fine lavori con un anticipo di almeno 30 giorni, alla Direzione Aeroportuale di Napoli, all’ENAV,"
+   }
+  },
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 3,
+  "pagine": 102,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Dotto Morcone S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 57.0,
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "MORCONE, PONTELANDOLFO",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "BN",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Campania",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
