@@ -1,0 +1,541 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_10210",
+ "title": "Istanza di proroga del provvedimento di VIA rilasciato dalla Regione Basilicata con DGR n. 1469/2013, relativamente ad un progetto di un impianto eolico, denominato \"Parco eolico Montemilone (PZ)\", costituito da n. 20 aerogeneratori di potenza nominale pari a 3 MW, per una potenza complessiva pari a 60 MW, da realizzarsi in agro del Comune di Montemilone, e delle relative opere di connessione alla RTN ricadenti anche nei Comuni di Banzi, Genzano di Lucania, Palazzo San Gervasio e Venosa, in provincia di Potenza.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10210",
+ "source": "mase",
+ "updated": "2026-12-03",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "60 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10210",
+    "excerpt": "60 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "20",
+   "status": "da documenti",
+   "sub": "3,00 MW ciascuno · altezza mozzo 119 m · diametro rotore 131 m · Valore prevalente negli elaborati; altri valori: 13 (36), 18 (28), 14 (24)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/919552",
+    "page": 4,
+    "document": "Relazione di Aggiornamento SIA",
+    "excerpt": "la realizzazione di un parco eolico per la produzione di energia elettrica da fonte eolica attraverso l’installazione di n.20 aerogeneratori, per una potenza complessiva di 60,00 MW elettrici, ottenuta in origine con mac"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "non indicata",
+   "status": "da verificare",
+   "sub": "Inizio lavori 31/01/2019 (natura non determinabile)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/919553",
+    "page": 10,
+    "document": "Relazione sullo stato di attuazione del progetto",
+    "excerpt": "perfettamente a conoscenza di tutti i suoi obblighi e di accettare col presente atto senza eccezioni di sorta la formale consegna dei lavori suindicati, i quali dovranno essere compiuti entro il 31/01/2019."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Basilicata",
+  "provincia": "PZ",
+  "comuni": [
+   "Venosa",
+   "Genzano Di Lucania",
+   "Palazzo San Gervasio",
+   "Banzi",
+   "Montemilone"
+  ],
+  "coordinate": {
+   "lat": 41.05949,
+   "lon": 15.92917,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (247 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/919553",
+    "page": 37,
+    "document": "Relazione sullo stato di attuazione del progetto",
+    "excerpt": "Coordinate WGS 84 • Lat: 41.081061° • Long: 15.946728°"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.05949,15.92917",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Milonia S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "01355080118",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Del Molo 1/B 19126 La Spezia Sp",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "miloniasrl@legalmail.it",
+     "occurrences": 162,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/943620",
+      "page": 1,
+      "document": "Richiesta integrazioni della CTVA",
+      "excerpt": "Alla Società Milonia S.r.l. miloniasrl@legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10210"
+   }
+  },
+  {
+   "name": "Ing. Vincenzo Schirinzi",
+   "kind": "persona",
+   "roles": [
+    "Progettista",
+    "Direttore lavori"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1117985",
+    "page": 1,
+    "document": "Integrazioni del 01/07/2024 - Elenco elaborati",
+    "excerpt": "COORDINAMENTO PROGETTAZIONE Ing. Vincenzo Schirinzi"
+   }
+  },
+  {
+   "name": "Costruzioni Carlomagno Francesco S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Impresa esecutrice (atto di cantiere)"
+   ],
+   "vat": "01085000766",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": [
+    {
+     "ruolo": "Impresa esecutrice",
+     "evidenza": "A",
+     "ambito": "impianto",
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1117990",
+      "page": 11,
+      "document": "Integrazioni del 01/07/2024 - Allegato D alla Relazione di riscontro della nota CTVA prot. u.0013590 del 04/12/2023",
+      "excerpt": "IMPRESA AFFIDATARIA: COSTRUZIONI CARLOMAGNO FRANCESCO SRL"
+     }
+    }
+   ],
+   "office": "Via Catania N 43 85044 Lauria Pz",
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0883684212",
+     "occurrences": 17,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1117990",
+      "page": 79,
+      "document": "Integrazioni del 01/07/2024 - Allegato D alla Relazione di riscontro della nota CTVA prot. u.0013590 del 04/12/2023",
+      "excerpt": "TELEFONO: 0883/684212"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1117990",
+    "page": 11,
+    "document": "Integrazioni del 01/07/2024 - Allegato D alla Relazione di riscontro della nota CTVA prot. u.0013590 del 04/12/2023",
+    "excerpt": "IMPRESA AFFIDATARIA: COSTRUZIONI CARLOMAGNO FRANCESCO SRL"
+   }
+  },
+  {
+   "name": "Dott. Domenico Ferraro",
+   "kind": "persona",
+   "roles": [
+    "Geologo"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/919553",
+    "page": 24,
+    "document": "Relazione sullo stato di attuazione del progetto",
+    "excerpt": "Geologo in sito: Dott. Domenico Ferraro Autorizzazione Ministeriale per l'esecuzione delle indagini in sito"
+   }
+  },
+  {
+   "name": "Sinnica Service S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Impresa esecutrice (indicata negli elaborati)"
+   ],
+   "vat": "00375740776",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": [
+    {
+     "ruolo": "Impresa esecutrice",
+     "evidenza": "B",
+     "ambito": "impianto",
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/919553",
+      "page": 7,
+      "document": "Relazione sullo stato di attuazione del progetto",
+      "excerpt": "dei lavori ing. Giorgio Miglio, all’Impresa appaltatrice “Sinnica Service S.r.l. a socio unico” con sede legale in via G. Posca n.33 Bari – p.iva 00375740776“. (allegato 1)"
+     }
+    }
+   ],
+   "office": "Contrada Giardini Sn 75028 Tursi Mt",
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/919553",
+    "page": 7,
+    "document": "Relazione sullo stato di attuazione del progetto",
+    "excerpt": "dei lavori ing. Giorgio Miglio, all’Impresa appaltatrice “Sinnica Service S.r.l. a socio unico” con sede legale in via G. Posca n.33 Bari – p.iva 00375740776“. (allegato 1)"
+   }
+  },
+  {
+   "name": "Ing. Pier Giorgio Falvo",
+   "kind": "persona",
+   "roles": [
+    "Coordinatore sicurezza"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/919553",
+    "page": 17,
+    "document": "Relazione sullo stato di attuazione del progetto",
+    "excerpt": "CSE: Ing. Pier Giorgio Falvo via Don Minzoni 95 87036 Rende (CS)"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Nausicaa S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "11052930960",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Alessandro Tadino 52 20124 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "postmaster@pec.nausicaa-srl.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1150888",
+      "page": 13,
+      "document": "Osservazioni del Signor Renato Pellegata, in qualità di legale rappresentante della Società Nausicaa Srl, in data 13/09/2024",
+      "excerpt": "Via Tadino 52 - 20124 MILANO PI 11052930960 / postmaster@pec.nausicaa-srl.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Tecnogeo S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@tecnogeosrl.it",
+     "occurrences": 120,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/919553",
+      "page": 18,
+      "document": "Relazione sullo stato di attuazione del progetto",
+      "excerpt": "Sede operativa: Via Vittorio Emanuele, 43 - 82011 Paolisi (BN) – IT | Tel. / Fax: (+39) 0823959078 www tecnogeosrl it | info@tecnogeosrl.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@tecnogeo.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/919553",
+      "page": 17,
+      "document": "Relazione sullo stato di attuazione del progetto",
+      "excerpt": "Imprese esecutrici: Tecnogeo S.r.l. con sede in via Vittorio Emanuele 43 82010 Paolisi (BN) - info@tecnogeo.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Geom. D'orsi Michele",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0881721313",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/919553",
+      "page": 14,
+      "document": "Relazione sullo stato di attuazione del progetto",
+      "excerpt": "Tel. 0881-721313 - Cel. 320/0524912"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Avv. Vincenzo Castaldi",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "avv.castaldi@legalmail.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/934117",
+      "page": 13,
+      "document": "Osservazioni della Società Nausicaa Srl - Signor Renato Pellegata, Legale Rappresentante, in data 14/11/2023",
+      "excerpt": "avv.castaldi@legalmail.it"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": {
+  "level": "date_superate",
+  "label": "Date di progetto superate: verificare lo stato",
+  "reason": "Avvio previsto il 08/05/2024, ma l'iter è proseguito; ultimo documento o atto del 07/10/2026: probabile slittamento, non ancora realizzato o in corso."
+ },
+ "esecuzione": {
+  "livello": "A",
+  "imprese": [
+   {
+    "impresa": "Costruzioni Carlomagno Francesco S.r.l.",
+    "partita_iva": "01085000766",
+    "ruolo": "Impresa esecutrice",
+    "ambito": "impianto",
+    "evidenza": "A",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1117990",
+     "page": 11,
+     "document": "Integrazioni del 01/07/2024 - Allegato D alla Relazione di riscontro della nota CTVA prot. u.0013590 del 04/12/2023",
+     "excerpt": "IMPRESA AFFIDATARIA: COSTRUZIONI CARLOMAGNO FRANCESCO SRL"
+    }
+   },
+   {
+    "impresa": "Sinnica Service S.r.l.",
+    "partita_iva": "00375740776",
+    "ruolo": "Impresa esecutrice",
+    "ambito": "impianto",
+    "evidenza": "B",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/919553",
+     "page": 7,
+     "document": "Relazione sullo stato di attuazione del progetto",
+     "excerpt": "dei lavori ing. Giorgio Miglio, all’Impresa appaltatrice “Sinnica Service S.r.l. a socio unico” con sede legale in via G. Posca n.33 Bari – p.iva 00375740776“. (allegato 1)"
+    }
+   }
+  ],
+  "legenda": {
+   "A": "impresa indicata in un atto di cantiere (comunicazione di inizio lavori, CIL/SCIA, contratto, piano di cantierizzazione) o in una dichiarazione formale",
+   "B": "impresa indicata nel cartiglio o nell'intestazione degli elaborati di progetto: designata, non ancora provata"
+  }
+ },
+ "registro": null,
+ "tempistica": {
+  "righe": [
+   {
+    "voce": "Inizio lavori",
+    "livello": "documentata",
+    "valore": "31/01/2019",
+    "dettaglio": "natura non determinabile",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/919553",
+     "page": 10,
+     "document": "Relazione sullo stato di attuazione del progetto",
+     "excerpt": "perfettamente a conoscenza di tutti i suoi obblighi e di accettare col presente atto senza eccezioni di sorta la formale consegna dei lavori suindicati, i quali dovranno essere compiuti entro il 31/01/2019."
+    }
+   },
+   {
+    "voce": "Fine lavori",
+    "livello": "documentata",
+    "valore": "01/05/2024",
+    "dettaglio": "natura non determinabile",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/919553",
+     "page": 6,
+     "document": "Relazione sullo stato di attuazione del progetto",
+     "excerpt": "termine di validità dell’A.U., di cui alla Determina Dirigenziale n. 150C.2014/D.00263, assegnando nuovo termine di ultimazione dei lavori alla data del 01 maggio 2024. - In data 20 luglio 2023, Milonia ha prodotto al MA"
+    }
+   }
+  ],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": {
+   "text": "40 giorni",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 30 giorni (1), 7 giorni (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/919553",
+    "page": 17,
+    "document": "Relazione sullo stato di attuazione del progetto",
+    "excerpt": "Data di inizio lavori: 28 giugno 2023 Durata presunta dei lavori: 40 giorni Numero massimo presunto dei lavoratori: 3"
+   }
+  },
+  "milestones": [
+   {
+    "label": "Inizio lavori",
+    "date": "31/01/2019",
+    "iso": "2019-01-31",
+    "nature": "natura non determinabile",
+    "certain": false,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/919553",
+     "page": 10,
+     "document": "Relazione sullo stato di attuazione del progetto",
+     "excerpt": "perfettamente a conoscenza di tutti i suoi obblighi e di accettare col presente atto senza eccezioni di sorta la formale consegna dei lavori suindicati, i quali dovranno essere compiuti entro il 31/01/2019."
+    }
+   },
+   {
+    "label": "Fine lavori",
+    "date": "01/05/2024",
+    "iso": "2024-05-01",
+    "nature": "natura non determinabile",
+    "certain": false,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/919553",
+     "page": 6,
+     "document": "Relazione sullo stato di attuazione del progetto",
+     "excerpt": "termine di validità dell’A.U., di cui alla Determina Dirigenziale n. 150C.2014/D.00263, assegnando nuovo termine di ultimazione dei lavori alla data del 01 maggio 2024. - In data 20 luglio 2023, Milonia ha prodotto al MA"
+    }
+   }
+  ],
+  "document": {
+   "document": "Integrazioni del 01/07/2024 - Cronoprogramma di realizzazione e dismissione",
+   "url": "https://va.mite.gov.it/File/Documento/1118144"
+  },
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente). Il documento è indicato sotto.",
+  "altri": [
+   {
+    "document": "Integrazioni del 01/07/2024 - Cronoprogramma di realizzazione e dismissione",
+    "url": "https://va.mite.gov.it/File/Documento/1118144"
+   }
+  ],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 266,
+  "pagine": 6645,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Milonia S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 60.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "MONTEMILONE, BANZI, GENZANO DI LUCANIA, PALAZZO SAN GERVASIO, VENOSA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "PZ",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Basilicata",
+   "esito": "confermato"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Stato del progetto",
+   "reason": "Avvio previsto il 08/05/2024, ma l'iter è proseguito; ultimo documento o atto del 07/10/2026: probabile slittamento, non ancora realizzato o in corso."
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "1680 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  },
+  {
+   "label": "Sinnica Service S.r.l.",
+   "reason": "ruolo esecutivo indicato negli elaborati, da confermare"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
