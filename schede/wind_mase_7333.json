@@ -1,0 +1,174 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_7333",
+ "title": "Progetto di un parco eolico denominato \"Monte Pepizza - Maddalena - Piani di Cortale\", costituito da n° 30 aerogeneratori per una potenza complessiva di 60 MW, ricadenti nei comuni di Cortale e Maida (CZ). Variante al progetto autorizzato con realizzazione di cabina per il sezionamento delle linee elettriche MT/MT, nel territorio comunale di Cortale.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7333",
+ "source": "mase",
+ "updated": "2026-12-03",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "60 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7333",
+    "excerpt": "60 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "30",
+   "status": "da documenti",
+   "sub": "2,00 MW ciascuno · altezza mozzo 78 m",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/396553",
+    "page": 3,
+    "document": "RELAZIONE GENERALE_CAB_1_070",
+    "excerpt": "parco è di circa 350 m s.l.m. Sono presenti n.30 aerogeneratori del tipo G90/87 – 2,0 MW di produzione GAMESA EOLICA della potenza unitaria pari a 2000 kW."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Calabria",
+  "provincia": "CZ",
+  "comuni": [
+   "Cortale",
+   "Maida"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Cortale%2C+CZ%2C+Calabria",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "VRG Wind 070 S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "02793540788",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Alessandro Algardi 4 20148 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "cortaleenergia@legalmail.it",
+     "occurrences": 13,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/396565",
+      "page": 1,
+      "document": "Relazione tecnica impianti_070",
+      "excerpt": "38068 ROVERETO, TN Tel. 0464 625100 cortaleenergia@legalmail.it"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "gemsa@legalmail.it",
+     "occurrences": 7,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/396571",
+      "page": 1,
+      "document": "tav.06 Carta di sintesi delle pericolosità geologiche e di fattibilità",
+      "excerpt": "38068 ROVERETO (TN) Tel. 0464 625100 gemsa@legalmail.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0464625100",
+     "occurrences": 19,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/396571",
+      "page": 1,
+      "document": "tav.06 Carta di sintesi delle pericolosità geologiche e di fattibilità",
+      "excerpt": "38068 ROVERETO (TN) Tel. 0464 625100 gemsa@legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7333"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 22,
+  "pagine": 66,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "VRG WIND 070 S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 60.0,
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "CORTALE, MAIDA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "CZ",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Calabria",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Recapiti",
+   "reason": "33 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
