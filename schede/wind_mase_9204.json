@@ -1,0 +1,890 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_9204",
+ "title": "Progetto di un impianto eolico on-shore denominato \"Parco eolico Pizzu Boi\", costituito da 9 aerogeneratori, di potenza complessiva pari a 54 MW relative opere connesse, e localizzato nei Comuni di Selegas, Guamaggiore, Guasila, Segariu, Furtei e Salnuri nella Provincia del Sud Sardegna",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9204",
+ "source": "mase",
+ "updated": "2026-12-03",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "54 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9204",
+    "excerpt": "54 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "9",
+   "status": "da documenti",
+   "sub": "6,00 MW ciascuno · altezza mozzo 125 m · diametro rotore 170 m · Valore prevalente negli elaborati; altri valori: 1 (13), 2 (13), 3 (11)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/829630",
+    "page": 14,
+    "document": "Studio di Impatto Ambientale",
+    "excerpt": "comuni di Selegas e Guamaggiore. L’impianto, denominato parco eolico “Pizzu Boi”, sarà costituito da 9 aerogeneratori di potenza unitaria nominale fino a 6 MW, per una potenza installata complessiva fino a 54 MW."
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Agrivoltaico",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1007687",
+    "page": 2,
+    "document": "Osservazioni della Comunità Montana del \"Sarcidano-Barbagia di Seulo\", in data 14/03/2024",
+    "excerpt": "6. Progetto di impianto agrivoltaico denominato \"SERRI\", dalla potenza di 39,33 MW, integrato"
+   }
+  },
+  {
+   "key": "accumulo",
+   "label": "Accumulo",
+   "value": "15 MW",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 26,576 MW (1), 49 MW (1), 64 MW (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1007687",
+    "page": 2,
+    "document": "Osservazioni della Comunità Montana del \"Sarcidano-Barbagia di Seulo\", in data 14/03/2024",
+    "excerpt": "6. Progetto di impianto agrivoltaico denominato \"SERRI\", dalla potenza di 39,33 MW, integrato con sistema di accumulo da 15 MW da realizzarsi nel Comune di Serri, con relative opere di connessione nei comuni di Isili (SU"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "18 mesi",
+   "status": "da verificare",
+   "sub": "Inizio lavori 06/2025 (campo presunto di piano di sicurezza o notifica) · Valore più ricorrente negli elaborati; altri valori: 21 mesi (1), 125 giorni (circa 4 mesi) (1), 8 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/829570",
+    "page": 5,
+    "document": "Prime indicazioni e disposizioni per la stesura dei piani di sicurezza",
+    "excerpt": "La durata presunta dei lavori sarà di 18 mesi circa."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sardegna",
+  "provincia": "SU",
+  "comuni": [
+   "Selegas",
+   "Gesico",
+   "Guamaggiore"
+  ],
+  "coordinate": {
+   "lat": 39.58348,
+   "lon": 9.06682,
+   "tipo": "centro della tavola georeferenziata di progetto (80 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/829591",
+    "page": 1,
+    "document": "Planimetria catastale parte 1",
+    "excerpt": "Planimetria catastale parte 1"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.58348,9.06682",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Sorgenia Renewables S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente",
+    "EPC (indicata negli elaborati)"
+   ],
+   "vat": "10300050969",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": [
+    {
+     "ruolo": "EPC",
+     "evidenza": "B",
+     "ambito": "impianto",
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/829630",
+      "page": 130,
+      "document": "Studio di Impatto Ambientale",
+      "excerpt": "di cantiere e dismissione saranno appaltate a soggetti qualificati nell’ambito di contratti EPC attraverso l’ufficio acquisti e appalti interno di Sorgenia SpA."
+     }
+    }
+   ],
+   "office": "Via Alessandro Algardi N 4 20148 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "sorgenia.renewables@legalmail.it",
+     "occurrences": 189,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/829630",
+      "page": 1,
+      "document": "Studio di Impatto Ambientale",
+      "excerpt": "P.IVA/CF: 10300050969 PEC: sorgenia.renewables@legalmail.it"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "sorgenia.grecale@legalmail.it",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/829589",
+      "page": 3,
+      "document": "Corografia di inquadramento su ortofoto",
+      "excerpt": "P.IVA/C.F 11884780963 PEC: sorgenia.grecale@legalmail.it"
+     }
+    },
+    {
+     "type": "PEC",
+     "value": "sorgenia.eolo@legalmail.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1448079",
+      "page": 31,
+      "document": "Osservazioni della società Terna - Pianificazione Sistema Elettrico & Regolatorio, in data 10/11/2026.",
+      "excerpt": "SORGENIA EOLO SRL sorgenia.eolo@legalmail.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "02671941",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1441692",
+      "page": 1,
+      "document": "Integrazioni del 14/10/2026 - Sezione attraversamento in TOC Canale S'Arrole",
+      "excerpt": "Via A. Algardi 4, 20148 Milano tel: 02671941"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9204"
+   }
+  },
+  {
+   "name": "Tiemes S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "info@pec.tiemes.it",
+     "occurrences": 114,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1441690",
+      "page": 1,
+      "document": "Integrazioni del 14/10/2026 - Planimetria dettaglio parallelismo cavidotto 30 kV con canale principale adduttore del Flumendosa",
+      "excerpt": "tel: 024983104 - fax:0249631510 PEC: info@pec.tiemes.it - mail: info@tmsweb.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "alice.cozzi@tmsweb.it",
+     "occurrences": 137,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1441682",
+      "page": 50,
+      "document": "Integrazioni del 14/10/2026 - Studio di fattibilità acustica",
+      "excerpt": "+39 02 4983104 ALICE COZZI / alice.cozzi@tmsweb.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@tmsweb.it",
+     "occurrences": 117,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1441690",
+      "page": 1,
+      "document": "Integrazioni del 14/10/2026 - Planimetria dettaglio parallelismo cavidotto 30 kV con canale principale adduttore del Flumendosa",
+      "excerpt": "tel: 024983104 - fax:0249631510 PEC: info@pec.tiemes.it - mail: info@tmsweb.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "024983104",
+     "occurrences": 161,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/829630",
+      "page": 1,
+      "document": "Studio di Impatto Ambientale",
+      "excerpt": "Via R. Galli 9 - 20148 Milano tel. 024983104/ fax. 0249631510"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/829630",
+    "page": 1,
+    "document": "Studio di Impatto Ambientale",
+    "excerpt": "Progettista"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Delta OHM S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@deltaohm.com",
+     "occurrences": 24,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1441682",
+      "page": 115,
+      "document": "Integrazioni del 14/10/2026 - Studio di fattibilità acustica",
+      "excerpt": "e-mail: info@deltaohm.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "049897715",
+     "occurrences": 8,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1441682",
+      "page": 115,
+      "document": "Integrazioni del 14/10/2026 - Studio di fattibilità acustica",
+      "excerpt": "35030 Caselle di Selvazzano (PD) Laboratorio Accreditato Nah LAT N° 124 Tel. 0039-0498977150 È"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Acca software S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@acca.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/829584",
+      "page": 22,
+      "document": "Relazione preliminare sulle strutture",
+      "excerpt": "Tel. 0827/69504 r.a. - Fax 0827/601235 e-mail: info@acca.it - Internet: www.acca.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "082769504",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/829584",
+      "page": 22,
+      "document": "Relazione preliminare sulle strutture",
+      "excerpt": "83043 BAGNOLI IRPINO (AV) - Italy Tel. 0827/69504 r.a. - Fax 0827/601235"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Nicola Dessì",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "nicola.dessi@cbsm.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1452502",
+      "page": 12,
+      "document": "Parere della Regione Autonoma della Sardegna - Assessorato della Difesa dell'Ambiente - in data 19/11/2026",
+      "excerpt": "Ing. Nicola Dessì nicola.dessi@cbsm.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Andrea Mandras",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "andrea.mandras@cbsm.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1452502",
+      "page": 12,
+      "document": "Parere della Regione Autonoma della Sardegna - Assessorato della Difesa dell'Ambiente - in data 19/11/2026",
+      "excerpt": "Ing. Andrea Mandras andrea.mandras@cbsm.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Geom. Paolo Cassaro",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "paolo.cassaro@cbsm.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1452502",
+      "page": 12,
+      "document": "Parere della Regione Autonoma della Sardegna - Assessorato della Difesa dell'Ambiente - in data 19/11/2026",
+      "excerpt": "Geom. Paolo Cassaro paolo.cassaro@cbsm.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Geom. Stefano Puddu",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "stefano.puddu@cbsm.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1452502",
+      "page": 12,
+      "document": "Parere della Regione Autonoma della Sardegna - Assessorato della Difesa dell'Ambiente - in data 19/11/2026",
+      "excerpt": "Geom. Stefano Puddu stefano.puddu@cbsm.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Ing. Giampaolo Porru",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "giampaolo.porru@cbsm.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1452502",
+      "page": 12,
+      "document": "Parere della Regione Autonoma della Sardegna - Assessorato della Difesa dell'Ambiente - in data 19/11/2026",
+      "excerpt": "Ing. Giampaolo Porru giampaolo.porru@cbsm.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dr. Geol. Vincenzo Ruopoli",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "vincenzo.ruopoli@cbsm.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1452502",
+      "page": 12,
+      "document": "Parere della Regione Autonoma della Sardegna - Assessorato della Difesa dell'Ambiente - in data 19/11/2026",
+      "excerpt": "Dr. Geol. Vincenzo Ruopoli vincenzo.ruopoli@cbsm.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Green Energy Sardegna 2 S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "greenenergysardegna2@legalmail.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1455395",
+      "page": 1,
+      "document": "Osservazioni della Regione Autonoma della Sardegna - -Direzione Generale dell'Industria - Servizio Energia ed Economia Verde in data 23/11/2026",
+      "excerpt": "e p.c. Green Energy Sardegna 2 S.r.l. greenenergysardegna2@legalmail.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Loto Rinnovabili S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "lotorinnovabili@legalmail.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1455395",
+      "page": 1,
+      "document": "Osservazioni della Regione Autonoma della Sardegna - -Direzione Generale dell'Industria - Servizio Energia ed Economia Verde in data 23/11/2026",
+      "excerpt": "e p.c. Loto Rinnovabili S.r.l. lotorinnovabili@legalmail.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "GRV Wind Sardegna 6 S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "grvwindsardegna6@legalmail.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1455395",
+      "page": 1,
+      "document": "Osservazioni della Regione Autonoma della Sardegna - -Direzione Generale dell'Industria - Servizio Energia ed Economia Verde in data 23/11/2026",
+      "excerpt": "e p.c. GRV Wind Sardegna 6 S.r.l. grvwindsardegna6@legalmail.it"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": {
+  "livello": "B",
+  "imprese": [
+   {
+    "impresa": "Sorgenia Renewables S.r.l.",
+    "partita_iva": "10300050969",
+    "ruolo": "EPC",
+    "ambito": "impianto",
+    "evidenza": "B",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/829630",
+     "page": 130,
+     "document": "Studio di Impatto Ambientale",
+     "excerpt": "di cantiere e dismissione saranno appaltate a soggetti qualificati nell’ambito di contratti EPC attraverso l’ufficio acquisti e appalti interno di Sorgenia SpA."
+    }
+   }
+  ],
+  "legenda": {
+   "A": "impresa indicata in un atto di cantiere (comunicazione di inizio lavori, CIL/SCIA, contratto, piano di cantierizzazione) o in una dichiarazione formale",
+   "B": "impresa indicata nel cartiglio o nell'intestazione degli elaborati di progetto: designata, non ancora provata"
+  }
+ },
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "22 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Realizzazione nuovi raccordi RTN",
+    "start": 0.39,
+    "end": 22.15,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Scavo di sbancamento per la realizzazione delle fondazioni",
+    "start": 5.31,
+    "end": 6.83,
+    "level": 0,
+    "summary": false,
+    "duration": "30 g"
+   },
+   {
+    "name": "Realizzazione delle fondazioni: pali",
+    "start": 5.48,
+    "end": 7.0,
+    "level": 0,
+    "summary": false,
+    "duration": "45 g"
+   },
+   {
+    "name": "Realizzazione delle fondazioni: cemento armato (getto e maturazione)",
+    "start": 5.82,
+    "end": 8.52,
+    "level": 0,
+    "summary": false,
+    "duration": "80 g"
+   },
+   {
+    "name": "Posa dei sottoservizi interrati (rete di terra, pozzetti, etc)",
+    "start": 14.57,
+    "end": 14.91,
+    "level": 0,
+    "summary": false,
+    "duration": "10 g"
+   },
+   {
+    "name": "Installazione trasformatore, quadri, stalli, etc",
+    "start": 14.91,
+    "end": 15.59,
+    "level": 0,
+    "summary": false,
+    "duration": "20 g"
+   },
+   {
+    "name": "Posa cavi e fibre ottiche",
+    "start": 3.63,
+    "end": 4.98,
+    "level": 0,
+    "summary": false,
+    "duration": "40 g"
+   },
+   {
+    "name": "RiempimentI e ripristini terreno naturale",
+    "start": 3.8,
+    "end": 5.15,
+    "level": 0,
+    "summary": false,
+    "duration": "40 g"
+   },
+   {
+    "name": "Realizzazione sottofondo stradale (viabilità esistente)",
+    "start": 3.97,
+    "end": 5.32,
+    "level": 0,
+    "summary": false,
+    "duration": "40 g"
+   },
+   {
+    "name": "Posa pozzetti",
+    "start": 5.82,
+    "end": 6.83,
+    "level": 0,
+    "summary": false,
+    "duration": "30 g"
+   },
+   {
+    "name": "Posa cavi e fibre ottiche",
+    "start": 5.99,
+    "end": 7.5,
+    "level": 0,
+    "summary": false,
+    "duration": "60 g"
+   },
+   {
+    "name": "Smantellamento piazzole e aree di cantiere e rimozione baracche",
+    "start": 16.43,
+    "end": 17.78,
+    "level": 0,
+    "summary": false,
+    "duration": "40 g"
+   },
+   {
+    "name": "Reinterri finale e ripristino stato dei luoghi",
+    "start": 17.61,
+    "end": 17.95,
+    "level": 0,
+    "summary": false,
+    "duration": "10 g"
+   },
+   {
+    "name": "Messa in servizio dell'impianto",
+    "start": 20.97,
+    "end": 21.65,
+    "level": 0,
+    "summary": false,
+    "duration": "20 g"
+   }
+  ],
+  "unit": "month",
+  "months": 22.15,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/829565",
+   "page": 5,
+   "document": "Cronoprogramma",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "1°",
+     "start": 0.0,
+     "end": 1.0
+    },
+    {
+     "label": "2°",
+     "start": 1.0,
+     "end": 2.0
+    },
+    {
+     "label": "3°",
+     "start": 2.0,
+     "end": 3.0
+    },
+    {
+     "label": "4°",
+     "start": 3.0,
+     "end": 4.0
+    },
+    {
+     "label": "5°",
+     "start": 4.0,
+     "end": 5.0
+    },
+    {
+     "label": "6°",
+     "start": 5.0,
+     "end": 6.0
+    },
+    {
+     "label": "7°",
+     "start": 6.0,
+     "end": 7.0
+    },
+    {
+     "label": "8°",
+     "start": 7.0,
+     "end": 8.0
+    },
+    {
+     "label": "9°",
+     "start": 8.0,
+     "end": 9.0
+    },
+    {
+     "label": "10°",
+     "start": 9.0,
+     "end": 10.0
+    },
+    {
+     "label": "11°",
+     "start": 10.0,
+     "end": 11.0
+    },
+    {
+     "label": "12°",
+     "start": 11.0,
+     "end": 12.0
+    },
+    {
+     "label": "13°",
+     "start": 12.0,
+     "end": 13.0
+    },
+    {
+     "label": "14°",
+     "start": 13.0,
+     "end": 14.0
+    },
+    {
+     "label": "15°",
+     "start": 14.0,
+     "end": 15.0
+    },
+    {
+     "label": "16°",
+     "start": 15.0,
+     "end": 16.0
+    },
+    {
+     "label": "17°",
+     "start": 16.0,
+     "end": 17.0
+    },
+    {
+     "label": "18°",
+     "start": 17.0,
+     "end": 18.0
+    },
+    {
+     "label": "19°",
+     "start": 18.0,
+     "end": 19.0
+    },
+    {
+     "label": "20°",
+     "start": 19.0,
+     "end": 20.0
+    },
+    {
+     "label": "21°",
+     "start": 20.0,
+     "end": 21.0
+    },
+    {
+     "label": "22°",
+     "start": 21.0,
+     "end": 22.0
+    }
+   ],
+   "unita": "mesi"
+  },
+  "duration": {
+   "text": "14 giorni",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 18 mesi (2), 21 mesi (1), 125 giorni (circa 4 mesi) (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1441678",
+    "page": 32,
+    "document": "Integrazioni del 14/10/2026 - Memoria di risposta",
+    "excerpt": "Considerando di dover trasportare n.3 pale per ognuno degli 9 aerogeneratori, si avranno n. 27 trasporti speciali. Ipotizzando di muovere 2 mezzi in parallelo si avranno circa 14 giorni caratterizzati da transito di tali"
+   }
+  },
+  "milestones": [
+   {
+    "label": "Inizio lavori",
+    "date": "06/2025",
+    "iso": "2025-06",
+    "nature": "campo presunto di piano di sicurezza o notifica",
+    "certain": false,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/829570",
+     "page": 5,
+     "document": "Prime indicazioni e disposizioni per la stesura dei piani di sicurezza",
+     "excerpt": "La data presunta di inizio lavori sarà Giugno 2025."
+    }
+   }
+  ],
+  "document": {
+   "document": "Cronoprogramma",
+   "url": "https://va.mite.gov.it/File/Documento/829565"
+  },
+  "note": null,
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 115,
+  "pagine": 3112,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Sorgenia Renewables S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 54.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "SELEGAS, GUAMAGGIORE, GUASILA, SEGARIU, FURTEI",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "SU",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sardegna",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Accumulo",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "383 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  },
+  {
+   "label": "Sorgenia Renewables S.r.l.",
+   "reason": "ruolo esecutivo indicato negli elaborati, da confermare"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
