@@ -1,0 +1,174 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_11013",
+ "title": "Modifica del progetto ID-VIP 4631: \"Parco eolico nei Comuni di Greci (AV) e Montaguto (AV) e cavidotto anche nei Comuni di Celle San Vito (FG), Troia (FG), Faeto (FG), Orsara (FG) e Castelluccio Valmaggiore (FG), progetto di smantellamento dei 32 aerogeneratori esistenti e realizzazione di 10 nuovi aerogeneratori per una potenza complessiva pari a 43,8 MW\", con riposizionamento degli aerogeneratori R-GR03, R-MA03 e R-MA02 e modifica della connessione.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11013",
+ "source": "mase",
+ "updated": "2026-12-04",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "43,8 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11013",
+    "excerpt": "43,8 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "32",
+   "status": "da verificare",
+   "sub": "1,37 MW ciascuno · Valore più ricorrente negli elaborati; altri valori: 3 (5), 6 (4), 4 (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1090404",
+    "page": 5,
+    "document": "GRE.ENG.REL.00902_00 Rel tecnica",
+    "excerpt": "Il progetto di repowering, autorizzato, consiste principalmente nella dismissione di n. 32 aerogeneratori esistenti e relative opere accessorie, per una potenza totale in dismissione pari a 21,12 MW, e nella realizzazion"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Puglia",
+  "provincia": "FG",
+  "comuni": [
+   "Orsara Di Puglia",
+   "Montaguto",
+   "Greci",
+   "Celle Di San Vito",
+   "Faeto"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Orsara+Di+Puglia%2C+FG%2C+Puglia",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "ERG Wind Energy S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "ergwindenergy@legalmail.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1148238",
+      "page": 1,
+      "document": "Comunicazione VA esito valutazione",
+      "excerpt": "Alla Società ERG Wind Energy S.r.l. ergwindenergy@legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11013"
+   }
+  },
+  {
+   "name": "Ing. Massimo Lo Russo",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1090404",
+    "page": 1,
+    "document": "GRE.ENG.REL.00902_00 Rel tecnica",
+    "excerpt": "Progettista:"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 37,
+  "pagine": 83,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "ERG Wind Energy S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 43.8,
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "GRECI, CELLE SAN VITO",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "FG",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Puglia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
