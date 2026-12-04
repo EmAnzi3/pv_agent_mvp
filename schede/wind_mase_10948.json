@@ -1,0 +1,887 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_10948",
+ "title": "Progetto di integrale ricostruzione (\"repowering\") di un impianto eolico denominato \"Orsara\", con smantellamento degli attuali 30 aerogeneratori di potenza complessiva pari a 18 MW, e sostituzione in riduzione degli stessi con l'installazione di 6 nuovi aerogeneratori, della potenza unitaria di 6,6 MW, per una potenza totale d'impianto pari a 39,6 MW, ubicato nel Comune di Orsara di Puglia (FG), incluse le opere di connessione alla RTN (cod. MYTERNA 202204012), così come modificato con integrazioni dell'11/06/2025.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10948",
+ "source": "mase",
+ "updated": "2026-12-04",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "39,6 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10948",
+    "excerpt": "39,6 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "30",
+   "status": "da verificare",
+   "sub": "1,32 MW ciascuno · altezza mozzo 127,5 m · diametro rotore 155 m · Valore più ricorrente negli elaborati; altri valori: 7 (124), 5 (83), 6 (55)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1455532",
+    "page": 4,
+    "document": "Decreto Direttoriale - Progetto di integrale ricostruzione (\"repowering\") di un impianto eolico denominato \"Orsara\", con smantellamento degli attuali 30 aerogeneratori di potenza complessiva pari a 18",
+    "excerpt": "“progetto di integrale ricostruzione (“repowering”) di un impianto eolico esistente denominato “Orsara”, con smantellamento degli attuali 30 aerogeneratori di potenza complessiva pari a 18 MW, e sostituzione in riduzione"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "16 mesi",
+   "status": "da verificare",
+   "sub": "Inizio lavori 30/06/2026 (campo presunto di piano di sicurezza o notifica) · Valore più ricorrente negli elaborati; altri valori: 88 mesi (2), 12 mesi (1), 18 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1455533",
+    "page": 7,
+    "document": "Allegato al Decreto Direttoriale - Parere CT PNRR-PNIEC del 28/05/2026",
+    "excerpt": "La durata dei lavori, come da cronoprogramma, è pari a 16 mesi dall’inizio del cantiere. Il Proponente stima che l’impianto avrà una vita utile pari a circa 25 anni, prevedendo solo interventi di controllo e manutenzione"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Puglia",
+  "provincia": "FG",
+  "comuni": [
+   "Orsara Di Puglia"
+  ],
+  "coordinate": {
+   "lat": 41.27651,
+   "lon": 15.24948,
+   "tipo": "centro della tavola georeferenziata di progetto (27 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1090709",
+    "page": 172,
+    "document": "Relazione Rischio Archeologico VPIA",
+    "excerpt": "Relazione Rischio Archeologico VPIA"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.27651,15.24948",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Edison Rinnovabili S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Proponente",
+    "Geologo"
+   ],
+   "vat": "12921540154",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Foro Buonaparte 31 20121 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "rinnovabili@pec.edison.it",
+     "occurrences": 6,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1138192",
+      "page": 1,
+      "document": "Richiesta Integrazioni del MIC",
+      "excerpt": "Alla EDISON Rinnovabili S.p.A. rinnovabili@pec.edison.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10948"
+   }
+  },
+  {
+   "name": "Arch. Antonio Demaio",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0881756251",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1090678",
+      "page": 1,
+      "document": "Planimetria catastale_ctr - WTG 1-2",
+      "excerpt": "Via N. delli Carri, 48 - 71121 Foggia (FG) IA Ei oF Tel. 0881.756251 | Fax 1784412324 / C"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1090686",
+    "page": 1,
+    "document": "Sezioni tipo cavidotto interrato",
+    "excerpt": "Progettazione"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Vega S.a.s.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@studiovega.org",
+     "occurrences": 71,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1444358",
+      "page": 16,
+      "document": "Studio del fenomeno dello Shadow Flicker",
+      "excerpt": "+39 0881 756251 Vega / info@studiovega.org"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "sitvega@gmail.com",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1444376",
+      "page": 1,
+      "document": "PROSPETTI AEROGENERATORI MODELLO NORDEX 163 DA 7.0 MW - Tav. 2 di 2",
+      "excerpt": "8 5 Vi e E ni £ $| Td.0881756251|Fax 1784412324 È 8 Ei S| E-Mail: sitvega@gmail.com"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "vega@gmail.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1444377",
+      "page": 1,
+      "document": "Particolari strutturali dell'aerogeneratore Tav. 10 di 10",
+      "excerpt": "3 5 SL strega ret sten È S| Tel. 0881.756251 | Fax 1784412324 Ve Ò -_ Il getto del palo dovrà avvenire con il tubo convogliatore a partire dal fondo foro e procedere senza 2 Legature provvisorie | È & Hi 2 | E-Mail: sit "
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Vincenzo Ficc",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@studiomezzina.net",
+     "occurrences": 6,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1090684",
+      "page": 1,
+      "document": "Particolari strutturali dell'aerogeneratore",
+      "excerpt": "$ Tel. 0882.228072 | Fax 0882.243651 = | Dott. Vincenzo Ficc@l9#<Vi lec 3 4 T Nan e-mail: info@studiomezzina.net 3 Tel, 0881.750334 1/4 ta"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@archeologicasrl.co",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1090695",
+      "page": 1,
+      "document": "Relazione tecnica elettrica",
+      "excerpt": "E a e-mail: info@studiomezzina.net 3 Tel. 0881.750334 | hh ete o E-Mail: info@archeologicasrl.co i"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "ficc@l9ft.vi",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1090678",
+      "page": 1,
+      "document": "Planimetria catastale_ctr - WTG 1-2",
+      "excerpt": "8 | GN Via. Sois 128 | 71016 San Severo (FG; i 58K II presidente Fi PN Tel 0882.228072 | Fax 0082.243651 © | Dott. Vincenzo Ficc@l9ft.Vi ‘eco"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "info@archelogicasri.cor",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1090678",
+      "page": 1,
+      "document": "Planimetria catastale_ctr - WTG 1-2",
+      "excerpt": "3 fia e-mail info@studiomezzina net 3 | re08817508%4 La È SI E-Mail: info@archelogicasri.cor da 4"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0881750334",
+     "occurrences": 9,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1090711",
+      "page": 1,
+      "document": "Relazione Impatto acustico",
+      "excerpt": "Tel. 0881.750334 | (Idle op"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Arch. Denora Marianna",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "3315600322",
+     "occurrences": 5,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1444381",
+      "page": 1,
+      "document": "SEZIONE STRADALE TIPO",
+      "excerpt": "gz ae a sank be ny | 88 | Via Savona, 3 70022 Altamura (BA) # 8 | Via Pietro Nenni, 471012 co (Fg) A VES | Tel/Fax 080.9162455 | Cell. 3315600322"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Forestale Luigi Lupo",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "luigilupo@libero.it",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1444381",
+      "page": 1,
+      "document": "SEZIONE STRADALE TIPO",
+      "excerpt": "sl Via Mario Pagano 47 - 71121 Foggia © $ | Viale degli Aviatori,73-7112 66 3 5 E-Mail: luigilupo@libero.it a ta] Tel./Fax 0881.070126 | Cell"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Vincenzo Fi",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@erchedlogicasr.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1444369",
+      "page": 1,
+      "document": "PIANTA CTR - Tav. 2 di 3",
+      "excerpt": "1 cono i | Set vinoo hte E-Mal: info@erchedlogicasr.com"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": {
+  "level": "date_superate",
+  "label": "Date di progetto superate: verificare lo stato",
+  "reason": "Avvio previsto il 30/06/2026, ma l'iter è proseguito; ultimo documento o atto del 03/12/2026: probabile slittamento, non ancora realizzato o in corso."
+ },
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [
+   {
+    "voce": "Cronoprogramma con date",
+    "livello": "documentata",
+    "valore": "26/06/2025 → 04/11/2026",
+    "dettaglio": "date del programma lavori: un piano, non l'avanzamento effettivo",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1090733",
+     "page": 97,
+     "document": "Piano preliminare di sicurezza",
+     "excerpt": ""
+    }
+   },
+   {
+    "voce": "Atto autorizzativo",
+    "livello": "documentata",
+    "valore": "Decreto n. 496 del 03/08/2026",
+    "dettaglio": null,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1444362",
+     "page": 1,
+     "document": "Intervisibilità cumulativa - Variante volontaria e Variante ini ottemperanza - Tav. 7 di 7",
+     "excerpt": "È | dipotenza in esercizio pari a 18 MW, Adeguato al Decreto VIA n. 496 del 03/08/2026, condizioni ambientali n. 1.1 e 1.2 del parere MASE n. 1155 del 28/05/2026"
+    }
+   },
+   {
+    "voce": "Validità dell'atto",
+    "livello": "prescritta",
+    "valore": "fino al 03/08/2031",
+    "dettaglio": "«efficacia del presente provvedimento è di 5 anni»: i lavori vanno eseguiti entro questo termine",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1455532",
+     "page": 7,
+     "document": "Decreto Direttoriale - Progetto di integrale ricostruzione (\"repowering\") di un impianto eolico denominato \"Orsara\", con smantellamento degli attuali 30 aerogeneratori di potenza complessiva pari a 18",
+     "excerpt": "2. Ai sensi dell’articolo 25, comma 5, del decreto legislativo n. 152 del 2006, la durata dell’efficacia del presente provvedimento è di 5 anni decorrenti dalla data di pubblicazione del presente decreto sul sito interne"
+    }
+   },
+   {
+    "voce": "Inizio lavori",
+    "livello": "stimata",
+    "valore": "non prima di agosto 2026",
+    "dettaglio": "non prima dell'atto autorizzativo; nessun termine di inizio letto negli atti",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1444362",
+     "page": 1,
+     "document": "Intervisibilità cumulativa - Variante volontaria e Variante ini ottemperanza - Tav. 7 di 7",
+     "excerpt": "È | dipotenza in esercizio pari a 18 MW, Adeguato al Decreto VIA n. 496 del 03/08/2026, condizioni ambientali n. 1.1 e 1.2 del parere MASE n. 1155 del 28/05/2026"
+    }
+   },
+   {
+    "voce": "Fine lavori",
+    "livello": "stimata",
+    "valore": "non prima di dicembre 2027",
+    "dettaglio": "inizio stimato + durata del cantiere: 16 mesi (cronoprogramma)",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1090733",
+     "page": 97,
+     "document": "Piano preliminare di sicurezza",
+     "excerpt": ""
+    }
+   }
+  ],
+  "durata_cantiere": "16 mesi (cronoprogramma)",
+  "autorizzazione": {
+   "atto": "Decreto n. 496",
+   "data": "03/08/2026",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1444362",
+    "page": 1,
+    "document": "Intervisibilità cumulativa - Variante volontaria e Variante ini ottemperanza - Tav. 7 di 7",
+    "excerpt": "È | dipotenza in esercizio pari a 18 MW, Adeguato al Decreto VIA n. 496 del 03/08/2026, condizioni ambientali n. 1.1 e 1.2 del parere MASE n. 1155 del 28/05/2026"
+   }
+  },
+  "note": [],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Realizzazione della recinzione e degli accessi al cantiere 1 E 343",
+    "start": 0.0,
+    "end": 16.18,
+    "level": 0,
+    "dates": [
+     "2025-06-26",
+     "2026-10-30"
+    ],
+    "summary": false,
+    "duration": "492 g"
+   },
+   {
+    "name": "Realizzazione di impianto di messa a terra del cantiere 1 E 6",
+    "start": 1.35,
+    "end": 1.61,
+    "level": 0,
+    "dates": [
+     "2025-08-06",
+     "2025-08-13"
+    ],
+    "summary": false,
+    "duration": "8 g"
+   },
+   {
+    "name": "Realizzazione di impianto elettrico del cantiere 1 E 19",
+    "start": 0.16,
+    "end": 0.99,
+    "level": 0,
+    "dates": [
+     "2025-07-01",
+     "2025-07-25"
+    ],
+    "summary": false,
+    "duration": "25 g"
+   },
+   {
+    "name": "Scavo a sezione obbligata 1 E 95",
+    "start": 1.74,
+    "end": 6.22,
+    "level": 0,
+    "dates": [
+     "2025-08-18",
+     "2025-12-31"
+    ],
+    "summary": false,
+    "duration": "136 g"
+   },
+   {
+    "name": "Rinterro di scavo eseguito a macchina 1 E 26",
+    "start": 6.12,
+    "end": 7.37,
+    "level": 0,
+    "dates": [
+     "2025-12-29",
+     "2026-02-04"
+    ],
+    "summary": false,
+    "duration": "38 g"
+   },
+   {
+    "name": "Realizzazione della carpenteria per le strutture in fondazione 1 E 29",
+    "start": 7.14,
+    "end": 8.49,
+    "level": 0,
+    "dates": [
+     "2026-01-29",
+     "2026-03-10"
+    ],
+    "summary": false,
+    "duration": "41 g"
+   },
+   {
+    "name": "Lavorazione e posa ferri di armatura per le strutture in fondazione 1 E 56",
+    "start": 7.3,
+    "end": 9.9,
+    "level": 0,
+    "dates": [
+     "2026-02-03",
+     "2026-04-22"
+    ],
+    "summary": false,
+    "duration": "79 g"
+   },
+   {
+    "name": "Getto in calcestruzzo per le strutture in fondazione 1 E 56",
+    "start": 8.52,
+    "end": 11.22,
+    "level": 0,
+    "dates": [
+     "2026-03-12",
+     "2026-06-01"
+    ],
+    "summary": false,
+    "duration": "82 g"
+   },
+   {
+    "name": "Montaggio componenti di impianto 1 E 32",
+    "start": 12.34,
+    "end": 13.78,
+    "level": 0,
+    "dates": [
+     "2026-07-06",
+     "2026-08-18"
+    ],
+    "summary": false,
+    "duration": "44 g"
+   },
+   {
+    "name": "Installazione di turbina 1 E 47",
+    "start": 13.16,
+    "end": 15.36,
+    "level": 0,
+    "dates": [
+     "2026-07-31",
+     "2026-10-05"
+    ],
+    "summary": false,
+    "duration": "67 g"
+   },
+   {
+    "name": "Realizzazione della carpenteria per opere non strutturali 1 E 13",
+    "start": 6.12,
+    "end": 6.74,
+    "level": 0,
+    "dates": [
+     "2025-12-29",
+     "2026-01-16"
+    ],
+    "summary": false,
+    "duration": "19 g"
+   },
+   {
+    "name": "Lavorazione e posa ferri di armatura per opere non strutturali 1 E 12",
+    "start": 6.45,
+    "end": 6.97,
+    "level": 0,
+    "dates": [
+     "2026-01-08",
+     "2026-01-23"
+    ],
+    "summary": false,
+    "duration": "16 g"
+   },
+   {
+    "name": "Getto in calcestruzzo per opere non strutturali 1 E 10",
+    "start": 7.04,
+    "end": 7.43,
+    "level": 0,
+    "dates": [
+     "2026-01-26",
+     "2026-02-06"
+    ],
+    "summary": false,
+    "duration": "12 g"
+   },
+   {
+    "name": "Posa di recinzioni e cancellate 1 E 30",
+    "start": 0.59,
+    "end": 2.01,
+    "level": 0,
+    "dates": [
+     "2025-07-14",
+     "2025-08-25"
+    ],
+    "summary": false,
+    "duration": "43 g"
+   },
+   {
+    "name": "Smobilizzo del cantiere 1 E 22",
+    "start": 15.36,
+    "end": 16.35,
+    "level": 0,
+    "dates": [
+     "2026-10-06",
+     "2026-11-04"
+    ],
+    "summary": false,
+    "duration": "30 g"
+   },
+   {
+    "name": "Realizzazione muro di recinzione 1 E 3",
+    "start": 0.59,
+    "end": 0.69,
+    "level": 0,
+    "dates": [
+     "2025-07-14",
+     "2025-07-16"
+    ],
+    "summary": false,
+    "duration": "3 g"
+   },
+   {
+    "name": "Realizzazione viabilità e platee 1 E 6",
+    "start": 0.62,
+    "end": 0.89,
+    "level": 0,
+    "dates": [
+     "2025-07-15",
+     "2025-07-22"
+    ],
+    "summary": false,
+    "duration": "8 g"
+   },
+   {
+    "name": "Realizzazione fondazioni cabine 1 E 5",
+    "start": 1.05,
+    "end": 1.22,
+    "level": 0,
+    "dates": [
+     "2025-07-28",
+     "2025-08-01"
+    ],
+    "summary": false,
+    "duration": "5 g"
+   },
+   {
+    "name": "Realizzazione cabine 1 E 10",
+    "start": 0.62,
+    "end": 1.09,
+    "level": 0,
+    "dates": [
+     "2025-07-15",
+     "2025-07-28"
+    ],
+    "summary": false,
+    "duration": "14 g"
+   },
+   {
+    "name": "Realizzazione scavi cavidotti 1 E 83",
+    "start": 3.16,
+    "end": 7.17,
+    "level": 0,
+    "dates": [
+     "2025-09-30",
+     "2026-01-29"
+    ],
+    "summary": false,
+    "duration": "122 g"
+   },
+   {
+    "name": "Realizzazion strutture elettriche 1 E 72",
+    "start": 6.25,
+    "end": 9.67,
+    "level": 0,
+    "dates": [
+     "2026-01-02",
+     "2026-04-15"
+    ],
+    "summary": false,
+    "duration": "104 g"
+   },
+   {
+    "name": "Cablaggio e posa cavi 1 E 119",
+    "start": 9.7,
+    "end": 15.26,
+    "level": 0,
+    "dates": [
+     "2026-04-17",
+     "2026-10-02"
+    ],
+    "summary": false,
+    "duration": "169 g"
+   }
+  ],
+  "unit": "month",
+  "months": 16.35,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1090733",
+   "page": 97,
+   "document": "Piano preliminare di sicurezza",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "giu 25",
+     "start": -0.822,
+     "end": 0.178
+    },
+    {
+     "label": "lug 25",
+     "start": 0.178,
+     "end": 1.178
+    },
+    {
+     "label": "ago 25",
+     "start": 1.178,
+     "end": 2.178
+    },
+    {
+     "label": "set 25",
+     "start": 2.178,
+     "end": 3.178
+    },
+    {
+     "label": "ott 25",
+     "start": 3.178,
+     "end": 4.178
+    },
+    {
+     "label": "nov 25",
+     "start": 4.178,
+     "end": 5.178
+    },
+    {
+     "label": "dic 25",
+     "start": 5.178,
+     "end": 6.178
+    },
+    {
+     "label": "gen 26",
+     "start": 6.178,
+     "end": 7.178
+    },
+    {
+     "label": "feb 26",
+     "start": 7.178,
+     "end": 8.178
+    },
+    {
+     "label": "mar 26",
+     "start": 8.178,
+     "end": 9.178
+    },
+    {
+     "label": "apr 26",
+     "start": 9.178,
+     "end": 10.178
+    },
+    {
+     "label": "mag 26",
+     "start": 10.178,
+     "end": 11.178
+    },
+    {
+     "label": "giu 26",
+     "start": 11.178,
+     "end": 12.178
+    },
+    {
+     "label": "lug 26",
+     "start": 12.178,
+     "end": 13.178
+    },
+    {
+     "label": "ago 26",
+     "start": 13.178,
+     "end": 14.178
+    },
+    {
+     "label": "set 26",
+     "start": 14.178,
+     "end": 15.178
+    },
+    {
+     "label": "ott 26",
+     "start": 15.178,
+     "end": 16.178
+    },
+    {
+     "label": "nov 26",
+     "start": 16.178,
+     "end": 17.178
+    }
+   ],
+   "unita": null
+  },
+  "duration": {
+   "text": "16 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 1 mese (2), 88 mesi (2), 10 settimane (circa 2 mesi) (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1455533",
+    "page": 7,
+    "document": "Allegato al Decreto Direttoriale - Parere CT PNRR-PNIEC del 28/05/2026",
+    "excerpt": "La durata dei lavori, come da cronoprogramma, è pari a 16 mesi dall’inizio del cantiere. Il Proponente stima che l’impianto avrà una vita utile pari a circa 25 anni, prevedendo solo interventi di controllo e manutenzione"
+   }
+  },
+  "milestones": [
+   {
+    "label": "Inizio lavori",
+    "date": "30/06/2026",
+    "iso": "2026-06-30",
+    "nature": "campo presunto di piano di sicurezza o notifica",
+    "certain": false,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1090733",
+     "page": 3,
+     "document": "Piano preliminare di sicurezza",
+     "excerpt": "Data inizio lavori: 30/06/2026 Data fine lavori (presunta):"
+    }
+   },
+   {
+    "label": "Fine lavori",
+    "date": "30/10/2027",
+    "iso": "2027-10-30",
+    "nature": "campo presunto di piano di sicurezza o notifica",
+    "certain": false,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1090733",
+     "page": 3,
+     "document": "Piano preliminare di sicurezza",
+     "excerpt": "Data fine lavori (presunta): 30/10/2027 Durata in giorni (presunta):"
+    }
+   }
+  ],
+  "document": {
+   "document": "Cronoprogramma di esecuzione dei lavori",
+   "url": "https://va.mite.gov.it/File/Documento/1090624"
+  },
+  "note": null,
+  "altri": [
+   {
+    "document": "Cronoprogramma di esecuzione dei lavori",
+    "url": "https://va.mite.gov.it/File/Documento/1090624"
+   }
+  ],
+  "durate_fasi": [],
+  "metodo": "tabella con date"
+ },
+ "documentazione": {
+  "documenti": 191,
+  "pagine": 5372,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "EDISON Rinnovabili S.p.A.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 39.6,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "ORSARA DI PUGLIA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "FG",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Puglia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Stato del progetto",
+   "reason": "Avvio previsto il 30/06/2026, ma l'iter è proseguito; ultimo documento o atto del 03/12/2026: probabile slittamento, non ancora realizzato o in corso."
+  },
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "473 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
