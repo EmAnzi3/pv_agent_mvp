@@ -1,0 +1,856 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_9427",
+ "title": "Progetto di un impianto eolico denominato \"Valledolmo\", costituito da 6 aerogeneratori della potenza unitaria di 6,0 MW, per una potenza complessiva pari a 36 MW, da realizzarsi nei comuni di Valledolmo (PA) e Sclafani Bagni (PA) ed opere di connessione nei comuni di Caltavuturo (PA), Polizzi Generosa (PA), Castellana Sicula (PA) e Villalba (CL).",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9427",
+ "source": "mase",
+ "updated": "2026-12-04",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "36 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9427",
+    "excerpt": "36 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "6",
+   "status": "da documenti",
+   "sub": "6,00 MW ciascuno · altezza mozzo 125 m · diametro rotore 170 m · Valore prevalente negli elaborati; altri valori: 1 (23), 4 (7), 5 (3)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/810955",
+    "page": 3,
+    "document": "Relazione Generale Studio di Impatto Ambientale - Introduzione",
+    "excerpt": "che intende realizzare la società Sorgenia Zefiro Srl (di seguito la “Società”). Il Progetto prevede l’installazione di 6 aerogeneratori eolici tripala, di potenza nominale pari a 6 MW ciascuno (per un totale installato "
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/810955",
+    "page": 13,
+    "document": "Relazione Generale Studio di Impatto Ambientale - Introduzione",
+    "excerpt": "Europa mentre il Regno Unito prevalga nell’ambito del mercato offshore."
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "19 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 24 settimane (circa 6 mesi) (4), 20 settimane (circa 5 mesi) (4), 10 mesi (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1328215",
+    "page": 19,
+    "document": "Integrazioni del 21/11/2025 - Relazione ricadute socio-occupazionali_Rev1",
+    "excerpt": "- 19 mesi circa. In particolare, per la fase di cantiere si stima di utilizzare, compatibilmente con il"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sicilia",
+  "provincia": "PA",
+  "comuni": [
+   "Valledolmo",
+   "Polizzi Generosa",
+   "Castellana Sicula",
+   "Villalba"
+  ],
+  "coordinate": {
+   "lat": 37.76932,
+   "lon": 13.85034,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (96 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1399919",
+    "page": 28,
+    "document": "Integrazioni del 28/04/2026 - Report finale Monitoraggio ante operam avifauna e chirotterofauna_Rev1",
+    "excerpt": "2 37.771753°"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.76932,13.85034",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Sorgenia Zefiro S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "12497930961",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Alessandro Algardi 4 20148 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "sorgenia.zefiro@legalmail.it",
+     "occurrences": 367,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/810955",
+      "page": 1,
+      "document": "Relazione Generale Studio di Impatto Ambientale - Introduzione",
+      "excerpt": "Codice Fiscale e Partita Iva: 12497930961 Indirizzo PEC: sorgenia.zefiro@legalmail.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "alessandra.dimatteo@sorgenia.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1399909",
+      "page": 24,
+      "document": "Allegato alle Controdeduzioni al parere della Regione Siciliana del 28/04/2026 - Assessorato dei Beni Culturali e dell'Identità Siciliana - Prot.4838 del 10/02/2026 : Relazione di riscontro alle osser",
+      "excerpt": "Prende la parola il proponente il quale specifica che la email a cui inviare il Verbale è la seguente: alessandra.dimatteo@sorgenia.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9427"
+   }
+  },
+  {
+   "name": "Dott. Ignazio Giuffrè",
+   "kind": "persona",
+   "roles": [
+    "Geologo"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "ignazio.giuffre@gmail.com",
+     "occurrences": 52,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/810857",
+      "page": 2,
+      "document": "Relazione geologica",
+      "excerpt": "P. IVA: 04698200823 EMail – ignazio.giuffre@gmail.com"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/810857",
+    "page": 57,
+    "document": "Relazione geologica",
+    "excerpt": "Il Geologo (Dott. Ignazio Giuffrè)"
+   }
+  },
+  {
+   "name": "Dott. Ing. Luigi Imperato",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1399909",
+    "page": 23,
+    "document": "Allegato alle Controdeduzioni al parere della Regione Siciliana del 28/04/2026 - Assessorato dei Beni Culturali e dell'Identità Siciliana - Prot.4838 del 10/02/2026 : Relazione di riscontro alle osser",
+    "excerpt": "Progettisti Progettazione: STUDI RINNOVABILI -Dott. Ing. Luigi Imperato; Supporto"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Green Future S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "06004500820",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Umberto Maddalena 92 90131 Palermo Pa",
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@greenfuture.it",
+     "occurrences": 23,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1399919",
+      "page": 1,
+      "document": "Integrazioni del 28/04/2026 - Report finale Monitoraggio ante operam avifauna e chirotterofauna_Rev1",
+      "excerpt": "Tel. 0917791848 – Mob. 3398381172 info@greenfuture.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0918776799",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1328174",
+      "page": 1,
+      "document": "Integrazioni del 21/11/2025 - Modalità del monitoraggio dell'avifauna e della chirotterofauna_Rev1",
+      "excerpt": "Via Umberto Maddalena, 92 - 90131 Palermo Tel. 0918776799 - Fax 0916686166"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Sorgenia Renewables S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "10300050969",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Alessandro Algardi N 4 20148 Milano Mi",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "sorgenia.renewables@legalmail.it",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/810860",
+      "page": 1,
+      "document": "Schema elettrico unifilare di connessione alla rete",
+      "excerpt": "Codice Fiscale e Partita Iva: 10300050969 Indirizzo PEC: sorgenia.renewables@legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Acca Power S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "3315284623",
+     "occurrences": 224,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1399914",
+      "page": 1,
+      "document": "Integrazioni del 28/04/2026 - Individuazione aree idonee - D.L. 199-2021 art. 20 comma 8",
+      "excerpt": "Via Molfetta 15 - 71121 Foggia Tel. 3315284623"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Geonexus S.r.l.s.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "salvatore.loverme@gmail.com",
+     "occurrences": 26,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1328120",
+      "page": 66,
+      "document": "Integrazioni del 21/11/2025 - Relazione geologica_Rev1",
+      "excerpt": "Geonexus srls Pag.1 Via Virgilio n° 35 — 92029 RAVANUSA (Ag) - Cell. 3283885128 E.mail: salvatore.loverme@gmail.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "3283885128",
+     "occurrences": 26,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1328120",
+      "page": 66,
+      "document": "Integrazioni del 21/11/2025 - Relazione geologica_Rev1",
+      "excerpt": "Geonexus srls Pag.1 Via Virgilio n° 35 — 92029 RAVANUSA (Ag) - Cell. 3283885128 E.mail: salvatore.loverme@gmail.com"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Arch. Maria Antonietta Trupia",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "urpsopripa@regicone.sicilia.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1363848",
+      "page": 3,
+      "document": "Parere della Regione Siciliana - Assessorato dei Beni Culturali e dell'Identità Siciliana, in data 10/02/2026",
+      "excerpt": "Stanza Piano 1 Tel. 917234026 Durata procedimento (ove non previsto da leggi o regolamenti è di 30 giorni) Ufficio Relazioni con il Pubblico (URP) e-mail urpsopripa@regicone.sicilia.it Responsabile 917234015"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "4 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "PROCUREMENT",
+    "start": 0.62,
+    "end": 1.84,
+    "level": 0,
+    "duration": "21 settimane",
+    "summary": false
+   },
+   {
+    "name": "REALIZZAZIONE NUOVO IMPIANTO",
+    "start": 1.83,
+    "end": 3.45,
+    "level": 0,
+    "duration": "28 settimane",
+    "summary": false
+   },
+   {
+    "name": "Adeguamento viabilità comunale esistente",
+    "start": 1.83,
+    "end": 2.13,
+    "level": 0,
+    "duration": "5 settimane",
+    "summary": false
+   },
+   {
+    "name": "Trasporto dei componenti in sito",
+    "start": 2.7,
+    "end": 3.45,
+    "level": 0,
+    "duration": "24 settimane",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione strade e piazzole",
+    "start": 2.01,
+    "end": 2.76,
+    "level": 0,
+    "duration": "12 settimane",
+    "summary": false
+   },
+   {
+    "name": "Strada T01 1 settimana",
+    "start": 2.01,
+    "end": 2.07,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Piazzola T01",
+    "start": 2.07,
+    "end": 2.18,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Strada T02 1 settimana",
+    "start": 2.12,
+    "end": 2.18,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Piazzola T02",
+    "start": 2.18,
+    "end": 2.3,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Strada T03 1 settimana",
+    "start": 2.24,
+    "end": 2.3,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Piazzola T03",
+    "start": 2.3,
+    "end": 2.41,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Strada T04 1 settimana",
+    "start": 2.35,
+    "end": 2.41,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Piazzola T04",
+    "start": 2.41,
+    "end": 2.53,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Strada T05 1 settimana",
+    "start": 2.47,
+    "end": 2.53,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Piazzola T05",
+    "start": 2.53,
+    "end": 2.64,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Strada T06 1 settimana",
+    "start": 2.58,
+    "end": 2.64,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Piazzola T06",
+    "start": 2.64,
+    "end": 2.76,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione scavo, pali e plinti di fondazione",
+    "start": 2.18,
+    "end": 3.34,
+    "level": 0,
+    "duration": "20 settimane",
+    "summary": false
+   },
+   {
+    "name": "Fondazione T01",
+    "start": 2.18,
+    "end": 2.76,
+    "level": 0,
+    "duration": "10 settimane",
+    "summary": false
+   },
+   {
+    "name": "Fondazione T02",
+    "start": 2.3,
+    "end": 2.88,
+    "level": 0,
+    "duration": "10 settimane",
+    "summary": false
+   },
+   {
+    "name": "Fondazione T03",
+    "start": 2.41,
+    "end": 2.99,
+    "level": 0,
+    "duration": "10 settimane",
+    "summary": false
+   },
+   {
+    "name": "Fondazione T04",
+    "start": 2.53,
+    "end": 3.11,
+    "level": 0,
+    "duration": "10 settimane",
+    "summary": false
+   },
+   {
+    "name": "Fondazione T05",
+    "start": 2.64,
+    "end": 3.22,
+    "level": 0,
+    "duration": "10 settimane",
+    "summary": false
+   },
+   {
+    "name": "Fondazione T06",
+    "start": 2.76,
+    "end": 3.34,
+    "level": 0,
+    "duration": "10 settimane",
+    "summary": false
+   },
+   {
+    "name": "Montaggio aerogeneratori",
+    "start": 2.76,
+    "end": 3.45,
+    "level": 0,
+    "duration": "12 settimane",
+    "summary": false
+   },
+   {
+    "name": "Installazione aerogeneratore T01",
+    "start": 2.76,
+    "end": 2.88,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Installazione aerogeneratore T02",
+    "start": 2.87,
+    "end": 2.99,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Installazione aerogeneratore T03",
+    "start": 2.99,
+    "end": 3.11,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Installazione aerogeneratore T04",
+    "start": 3.1,
+    "end": 3.22,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Installazione aerogeneratore T05",
+    "start": 3.22,
+    "end": 3.34,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Installazione aerogeneratore T06",
+    "start": 3.33,
+    "end": 3.45,
+    "level": 0,
+    "duration": "2 settimane",
+    "summary": false
+   },
+   {
+    "name": "Posa cavidotti interrati",
+    "start": 2.01,
+    "end": 3.39,
+    "level": 0,
+    "duration": "24 settimane",
+    "summary": false
+   },
+   {
+    "name": "Sottocampo 1",
+    "start": 2.01,
+    "end": 2.24,
+    "level": 0,
+    "duration": "4 settimane",
+    "summary": false
+   },
+   {
+    "name": "Sottocampo 2",
+    "start": 2.24,
+    "end": 2.47,
+    "level": 0,
+    "duration": "4 settimane",
+    "summary": false
+   },
+   {
+    "name": "Sottocampo 3",
+    "start": 2.47,
+    "end": 2.7,
+    "level": 0,
+    "duration": "4 settimane",
+    "summary": false
+   },
+   {
+    "name": "Cavidotto di evacuazione",
+    "start": 2.7,
+    "end": 3.39,
+    "level": 0,
+    "duration": "12 settimane",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione SSE",
+    "start": 2.01,
+    "end": 4.09,
+    "level": 0,
+    "duration": "36 settimane",
+    "summary": false
+   },
+   {
+    "name": "Opere civili, elettriche, meccaniche",
+    "start": 2.01,
+    "end": 4.09,
+    "level": 0,
+    "duration": "36 settimane",
+    "summary": false
+   },
+   {
+    "name": "RINTERRI E RIPRISTINO MORFOLOGICO",
+    "start": 3.45,
+    "end": 4.09,
+    "level": 0,
+    "duration": "11 settimane",
+    "summary": false
+   },
+   {
+    "name": "COMMISSIONING E AVVIAMENTO",
+    "start": 2.7,
+    "end": 4.32,
+    "level": 0,
+    "duration": "34 settimane",
+    "summary": false
+   },
+   {
+    "name": "Commissioning e test",
+    "start": 2.7,
+    "end": 4.26,
+    "level": 0,
+    "duration": "33 settimane",
+    "summary": false
+   },
+   {
+    "name": "Start up 1 settimana",
+    "start": 4.26,
+    "end": 4.32,
+    "level": 0,
+    "summary": false
+   }
+  ],
+  "unit": "month",
+  "months": 4.32,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1328101",
+   "page": 11,
+   "document": "Integrazioni del 21/11/2025 - Cronoprogramma_Rev1",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": "Mese",
+   "etichette": [
+    {
+     "label": "1",
+     "start": 0.0,
+     "end": 0.231
+    },
+    {
+     "label": "2",
+     "start": 0.231,
+     "end": 0.462
+    },
+    {
+     "label": "3",
+     "start": 0.462,
+     "end": 0.692
+    },
+    {
+     "label": "4",
+     "start": 0.692,
+     "end": 0.923
+    },
+    {
+     "label": "5",
+     "start": 0.923,
+     "end": 1.154
+    },
+    {
+     "label": "6",
+     "start": 1.154,
+     "end": 1.385
+    },
+    {
+     "label": "7",
+     "start": 1.385,
+     "end": 1.615
+    },
+    {
+     "label": "8",
+     "start": 1.615,
+     "end": 1.846
+    },
+    {
+     "label": "9",
+     "start": 1.846,
+     "end": 2.077
+    },
+    {
+     "label": "10",
+     "start": 2.077,
+     "end": 2.308
+    },
+    {
+     "label": "11",
+     "start": 2.308,
+     "end": 2.538
+    },
+    {
+     "label": "12",
+     "start": 2.538,
+     "end": 2.769
+    },
+    {
+     "label": "13",
+     "start": 2.769,
+     "end": 3.0
+    },
+    {
+     "label": "14",
+     "start": 3.0,
+     "end": 3.231
+    },
+    {
+     "label": "15",
+     "start": 3.231,
+     "end": 3.462
+    },
+    {
+     "label": "16",
+     "start": 3.462,
+     "end": 3.692
+    },
+    {
+     "label": "17",
+     "start": 3.692,
+     "end": 3.923
+    },
+    {
+     "label": "18",
+     "start": 3.923,
+     "end": 4.154
+    },
+    {
+     "label": "19",
+     "start": 4.154,
+     "end": 4.385
+    }
+   ],
+   "unita": "settimane"
+  },
+  "duration": {
+   "text": "19 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 24 settimane (circa 6 mesi) (4), 12 settimane (circa 3 mesi) (4), 2 settimane (4)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1328215",
+    "page": 19,
+    "document": "Integrazioni del 21/11/2025 - Relazione ricadute socio-occupazionali_Rev1",
+    "excerpt": "- 19 mesi circa. In particolare, per la fase di cantiere si stima di utilizzare, compatibilmente con il"
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "Integrazioni del 21/11/2025 - Cronoprogramma_Rev1",
+   "url": "https://va.mite.gov.it/File/Documento/1328101"
+  },
+  "note": null,
+  "altri": [
+   {
+    "document": "Cronoprogramma",
+    "url": "https://va.mite.gov.it/File/Documento/810841"
+   }
+  ],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 284,
+  "pagine": 4726,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Sorgenia Zefiro S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 36.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "VALLEDOLMO, CALTAVUTURO",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "PA",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sicilia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "118 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
