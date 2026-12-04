@@ -98,7 +98,7 @@
     {
      "type": "PEC",
      "value": "bdinvestsrl@legalmail.it",
-     "occurrences": 677,
+     "occurrences": 709,
      "source": {
       "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-034-2023&file_id=f_1205182166731",
       "page": 1,
@@ -296,14 +296,67 @@
     }
    ],
    "source": null
+  },
+  {
+   "name": "Arch. Monica Angelè",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "monica.angele@laziocrea.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-034-2023&file_id=f_1253490125110",
+      "page": 4,
+      "document": "Art. 19 Realizzazione centrale fv 7,02 MWp Comune di Pomezia (RM) in Via Monachelle Vecchia 34-23 BD Invest SRL.pdf",
+      "excerpt": "(ppelone@regione.lazio.it) e per chiarimenti è possibile contattare l’Arch. Monica Angelè (monica.angele@laziocrea.it)."
+     }
+    }
+   ],
+   "source": null
   }
  ],
- "stato": null,
+ "stato": {
+  "level": "potenzialmente_realizzato",
+  "label": "Potenzialmente realizzato",
+  "reason": "La fine lavori prevista (30/07/2024) è passata e non ci sono documenti successivi: verificare se l'impianto è in esercizio."
+ },
  "esecuzione": null,
  "registro": null,
  "tempistica": {
-  "righe": [],
-  "durata_cantiere": null,
+  "righe": [
+   {
+    "voce": "Entrata in esercizio",
+    "livello": "documentata",
+    "valore": "03/06/2024",
+    "dettaglio": "previsione di progetto",
+    "source": {
+     "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-034-2023&file_id=f_1241922912722",
+     "page": 4,
+     "document": "Allegato 5_Analisi della cantierizzazione dell_opera.pdf",
+     "excerpt": "Collaudo e messa in esercizio dell’impianto 03/06/2024 30/07/2024"
+    }
+   },
+   {
+    "voce": "Cronoprogramma con date",
+    "livello": "documentata",
+    "valore": "02/01/2024 → 30/07/2024",
+    "dettaglio": "date del programma lavori: un piano, non l'avanzamento effettivo",
+    "source": {
+     "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-034-2023&file_id=f_1241922912722",
+     "page": 4,
+     "document": "Allegato 5_Analisi della cantierizzazione dell_opera.pdf",
+     "excerpt": ""
+    }
+   }
+  ],
+  "durata_cantiere": "7 mesi (cronoprogramma)",
   "autorizzazione": null,
   "note": [
    "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
@@ -315,24 +368,161 @@
   }
  },
  "cronoprogramma": {
-  "bars": [],
+  "bars": [
+   {
+    "name": "Progettazione esecutiva",
+    "start": 0.0,
+    "end": 1.02,
+    "level": 0,
+    "dates": [
+     "2024-01-02",
+     "2024-02-01"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Allestimento Cantiere",
+    "start": 1.02,
+    "end": 1.28,
+    "level": 0,
+    "dates": [
+     "2024-02-02",
+     "2024-02-09"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Recinzione area e realizzazione viabilità",
+    "start": 1.25,
+    "end": 1.74,
+    "level": 0,
+    "dates": [
+     "2024-02-09",
+     "2024-02-23"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Opere di scavo e sbancamento",
+    "start": 1.12,
+    "end": 2.3,
+    "level": 0,
+    "dates": [
+     "2024-02-05",
+     "2024-03-11"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Cavidotti interni all’impianto",
+    "start": 2.3,
+    "end": 3.03,
+    "level": 0,
+    "dates": [
+     "2024-03-12",
+     "2024-04-02"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Smantellamento cantiere e opere di",
+    "start": 5.03,
+    "end": 5.76,
+    "level": 0,
+    "dates": [
+     "2024-06-03",
+     "2024-06-24"
+    ],
+    "summary": false
+   },
+   {
+    "name": "Collaudo e messa in esercizio dell’impianto",
+    "start": 5.03,
+    "end": 6.94,
+    "level": 0,
+    "dates": [
+     "2024-06-03",
+     "2024-07-30"
+    ],
+    "summary": false
+   }
+  ],
   "unit": "month",
-  "months": 1,
-  "source": null,
-  "asse": null,
+  "months": 6.94,
+  "source": {
+   "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-034-2023&file_id=f_1241922912722",
+   "page": 4,
+   "document": "Allegato 5_Analisi della cantierizzazione dell_opera.pdf",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "gen 24",
+     "start": -0.033,
+     "end": 0.967
+    },
+    {
+     "label": "feb 24",
+     "start": 0.967,
+     "end": 1.967
+    },
+    {
+     "label": "mar 24",
+     "start": 1.967,
+     "end": 2.967
+    },
+    {
+     "label": "apr 24",
+     "start": 2.967,
+     "end": 3.967
+    },
+    {
+     "label": "mag 24",
+     "start": 3.967,
+     "end": 4.967
+    },
+    {
+     "label": "giu 24",
+     "start": 4.967,
+     "end": 5.967
+    },
+    {
+     "label": "lug 24",
+     "start": 5.967,
+     "end": 6.967
+    }
+   ],
+   "unita": null
+  },
   "duration": null,
-  "milestones": [],
+  "milestones": [
+   {
+    "label": "Entrata in esercizio",
+    "date": "03/06/2024",
+    "iso": "2024-06-03",
+    "nature": "previsione di progetto",
+    "certain": false,
+    "source": {
+     "url": "https://regionelazio.app.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-034-2023&file_id=f_1241922912722",
+     "page": 4,
+     "document": "Allegato 5_Analisi della cantierizzazione dell_opera.pdf",
+     "excerpt": "Collaudo e messa in esercizio dell’impianto 03/06/2024 30/07/2024"
+    }
+   }
+  ],
   "document": null,
-  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "note": null,
   "altri": [],
   "durate_fasi": [],
-  "metodo": null
+  "metodo": "tabella con date"
  },
  "documentazione": {
   "documenti": 142,
-  "pagine": 1479,
-  "completa": false,
-  "da_leggere": 22
+  "pagine": 1536,
+  "completa": true,
+  "da_leggere": 0
  },
  "confronto": [
   {
@@ -363,12 +553,16 @@
  ],
  "da_verificare": [
   {
+   "label": "Stato del progetto",
+   "reason": "La fine lavori prevista (30/07/2024) è passata e non ci sono documenti successivi: verificare se l'impianto è in esercizio."
+  },
+  {
    "label": "Superficie complessiva",
    "reason": "valori diversi negli elaborati"
   },
   {
    "label": "Recapiti",
-   "reason": "41 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "45 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
