@@ -1,0 +1,164 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_11464",
+ "title": "Valutazione preliminare, ai sensi dell'art. 6, comma 9, del D.Lgs. 152/2006, relativa alla modifica dell'impianto eolico, positivamente valutato con delibera del Consiglio dei ministri in data 16/01/2024, consistente nello spostamento degli aerogeneratori T3 e T4, dall'eliminazione dal layout dell'aerogeneratore T5 e dalla riduzione complessiva della potenza d'impianto, che sarà pari a 34,4 MW, con 8 aerogeneratori da 4,3 MW [riferimento VIP_5236]",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11464",
+ "source": "mase",
+ "updated": "2026-12-04",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "34,4 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11464",
+    "excerpt": "34,4 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "8",
+   "status": "da verificare",
+   "sub": "4,30 MW ciascuno · Valore più ricorrente negli elaborati; altri valori: 10 (6), 9 (4), 2 (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1189708",
+    "page": 4,
+    "document": "Relazione tecnica per Valutazione Preliminare",
+    "excerpt": "dell’impianto eolico proposto della ditta WIND ENERGY LA ROCCA SRL (nel seguito anche SOCIETA’) nel comune di Foggia in località “La Stella - Duanera” sarà costituito da n. 8 aerogeneratori da 4,3 MW della potenza comple"
+   }
+  },
+  {
+   "key": "accumulo",
+   "label": "Accumulo",
+   "value": "4,8 MW",
+   "status": "da documenti",
+   "sub": null,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1189708",
+    "page": 3,
+    "document": "Relazione tecnica per Valutazione Preliminare",
+    "excerpt": "redigere Il progetto di WELR per la realizzazione di un impianto eolico da 10 aerogeneratori da 4,3 MW per un totale di 43 MW, da realizzarsi nel comune di Foggia, con impianto di accumulo da 4,8 MW e opere connesse rica"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Puglia",
+  "provincia": "TA",
+  "comuni": [
+   "Lucera"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Lucera%2C+TA%2C+Puglia",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Wind Energy LA Rocca S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "02276610686",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Caravaggio 125 65125 Pescara Pe",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "windlarocca@legpec.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1208349",
+      "page": 1,
+      "document": "Comunicazione VA esito valutazione del 30/01/2025",
+      "excerpt": "Alla Wind Energy La Rocca S.r.l. windlarocca@legpec.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11464"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 13,
+  "pagine": 65,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Wind Energy La Rocca S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 34.4,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "TA",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Puglia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
