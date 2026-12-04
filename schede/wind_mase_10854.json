@@ -1,0 +1,527 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_10854",
+ "title": "Progetto di un impianto eolico composto da 5 aerogeneratori della potenza di 6,1 MW ciascuno, per una potenza totale di 30,5 MWp, da installare nel Comune di Pattada (SS) con opere di connessione nel Comune di Benetutti (SS).",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10854",
+ "source": "mase",
+ "updated": "2026-12-04",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "30,5 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10854",
+    "excerpt": "30,5 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "5",
+   "status": "da documenti",
+   "sub": "6,10 MW ciascuno · altezza mozzo 101 m · diametro rotore 158 m · Valore prevalente negli elaborati; altri valori: 1 (8), 2 (2), 4 (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1103700",
+    "page": 2,
+    "document": "Avviso al pubblico del 11/07/2024",
+    "excerpt": "Comune/i, aree marine) e prevede la realizzazione di un nuovo parco eolico composto da 5 aerogeneratori collegati alla stazione di consegna di Benetutti (SS) mediante linea in media tensione in cavidotto sotterraneo."
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Agrivoltaico",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1133161",
+    "page": 3,
+    "document": "Osservazioni Regione Autonoma della Sardegna Servizio tutela del paesaggio Sardegna settentrionale nord-ovest in data 09/08/2024",
+    "excerpt": "152/2006, e s.m.i., relativa al progetto di un impianto agrivoltaico denominato “Mercurìa”"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "8 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 18 mesi (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1103657",
+    "page": 6,
+    "document": "R03-Relazione tecnica benestare Gestore di Rete - STMG_signed_signed",
+    "excerpt": "− 16 mesi per la nuova stazione RTN a 150 kV; − 8 mesi + 1 mese/km per la realizzazione dei raccordi e per il potenziamento/rifacimento della linea RTN 150 kV “Chilivani – Siniscola 2”."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sardegna",
+  "provincia": "SS",
+  "comuni": [
+   "Bultei",
+   "Pattada",
+   "Benetutti"
+  ],
+  "coordinate": {
+   "lat": 40.54451,
+   "lon": 9.09201,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (4 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1133334",
+    "page": 14,
+    "document": "Osservazioni della Signora Angelica Immacolata Canalis, in data 09/08/2024",
+    "excerpt": "Posizione 40°33'02\"N 9°05'36\"E"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.54451,9.09201",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "I.V.P.C. Power 8 S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "02523350649",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Fersina 23 38123 Trento Tn",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "ivpcpower8@pec.ivpc.com",
+     "occurrences": 5,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1103655",
+      "page": 2,
+      "document": "R01-Calcoli preliminari Cadute tensione_signed_signed",
+      "excerpt": "PEC: ivpcpower8@pec.ivpc.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10854"
+   }
+  },
+  {
+   "name": "Ing. Salvatore Masia",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1103651",
+    "page": 1,
+    "document": "PDI.01 - Dismissione Impianto Progetto_signed_signed",
+    "excerpt": "Il Progettista Ing. Salvatore Masia"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Ing. Massimiliano Ponti",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0706062014",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1137258",
+      "page": 11,
+      "document": "Osservazioni della Regione Autonoma della Sardegna - Assessorato della Difesa dell'Ambiente - Direzione Generale Ambiente, in data 21/08/2024",
+      "excerpt": "Istruttore: geom. Giangiacomo Brau tel. 070 606 2014"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Dott. Gaetano Attilio Sequi",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "amm.ne.centrale@pec.infn.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1426524",
+      "page": 1,
+      "document": "Parere del Ministero dell'Università e della Ricerca - Direzione Generale dell'internazionalizzazione in data 2/09/2026",
+      "excerpt": "Direttore Generale amm.ne.centrale@pec.infn.it"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "12 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Wind Farm Project - Progetto Parco Eolico",
+    "start": 0.0,
+    "end": 11.52,
+    "level": 0,
+    "summary": false,
+    "duration": "232 g"
+   },
+   {
+    "name": "Realizzazione Area di Cantiere (Site Camp)",
+    "start": 0.0,
+    "end": 0.63,
+    "level": 0,
+    "summary": false,
+    "duration": "15 g"
+   },
+   {
+    "name": "Strade",
+    "start": 0.62,
+    "end": 6.72,
+    "level": 0,
+    "summary": false,
+    "duration": "122 g"
+   },
+   {
+    "name": "Strade interne e piazzole di montaggio",
+    "start": 0.62,
+    "end": 5.63,
+    "level": 0,
+    "summary": false,
+    "duration": "102 g"
+   },
+   {
+    "name": "Realizzazione e completamento di strade (interne)",
+    "start": 5.62,
+    "end": 6.42,
+    "level": 0,
+    "summary": false,
+    "duration": "0 g"
+   },
+   {
+    "name": "Adeguamento viabilità esterna e opere necessarie per il trasporto aerogeneratori",
+    "start": 5.62,
+    "end": 6.42,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Autorizzazione sismica",
+    "start": 1.37,
+    "end": 9.37,
+    "level": 0,
+    "summary": false,
+    "duration": "0 g"
+   },
+   {
+    "name": "Montaggio aerogeneratori",
+    "start": 7.87,
+    "end": 9.87,
+    "level": 0,
+    "summary": false,
+    "duration": "40 g"
+   },
+   {
+    "name": "Ripristino e sistemazione aree temporanee",
+    "start": 9.37,
+    "end": 11.87,
+    "level": 0,
+    "summary": false,
+    "duration": "50 g"
+   },
+   {
+    "name": "Cavi di media tensione e fibra ottica",
+    "start": 0.62,
+    "end": 7.12,
+    "level": 0,
+    "summary": false,
+    "duration": "133 g"
+   },
+   {
+    "name": "Realizzazione cavidotti",
+    "start": 0.62,
+    "end": 5.88,
+    "level": 0,
+    "summary": false,
+    "duration": "105 g"
+   },
+   {
+    "name": "Interno parco",
+    "start": 0.62,
+    "end": 5.88,
+    "level": 0,
+    "summary": false,
+    "duration": "105 g"
+   },
+   {
+    "name": "Da SSE benetutti a P01",
+    "start": 1.37,
+    "end": 7.12,
+    "level": 0,
+    "summary": false,
+    "duration": "115 g"
+   },
+   {
+    "name": "Realizzazione terminazioni cavi elettrici e attestazioni Fibre ottiche",
+    "start": 7.12,
+    "end": 8.62,
+    "level": 0,
+    "summary": false,
+    "duration": "32 g"
+   },
+   {
+    "name": "Wind Farm - Sottostazione elettrica",
+    "start": 0.62,
+    "end": 8.37,
+    "level": 0,
+    "summary": false,
+    "duration": "157 g"
+   },
+   {
+    "name": "Realizzazione opere",
+    "start": 0.62,
+    "end": 8.37,
+    "level": 0,
+    "summary": false,
+    "duration": "157 g"
+   },
+   {
+    "name": "Attività preliminari",
+    "start": 0.62,
+    "end": 0.98,
+    "level": 0,
+    "summary": false,
+    "duration": "7 g"
+   },
+   {
+    "name": "Preparazione delle aree di stazione e strada di accesso",
+    "start": 0.97,
+    "end": 6.87,
+    "level": 0,
+    "summary": false,
+    "duration": "116 g"
+   },
+   {
+    "name": "Realizzazione edificio di stazione",
+    "start": 1.37,
+    "end": 5.38,
+    "level": 0,
+    "summary": false,
+    "duration": "79 g"
+   },
+   {
+    "name": "Realizzazione fondazione trasformatore",
+    "start": 1.37,
+    "end": 3.38,
+    "level": 0,
+    "summary": false,
+    "duration": "43 g"
+   },
+   {
+    "name": "Fondazioni e basamenti apparecchiature At ed MT",
+    "start": 1.62,
+    "end": 6.13,
+    "level": 0,
+    "summary": false,
+    "duration": "90 g"
+   },
+   {
+    "name": "Montaggi elettromeccanici area stazione di produzione",
+    "start": 4.87,
+    "end": 7.37,
+    "level": 0,
+    "summary": false,
+    "duration": "50 g"
+   },
+   {
+    "name": "Commissioning",
+    "start": 7.37,
+    "end": 8.37,
+    "level": 0,
+    "summary": false,
+    "duration": "20 g"
+   }
+  ],
+  "unit": "month",
+  "months": 11.87,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1103663",
+   "page": 2,
+   "document": "R09-Cronoprogramma degli interventi_signed_signed",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": "Mese",
+   "etichette": [
+    {
+     "label": "1",
+     "start": 0.0,
+     "end": 1.0
+    },
+    {
+     "label": "2",
+     "start": 1.0,
+     "end": 2.0
+    },
+    {
+     "label": "3",
+     "start": 2.0,
+     "end": 3.0
+    },
+    {
+     "label": "4",
+     "start": 3.0,
+     "end": 4.0
+    },
+    {
+     "label": "5",
+     "start": 4.0,
+     "end": 5.0
+    },
+    {
+     "label": "6",
+     "start": 5.0,
+     "end": 6.0
+    },
+    {
+     "label": "7",
+     "start": 6.0,
+     "end": 7.0
+    },
+    {
+     "label": "8",
+     "start": 7.0,
+     "end": 8.0
+    },
+    {
+     "label": "9",
+     "start": 8.0,
+     "end": 9.0
+    },
+    {
+     "label": "10",
+     "start": 9.0,
+     "end": 10.0
+    },
+    {
+     "label": "11",
+     "start": 10.0,
+     "end": 11.0
+    },
+    {
+     "label": "12",
+     "start": 11.0,
+     "end": 12.0
+    }
+   ],
+   "unita": "mesi"
+  },
+  "duration": {
+   "text": "1 mese",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 15 giorni (2), 8 mesi (2), 18 mesi (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1103694",
+    "page": 14,
+    "document": "R_SIA_03_Piano di monitoraggio ambientale_signed_signed",
+    "excerpt": "Mentre il monitoraggio dei popolamenti animali e vegetali nelle altre fasi sarà di maggiore frequenza: durante la fase di lavoro ogni 15 giorni nelle aree interessate dal cantiere e 1 mese in quelle più distanti (300 m)."
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "R09-Cronoprogramma degli interventi_signed_signed",
+   "url": "https://va.mite.gov.it/File/Documento/1103663"
+  },
+  "note": null,
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 77,
+  "pagine": 1573,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "IVPC POWER 8 S.p.A.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 30.5,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "PATTADA, BENETUTTI",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "SS",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sardegna",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "106 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
