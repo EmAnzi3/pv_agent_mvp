@@ -1,0 +1,175 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_8135",
+ "title": "Modifica del progetto di un impianto eolico autorizzato con la sostituzione degli attuali 17 aerogeneratori di potenza unitaria pari a 2,3 MW e sostituzione degli stessi, con 6 aerogeneratori della potenza unitaria di 6,2 MW per una potenza totale definitiva di 37,2 MW, da realizzarsi nel Comune di Calitri (AV) in località Luzzano.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8135",
+ "source": "mase",
+ "updated": "2026-12-04",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "37,2 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8135",
+    "excerpt": "37,2 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "6",
+   "status": "da verificare",
+   "sub": "6,20 MW ciascuno · Valore più ricorrente negli elaborati; altri valori: 17 (6), 1 (1), 5 (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/561838",
+    "page": 3,
+    "document": "Modulo_lista_controllo_val_prel_impianti_eolici-COMPILATO",
+    "excerpt": "Bisaccia. Nello specifico si provvederà a sostituire i 17 aerogeneratori attualmente autorizzati sostituendoli con 6 aerogeneratori più performanti, di cui n. 4 localizzati esattamente in corrispondenza degli aerogenerat"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Campania",
+  "provincia": "AV",
+  "comuni": [
+   "Calitri"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Calitri%2C+AV%2C+Campania",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Parco Eolico di Calitri S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente",
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "parcoeolicodicalitri@pec.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/606939",
+      "page": 1,
+      "document": "Comunicazione CreSS esito valutazione",
+      "excerpt": "Alla Campo Eolico di Calitri S.r.l. parcoeolicodicalitri@pec.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8135"
+   }
+  },
+  {
+   "name": "Campo Eolico di Calitri S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/606939",
+    "page": 1,
+    "document": "Comunicazione CreSS esito valutazione",
+    "excerpt": "Bisaccia (AV). Proponente: Campo Eolico di Calitri S.r.l. Comunicazione esito valutazione"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 15,
+  "pagine": 91,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Parco Eolico di Calitri S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 37.2,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "CALITRI",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "AV",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Campania",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "1 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
