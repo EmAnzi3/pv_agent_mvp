@@ -22,26 +22,26 @@
   {
    "key": "impianto",
    "label": "Impianto",
-   "value": "Agrivoltaico · tracker monoassiali",
+   "value": "Tracker monoassiali",
    "status": "da documenti",
    "source": {
-    "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_2035247790252",
-    "page": 17,
-    "document": "_Verbale_Tavolo_Tecnico_-_nota_del_08.10.2025_-_Ceprano_TER__106_-2021_.pdf",
-    "excerpt": "Il progetto non prevede un piano agrivoltaico."
+    "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_926673969291",
+    "page": 2,
+    "document": "All. 16.1 RELAZIONE PAESAGGISTICA.pdf",
+    "excerpt": "Strutture di supporto dei moduli tracker monoassiali"
    }
   },
   {
-   "key": "pannelli",
-   "label": "Superficie coperta dai pannelli",
-   "value": "9 ha",
+   "key": "area",
+   "label": "Superficie complessiva",
+   "value": "10 ha",
    "status": "da documenti",
-   "sub": "",
+   "sub": null,
    "source": {
-    "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_1882666686653",
-    "page": 4,
-    "document": "All._1_ARPA_0585920.03-06-2025.pdf",
-    "excerpt": "oggetto, relativo all’installazione di 7,236 MWp circa su una superficie recintata di 9 ha comprensiva di mitigazione, sulla quale saranno istallati moduli da 560 Wp."
+    "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_959244473586",
+    "page": 32,
+    "document": "All. 8.8 RELAZIONE INVARIANZA IDRAULICA.pdf",
+    "excerpt": "L’area oggetto di intervento è classificabile come intervento di significativa impermeabilizzazione potenziale: infatti l’intervento è su una superficie di estensione pari a 10 ha ma con Imp < 0,3. Nel caso di classe di "
    }
   }
  ],
@@ -54,7 +54,7 @@
   "coordinate": {
    "lat": 41.55086,
    "lon": 13.49099,
-   "tipo": "coordinate del sito dichiarate negli elaborati (21 riferimenti concordi)",
+   "tipo": "coordinate del sito dichiarate negli elaborati (52 riferimenti concordi)",
    "source": {
     "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_926673969291",
     "page": 6,
@@ -133,7 +133,7 @@
     {
      "type": "PEC",
      "value": "veigreenfield1srl@legalmail.it",
-     "occurrences": 14,
+     "occurrences": 18,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_944154537724",
       "page": 1,
@@ -144,7 +144,7 @@
     {
      "type": "Telefono",
      "value": "0272730700",
-     "occurrences": 6,
+     "occurrences": 9,
      "source": {
       "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_906176435972",
       "page": 1,
@@ -190,6 +190,28 @@
    "office": "Via Aldo Moro 233 03100 Frosinone Fr",
    "contacts": [
     {
+     "type": "PEC",
+     "value": "econtaminazionigroup@pec.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_959252682565",
+      "page": 1,
+      "document": "All. 7.1  Messaggi - Webmail PEC.pdf",
+      "excerpt": "A econtaminazionigroup@pec.it <econtaminazionigroup@pec.it>"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "spaziani@econtaminazioni.eu",
+     "occurrences": 2,
+     "source": {
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_959254833938",
+      "page": 1,
+      "document": "DICHIARAZIONE FASE REALIZZATIVA.pdf",
+      "excerpt": "il sig. STEFANO SPAZIANI tel: 3342812346 e-mail: spaziani@econtaminazioni.eu"
+     }
+    },
+    {
      "type": "E-mail",
      "value": "econtaminazioni@gmail.com",
      "occurrences": 1,
@@ -232,7 +254,7 @@
      "value": "0648054235",
      "occurrences": 3,
      "source": {
-      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_1882666686653",
+      "url": "https://regionelazio.box.com/index.php?rm=box_download_shared_file&vanity_name=VIA-106-2021&file_id=f_1887909883073",
       "page": 1,
       "document": "All._1_ARPA_0585920.03-06-2025.pdf",
       "excerpt": "Referente per quanto comunicato: Ing. Elisa Colangeli Tel.: 0648054235"
@@ -330,9 +352,9 @@
  },
  "documentazione": {
   "documenti": 745,
-  "pagine": 516,
+  "pagine": 1388,
   "completa": false,
-  "da_leggere": 625
+  "da_leggere": 508
  },
  "confronto": [
   {
@@ -363,8 +385,12 @@
  ],
  "da_verificare": [
   {
+   "label": "Superficie pannelli",
+   "reason": "valore letto (9 ha) prossimo all'area totale: non mostrato"
+  },
+  {
    "label": "Recapiti",
-   "reason": "47 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "83 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
