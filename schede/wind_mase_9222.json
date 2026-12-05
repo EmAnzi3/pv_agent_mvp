@@ -1,0 +1,154 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_9222",
+ "title": "Impianto eolico e relative opere connesse da realizzare in agro dei comuni di Muro Lucano, di Bella e di Balvano (PZ) - Proroga di validità del provvedimento di VIA regionale.",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9222",
+ "source": "mase",
+ "updated": "2026-12-05",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "da documenti",
+   "value": "55,8 MW",
+   "sub": "Dagli elaborati (5 occorrenze); il titolo non indica la potenza; altri valori: 1 MW, 1,8 MW, 2 MW",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/705377",
+    "page": 3,
+    "document": "Determinazione della PCM",
+    "excerpt": "potenza nominale unitaria pari a 2 MW, 6 di potenza unitaria nominale di 3 MW e 1 della potenza nominale di 1,8 MW, per una potenza nominale complessiva di 55,8 MW e delle relative opere connesse ed infrastrutture indisp"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "25",
+   "status": "da documenti",
+   "sub": "2,23 MW ciascuno · Valore prevalente negli elaborati; altri valori: 40 (1), 10 (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/705377",
+    "page": 3,
+    "document": "Determinazione della PCM",
+    "excerpt": "RILEVATO che il progetto prevede la realizzazione di 25 aerogeneratori, di cui 18 aventi potenza nominale unitaria pari a 2 MW, 6 di potenza unitaria nominale di 3 MW e 1 della potenza"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Basilicata",
+  "provincia": "PZ",
+  "comuni": [
+   "Muro Lucano",
+   "Di Bella",
+   "Di Balvano"
+  ],
+  "coordinate": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Muro+Lucano%2C+PZ%2C+Basilicata",
+  "maps_precision": "comune",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Monte Raitiello S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "monteraitiello@pec.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/706643",
+      "page": 1,
+      "document": "RELAZIONE PROROGA",
+      "excerpt": "monteraitiello@pec.it San Giorgio Del Sannio (BN) via de Gasperi 61"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9222"
+   }
+  }
+ ],
+ "altri_soggetti": [],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 6,
+  "pagine": 118,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Monte Raitiello S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": null,
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "MURO LUCANO, DI BELLA, DI BALVANO",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "PZ",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Basilicata",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Potenza",
+   "reason": "non indicata nel titolo: valore ricavato dagli elaborati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
