@@ -1,0 +1,452 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_7050",
+ "title": "Modifiche al progetto di un parco eolico denominato \"Corona Prima\" localizzato nel Comune di Tricarico (MT) ed opere di connessione alla rete elettrica localizzate nei comuni di Tolve (PZ), Irsina (MT) e Oppido Lucano (PZ)",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7050",
+ "source": "mase",
+ "updated": "2026-12-05",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "da documenti",
+   "value": "42 MW",
+   "sub": "Dagli elaborati (13 occorrenze); il titolo non indica la potenza; altri valori: 1 MW, 1,191 MW, 1,833 MW",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/348268",
+    "page": 17,
+    "document": "Relazione ambientale di analisi delle modifiche e dei relativi impatti",
+    "excerpt": "da 20 aerogeneratori tipo Suzlon S97 caratterizzati da altezza al mozzo pari a 100 m, diametro del rotore 97 m, potenza della singola turbina pari a 2,1 MW per una potenza complessiva pari a 42 MW."
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "20",
+   "status": "da verificare",
+   "sub": "2,10 MW ciascuno · altezza mozzo 100 m · diametro rotore 120 m · Valore più ricorrente negli elaborati; altri valori: 15 (15), 17 (12), 19 (11)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/348268",
+    "page": 7,
+    "document": "Relazione ambientale di analisi delle modifiche e dei relativi impatti",
+    "excerpt": "Ambientale ed al rilascio dell’Autorizzazione Paesaggistica da parte del Comitato Tecnico Regionale per l’Ambiente (CTRA) per la soluzione progettuale costituita da n. 20 aerogeneratori aventi potenza unitaria pari a 2,1"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "19 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 16 mesi (2), 11 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/561543",
+    "page": 5,
+    "document": "A10REL_1.pdf",
+    "excerpt": "Dimensionamento temporale delle attività di cantiere Ci si aspetta che le attività di cantiere durino presumibilmente 19 mesi solari, come da cronoprogramma allegato (All. 3) alla presente relazione."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Basilicata",
+  "provincia": "PZ",
+  "comuni": [
+   "Tricarico",
+   "Irsina"
+  ],
+  "coordinate": {
+   "lat": 40.67703,
+   "lon": 16.21517,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (38 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/348268",
+    "page": 22,
+    "document": "Relazione ambientale di analisi delle modifiche e dei relativi impatti",
+    "excerpt": "1 2622079 4504243 602073,5 4504234,4 602072,8 4504230,4 4,00"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.67703,16.21517",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Adest S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "03707230284",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Potenza 7 85020 Atella Pz",
+   "contacts": [],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7050"
+   }
+  },
+  {
+   "name": "Geotech S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@geotech-srl.it",
+     "occurrences": 16,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/561742",
+      "page": 1,
+      "document": "EREL08-ALLEGATO_01_SIA_SCHEDE_PAESAGGIO",
+      "excerpt": "E-mail: info@geotech-srl.it"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/561741",
+    "page": 1,
+    "document": "ELENCO-ELABORATI-SIA",
+    "excerpt": "PROGETTISTA COMMITTENTE"
+   }
+  },
+  {
+   "name": "Dott. Ing. Dott. Ing. Geom. Ansaldo T&D S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/561688",
+    "page": 1,
+    "document": "Copertina_STRATIGRAFIE",
+    "excerpt": "Progettisti :"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Laborgeo S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "00671730778",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Dei Mestieri 16 75100 Matera Mt",
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "laborgeo@tin.it",
+     "occurrences": 72,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/561692",
+      "page": 2,
+      "document": "tricarico_1",
+      "excerpt": "Tel/Fax 0835 387641 laborgeo@tin.it P. IVA 00671730778"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Vestas Italia S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "02170340737",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Sardegna 40 00187 Roma Rm",
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "vestas-italia@vestas.com",
+     "occurrences": 16,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/348291",
+      "page": 1,
+      "document": "Calcolo della traiettoria di una pala eolica in condizioni nominali di funzionamento",
+      "excerpt": "Via Tirso 14, 00198 Roma, Italy Tel: +39 099 4606 111, Fax: +39 099 4606 333, vestas-italia@vestas.com, www.vestas.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Tecno Wind S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "consalt@tiscali.it",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/561741",
+      "page": 1,
+      "document": "ELENCO-ELABORATI-SIA",
+      "excerpt": "Via La Croce, 14 - 23823 Colico (LC) Tel. 0341 940617 - E-mail: consalt@tiscali.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0341940617",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/561741",
+      "page": 1,
+      "document": "ELENCO-ELABORATI-SIA",
+      "excerpt": "Via La Croce, 14 - 23823 Colico (LC) Tel. 0341 940617 - E-mail: consalt@tiscali.it"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Arch. Cristina Benvegnù",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "cribenvegnu@gmail.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/348268",
+      "page": 3,
+      "document": "Relazione ambientale di analisi delle modifiche e dei relativi impatti",
+      "excerpt": "Via Santa Maria dei Battuti 2, 32100 Belluno, mobile +393474205662, e-mail cribenvegnu@gmail.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "3474205662",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/348268",
+      "page": 3,
+      "document": "Relazione ambientale di analisi delle modifiche e dei relativi impatti",
+      "excerpt": "Arch. Cristina Benvegnù, esperta in valutazione ambientale Via Santa Maria dei Battuti 2, 32100 Belluno, mobile +393474205662,"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Arch. Silvia Foffano",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "silvia.foffano@hotmail.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/348268",
+      "page": 3,
+      "document": "Relazione ambientale di analisi delle modifiche e dei relativi impatti",
+      "excerpt": "via Tiziano Vecellio 126, 31022 Preganziol (TV); mobile +393335859593; e-mail silvia.foffano@hotmail.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "3335859593",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/348268",
+      "page": 3,
+      "document": "Relazione ambientale di analisi delle modifiche e dei relativi impatti",
+      "excerpt": "Arch. Silvia Foffano, esperta in analisi e valutazione ambientale via Tiziano Vecellio 126, 31022 Preganziol (TV); mobile +393335859593;"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "1. Di Concedere alla società Adest S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "adestsrl@legalmail.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/348299",
+      "page": 19,
+      "document": "Documentazione amministrativa progetto autorizzato",
+      "excerpt": "DETERMINA 1. Di CONCEDERE alla società ADEST S.r.l. (P. IVA 03707230284) pec:adestsrl@legalmail.it, con sede"
+     }
+    }
+   ],
+   "source": null
+  },
+  {
+   "name": "Se a Adest S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "manfredi@ccenergy.it",
+     "occurrences": 2,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/348299",
+      "page": 63,
+      "document": "Documentazione amministrativa progetto autorizzato",
+      "excerpt": "Indirizzo mail a manfredi@ccenergy.it"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "19 mesi",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": {
+   "text": "50 giorni",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 19 mesi (4), 1 mese (3), 16 mesi (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/348299",
+    "page": 128,
+    "document": "Documentazione amministrativa progetto autorizzato",
+    "excerpt": "dei getti di calcestruzzo, salgono a 50 giorni complessivi. Le aree interessate dai lavori saranno molto contenute, circa 25 x 25 metri a sostegno."
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "A_14_Cronoprogramma",
+   "url": "https://va.mite.gov.it/File/Documento/561554"
+  },
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente). Il documento è indicato sotto.",
+  "altri": [
+   {
+    "document": "A_14_Cronoprogramma",
+    "url": "https://va.mite.gov.it/File/Documento/561554"
+   }
+  ],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 343,
+  "pagine": 2914,
+  "completa": false,
+  "da_leggere": 43
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Adest S.r.l.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": null,
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "TRICARICO, TOLVE",
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "PZ",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Basilicata",
+   "esito": "confermato"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Potenza",
+   "reason": "non indicata nel titolo: valore ricavato dagli elaborati"
+  },
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "108 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
