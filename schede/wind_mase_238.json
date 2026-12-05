@@ -1,0 +1,319 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_238",
+ "title": "Centrale eolica off-shore Torre S.Gennaro (BR)",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/238",
+ "source": "mase",
+ "updated": "2026-12-05",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "da documenti",
+   "value": "150 MW",
+   "sub": "Dagli elaborati (16 occorrenze); il titolo non indica la potenza; altri valori: 2 MW, 3 MW, 30 MW",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12838",
+    "page": 136,
+    "document": "Studio d'Impatto Ambientale - Relazione",
+    "excerpt": "Questa opzione è quella prescelta per lo stato di progetto. La centrale oggetto di questo studio ha una potenza nominale complessiva di 150 MW. Nell’ipotesi di progetto si considera la disposizione di 50 turbine da 3,0 M"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "50",
+   "status": "da verificare",
+   "sub": "3,00 MW ciascuno · altezza mozzo 90 m · diametro rotore 90 m · Valore più ricorrente negli elaborati; altri valori: 2 (2), 39 (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12838",
+    "page": 11,
+    "document": "Studio d'Impatto Ambientale - Relazione",
+    "excerpt": "Figura 5.64 - Mappa di propagazione acustica del rumore prodotto dall’impianto eolico offshore composto da 50 aerogeneratori da 3,0 MW ciascuno. ...................................................... 240 Figura 5.65 - Im"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12838",
+    "page": 1,
+    "document": "Studio d'Impatto Ambientale - Relazione",
+    "excerpt": "“CENTRALE EOLICA OFFSHORE TORRE S.GENNARO (BRINDISI)”"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Puglia",
+  "provincia": "BR",
+  "comuni": [
+   "Lecce",
+   "Brindisi",
+   "San Pietro Vernotico",
+   "Torchiarolo"
+  ],
+  "coordinate": {
+   "lat": 40.56094,
+   "lon": 18.04158,
+   "tipo": "coordinate del sito dichiarate negli elaborati (20 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12838",
+    "page": 113,
+    "document": "Studio d'Impatto Ambientale - Relazione",
+    "excerpt": "Dal punto di approdo il cavo di collegamento con la costa procede in trincea sino al punto di ubicazione del giunto terra-mare, situato alle coordinate 40° 33' 39,40”N 18° 02' 29,70”E in un’area priva di ogni tipo di ins"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.56094,18.04158",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Energy S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "trevienergy@trevispa.com",
+     "occurrences": 774,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12838",
+      "page": 1,
+      "document": "Studio d'Impatto Ambientale - Relazione",
+      "excerpt": "TREVI – Energy S.p.A. - 201, Via Larga - 47023 Cesena (FC) - Italy - Tel 0547/319311 - Fax 0547/318542 – Email trevienergy@trevispa.com"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "fpallotti@trevispa.com",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12838",
+      "page": 1,
+      "document": "Studio d'Impatto Ambientale - Relazione",
+      "excerpt": "Fax.0547-318542 e-mail:fpallotti@trevispa.com"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0547319311",
+     "occurrences": 897,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12838",
+      "page": 1,
+      "document": "Studio d'Impatto Ambientale - Relazione",
+      "excerpt": "TREVI – Energy S.p.A. - 201, Via Larga - 47023 Cesena (FC) - Italy - Tel 0547/319311 - Fax 0547/318542 – Email trevienergy@trevispa.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/238"
+   }
+  },
+  {
+   "name": "Italprogetti S.r.l.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12844",
+    "page": 1,
+    "document": "SIA - Allegato F: Dimensionamento delle fondazioni per gli Aerogeneratori",
+    "excerpt": "Progettista:"
+   }
+  },
+  {
+   "name": "Ing. Michele Antonio Trovato",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/12846",
+    "page": 1,
+    "document": "SIA - Allegato H: Progetto Preliminare delle Infrastrutture Elettriche",
+    "excerpt": "Progettista: Ing. Michele Antonio Trovato"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Trevi Finanziaria Industriale S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": "01547370401",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Larga Di Sant'Andrea 201 47522 Cesena Fc",
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@trevispa.com",
+     "occurrences": 5,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12838",
+      "page": 264,
+      "document": "Studio d'Impatto Ambientale - Relazione",
+      "excerpt": "TREVI – Finanziaria Industriale S.p.A. - 201, Via Larga - 47023 Cesena (FC) - Italy - Tel 0547/319311 - Fax 0547/318542 – Email info@trevispa.com"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "dtrevisani@trevifin.com",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12847",
+      "page": 3,
+      "document": "SIA - Allegato I: Corrispondenza TERNA S.p.A. - TREVI Finanziaria Industriale",
+      "excerpt": "Larga 201, CF e P.IVA n. 01547370401, in persona del legale rappresentante Ing. Davide TREVISANI - tel. 0547 319353, fax. 0547 317395, e-mail dtrevisani@trevifin.com,"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "trevifin@trevifin.com",
+     "occurrences": 3,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/12847",
+      "page": 9,
+      "document": "SIA - Allegato I: Corrispondenza TERNA S.p.A. - TREVI Finanziaria Industriale",
+      "excerpt": "TREVI - Finanziaria Industriale S.p.A. Via Larga, 201* 47023 Cesena (FC) Italy * Tel.+39-0547-319.311 * Fax +39-0547-319.313 » sito intemet: www.trevifin.com * e-mail: trevifin@trevifin.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Arch. Piero Aebischer",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "Telefono",
+     "value": "0658434681",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/44195",
+      "page": 3,
+      "document": "Allegato al Decreto del Ministero dell'Ambiente - (Parere del Ministero per i beni e le attività culturali) - Centrale eolica off-shore Torre S.Gennaro (BR)",
+      "excerpt": "Responsabile del Procedimento: Arch. Piero AEBISCHER (tel. 06/58434681 — fax 06/58434416; e-mail: piero.aebischer@pabaac, benivulturali.it) \"3"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": null,
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [],
+  "unit": "month",
+  "months": 1,
+  "source": null,
+  "asse": null,
+  "duration": null,
+  "milestones": [],
+  "document": null,
+  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente).",
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": null
+ },
+ "documentazione": {
+  "documenti": 32,
+  "pagine": 1050,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Trevi Energy S.p.A.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": null,
+   "esito": "conflittuale"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "BR",
+   "esito": "non_determinabile"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Puglia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Potenza",
+   "reason": "non indicata nel titolo: valore ricavato dagli elaborati"
+  },
+  {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "17 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
