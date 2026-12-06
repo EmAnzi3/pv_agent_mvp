@@ -1,0 +1,1394 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_8324",
+ "title": "Progetto di un impianto eolico composto da 7 aerogeneratori per una potenza complessiva di 42 MW comprensivo di sistema di accumulo a batteria al Litio per una potenza di 15.2 MW, da realizzarsi nel comune di Casamassima (BA), Rutigliano (BA), e Turi (BA) in località \"Parco San Nicola - Villa Abbado\".",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8324",
+ "source": "mase",
+ "updated": "2026-12-06",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "42 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8324",
+    "excerpt": "42 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "7",
+   "status": "da documenti",
+   "sub": "6,00 MW ciascuno · altezza mozzo 125 m · diametro rotore 150 m · Valore prevalente negli elaborati; altri valori: 6 (5), 4 (2), 42 (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/597979",
+    "page": 1,
+    "document": "Avviso al pubblico del 16/02/2022",
+    "excerpt": "di Valutazione di Impatto Ambientale del progetto “Impianto di produzione di energia elettrica da fonte eolica costituito da 7 aerogeneratori della potenza di 6,00 MW ciascuno, per una potenza di 42,00 MW, comprensivo di"
+   }
+  },
+  {
+   "key": "accumulo",
+   "label": "Accumulo",
+   "value": "57,2 MW / 3,125 MWh",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 15,2 MW (49), 5 MW (1), 42 MW (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/597979",
+    "page": 1,
+    "document": "Avviso al pubblico del 16/02/2022",
+    "excerpt": "potenza di 42,00 MW, comprensivo di un sistema di accumulo con batterie agli ioni di litio di potenza pari a 15,20 MW, per una potenza complessiva di 57,20 MW da installare nei comune di Casamassima (BA), Rutigliano (BA)"
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "18 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 10 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/654987",
+    "page": 29,
+    "document": "Integrazioni del 27/06/2022 STMG",
+    "excerpt": "soggetto non comunichi al gestore di rete l’inizio dei lavori per la realizzazione dell’impianto di produzione di energia elettrica entro 18 (diciotto) mesi dalla data di comunicazione di accettazione del preventivo."
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Puglia",
+  "provincia": "BA",
+  "comuni": [
+   "Casamassima",
+   "Rutigliano",
+   "Turi"
+  ],
+  "coordinate": {
+   "lat": 40.0775,
+   "lon": 15.2425,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (4 riferimenti concordi)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/592354",
+    "page": 11,
+    "document": "RELAZIONE DI CALCOLO E DIMENSIONAMENTO RETE MT",
+    "excerpt": "90,48 40,078 15,241"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.07750,15.24250",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "Repower Renewable S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "03647930274",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Lavaredo 44/52 Mestre 30174 Venezia Ve",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "elettrostudioenergiaspa@cgn.legalmail.it",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/597979",
+      "page": 1,
+      "document": "Avviso al pubblico del 16/02/2022",
+      "excerpt": "Via Lavaredo, 44/52 – 30174 Venezia (VE) P. IVA 03647930274 – Pec: elettrostudioenergiaspa@cgn.legalmail.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8324"
+   }
+  },
+  {
+   "name": "Ing. Massimo Lepore",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/592352",
+    "page": 1,
+    "document": "Stima di producibilità dell'impianto",
+    "excerpt": "CY. Progettista : Ing. Massimo Lepore"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "TEN Project S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": "01465940623",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Localita' Chianarile 82010 San Martino Sannita Bn",
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@tenproject.it",
+     "occurrences": 196,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/592359",
+      "page": 1,
+      "document": "STUDIO DI IMPATTO AMBIENTALE - QUADRO DI RIFERIMENTO PROGRAMMATICO",
+      "excerpt": "t +39 0824 337144 - f +39 0824 49315 tenproject.it - info@tenproject.it"
+     }
+    },
+    {
+     "type": "E-mail",
+     "value": "nicola.forte@tenproject.it",
+     "occurrences": 22,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/592357",
+      "page": 2,
+      "document": "PIANO DI SICUREZZA E COORDINAMENTO CON ALLEGATI - IMPIANTO EOLICO",
+      "excerpt": "Tel.: 0881 362699 - Fax: -- E-Mail: nicola.forte@tenproject.it"
+     }
+    }
+   ],
+   "source": {
+    "document": "registro europeo VIES",
+    "url": "https://ec.europa.eu/taxation_customs/vies/"
+   }
+  },
+  {
+   "name": "Acca software S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@acca.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/592353",
+      "page": 27,
+      "document": "RELAZIONE DI CALCOLO PRELIMINARE SULLE STRUTTURE",
+      "excerpt": "Tel. 0827/69504 r.a. - Fax 0827/601235 e-mail: info@acca.it - Internet: www.acca.it"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "082769504",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/592353",
+      "page": 27,
+      "document": "RELAZIONE DI CALCOLO PRELIMINARE SULLE STRUTTURE",
+      "excerpt": "83043 BAGNOLI IRPINO (AV) - Italy Tel. 0827/69504 r.a. - Fax 0827/601235"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "9 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Area di presidio",
+    "start": 0.0,
+    "end": 0.65,
+    "level": 0,
+    "duration": "15 g",
+    "summary": true
+   },
+   {
+    "name": "Scavo di pulizia generale dell'area del cantiere Z1",
+    "start": 0.0,
+    "end": 0.3,
+    "level": 1,
+    "duration": "7 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di fondazione stradale",
+    "start": 0.23,
+    "end": 0.63,
+    "level": 1,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione della recinzione e degli accessi al cantiere",
+    "start": 0.46,
+    "end": 0.53,
+    "level": 1,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Allestimento di servizi sanitari del cantiere",
+    "start": 0.53,
+    "end": 0.59,
+    "level": 1,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Allestimento di servizi igienico-assistenziali del cantiere",
+    "start": 0.53,
+    "end": 0.59,
+    "level": 1,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di impianto elettrico del cantiere",
+    "start": 0.53,
+    "end": 0.59,
+    "level": 1,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di impianto idrico del cantiere presidio",
+    "start": 0.53,
+    "end": 0.59,
+    "level": 1,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di impianto di messa a terra del cantiere",
+    "start": 0.53,
+    "end": 0.59,
+    "level": 1,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di strade e piazzole- 2 squadre",
+    "start": 0.24,
+    "end": 2.82,
+    "level": 0,
+    "duration": "52 g",
+    "summary": true
+   },
+   {
+    "name": "Picchettamento dell aree",
+    "start": 0.27,
+    "end": 0.76,
+    "level": 1,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione della recinzione e degli accessi al cantiere",
+    "start": 0.76,
+    "end": 1.02,
+    "level": 1,
+    "duration": "6 g",
+    "summary": false
+   },
+   {
+    "name": "Allestimento di servizi igienico-assistenziali del cantiere",
+    "start": 0.76,
+    "end": 1.02,
+    "level": 1,
+    "duration": "6 g",
+    "summary": false
+   },
+   {
+    "name": "Scavo di pulizia generale dell'area di cantiere",
+    "start": 1.02,
+    "end": 1.88,
+    "level": 1,
+    "duration": "16 g",
+    "summary": false
+   },
+   {
+    "name": "Scavo di sbancamento",
+    "start": 1.02,
+    "end": 1.88,
+    "level": 1,
+    "duration": "16 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di rilevato per piazzole e strade di accesso",
+    "start": 1.02,
+    "end": 1.88,
+    "level": 1,
+    "duration": "16 g",
+    "summary": false
+   },
+   {
+    "name": "Posa di geostuoia",
+    "start": 1.88,
+    "end": 2.01,
+    "level": 1,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di fondazione stradale",
+    "start": 2.08,
+    "end": 2.8,
+    "level": 1,
+    "duration": "16 g",
+    "summary": false
+   },
+   {
+    "name": "Esecuzione plinti di fondazione - 2 squadre",
+    "start": 2.78,
+    "end": 5.0,
+    "level": 0,
+    "duration": "48 g",
+    "summary": true
+   },
+   {
+    "name": "Scavo di sbancamento plinto di fondazione",
+    "start": 2.8,
+    "end": 3.33,
+    "level": 1,
+    "duration": "12 g",
+    "summary": false
+   },
+   {
+    "name": "Getto in calcestruzzo \"magro\" per opere di fondazione",
+    "start": 3.33,
+    "end": 3.53,
+    "level": 1,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Posizionamento anchor cage",
+    "start": 3.53,
+    "end": 3.72,
+    "level": 1,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Lavorazione e posa ferri di armatura per le strutture in fondazione",
+    "start": 3.72,
+    "end": 4.48,
+    "level": 1,
+    "duration": "17 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione della carpenteria per le strutture in fondazione",
+    "start": 4.48,
+    "end": 4.65,
+    "level": 1,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Getto in calcestruzzo per strutture in fondazione plinti",
+    "start": 4.65,
+    "end": 4.78,
+    "level": 1,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Rinterro di scavo",
+    "start": 4.85,
+    "end": 4.98,
+    "level": 1,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione del cavidotto",
+    "start": 0.24,
+    "end": 3.85,
+    "level": 0,
+    "duration": "75 g",
+    "summary": true
+   },
+   {
+    "name": "Scavo a sezione ristretta",
+    "start": 0.27,
+    "end": 3.82,
+    "level": 1,
+    "duration": "75 g",
+    "summary": false
+   },
+   {
+    "name": "Scavo eseguito a mano",
+    "start": 0.27,
+    "end": 3.82,
+    "level": 1,
+    "duration": "75 g",
+    "summary": false
+   },
+   {
+    "name": "Rinfianco con sabbia eseguito a macchina",
+    "start": 0.27,
+    "end": 3.82,
+    "level": 1,
+    "duration": "75 g",
+    "summary": false
+   },
+   {
+    "name": "Posa di conduttura elettrica",
+    "start": 0.27,
+    "end": 3.82,
+    "level": 1,
+    "duration": "75 g",
+    "summary": false
+   },
+   {
+    "name": "Altra sezione del cronoprogramma",
+    "separator": true,
+    "start": 0,
+    "end": 0,
+    "level": 0
+   },
+   {
+    "name": "Rinterro di scavo",
+    "start": 0.27,
+    "end": 3.82,
+    "level": 1,
+    "duration": "75 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di fondazione stradale",
+    "start": 0.27,
+    "end": 3.82,
+    "level": 1,
+    "duration": "75 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di manto di usura e collegamento",
+    "start": 2.9,
+    "end": 3.82,
+    "level": 1,
+    "duration": "20 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione cavidotto in T.O.C",
+    "start": 1.96,
+    "end": 3.85,
+    "level": 0,
+    "duration": "40 g",
+    "summary": true
+   },
+   {
+    "name": "Tracciamento dell'asse di scavo",
+    "start": 1.98,
+    "end": 3.82,
+    "level": 1,
+    "duration": "40 g",
+    "summary": false
+   },
+   {
+    "name": "Scavo a sezione ristretta",
+    "start": 1.98,
+    "end": 3.82,
+    "level": 1,
+    "duration": "40 g",
+    "summary": false
+   },
+   {
+    "name": "Esecuzione scavi in T.O.C.",
+    "start": 1.98,
+    "end": 3.82,
+    "level": 1,
+    "duration": "40 g",
+    "summary": false
+   },
+   {
+    "name": "Scavo eseguito a mano",
+    "start": 1.98,
+    "end": 3.82,
+    "level": 1,
+    "duration": "40 g",
+    "summary": false
+   },
+   {
+    "name": "Rinfianco con sabbia eseguito a macchina",
+    "start": 1.98,
+    "end": 3.82,
+    "level": 1,
+    "duration": "40 g",
+    "summary": false
+   },
+   {
+    "name": "Pozzetti di ispezione e opere d'arte",
+    "start": 1.98,
+    "end": 3.82,
+    "level": 1,
+    "duration": "40 g",
+    "summary": false
+   },
+   {
+    "name": "Posa di conduttura elettrica",
+    "start": 1.98,
+    "end": 3.82,
+    "level": 1,
+    "duration": "40 g",
+    "summary": false
+   },
+   {
+    "name": "Rinterro di scavo",
+    "start": 1.98,
+    "end": 3.82,
+    "level": 1,
+    "duration": "40 g",
+    "summary": false
+   },
+   {
+    "name": "Esecuzione del Grouting - 2 squadre",
+    "start": 5.81,
+    "end": 6.06,
+    "level": 0,
+    "duration": "4 g",
+    "summary": true
+   },
+   {
+    "name": "Rimozione cassaforma e pulitura vano grouting",
+    "start": 5.84,
+    "end": 6.03,
+    "level": 1,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Posa e regolazione dell'anello di carico",
+    "start": 5.84,
+    "end": 6.03,
+    "level": 1,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Getto malta cementizia per Grouting",
+    "start": 5.84,
+    "end": 6.03,
+    "level": 1,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Adeguamento della viabilità esistente",
+    "start": 4.59,
+    "end": 5.59,
+    "level": 0,
+    "duration": "20 g",
+    "summary": true
+   },
+   {
+    "name": "Rimozione di segnaletica verticale",
+    "start": 4.62,
+    "end": 4.91,
+    "level": 1,
+    "duration": "7 g",
+    "summary": false
+   },
+   {
+    "name": "Rimozione di segnaletica orizzontale",
+    "start": 4.62,
+    "end": 4.91,
+    "level": 1,
+    "duration": "7 g",
+    "summary": false
+   },
+   {
+    "name": "Rimozione di cordoli, zanelle e opere d'arte",
+    "start": 4.62,
+    "end": 5.57,
+    "level": 1,
+    "duration": "20 g",
+    "summary": false
+   },
+   {
+    "name": "Scavo di sbancamento",
+    "start": 4.62,
+    "end": 5.57,
+    "level": 1,
+    "duration": "20 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di fondazione stradale",
+    "start": 4.62,
+    "end": 5.57,
+    "level": 1,
+    "duration": "20 g",
+    "summary": false
+   },
+   {
+    "name": "Installazione aerogeneratori - 2 squadre",
+    "start": 5.55,
+    "end": 7.47,
+    "level": 0,
+    "duration": "41 g",
+    "summary": true
+   },
+   {
+    "name": "Montaggio della gru",
+    "start": 5.57,
+    "end": 5.8,
+    "level": 1,
+    "duration": "5 g",
+    "summary": false
+   },
+   {
+    "name": "Traporto e stoccaggio componenti in piazzola",
+    "start": 5.57,
+    "end": 5.8,
+    "level": 1,
+    "duration": "5 g",
+    "summary": false
+   },
+   {
+    "name": "Operazioni di sollevamento e montaggio",
+    "start": 5.84,
+    "end": 7.09,
+    "level": 1,
+    "duration": "28 g",
+    "summary": false
+   },
+   {
+    "name": "Operazioni di assemblaggio",
+    "start": 6.33,
+    "end": 7.32,
+    "level": 1,
+    "duration": "22 g",
+    "summary": false
+   },
+   {
+    "name": "Smontaggio gru",
+    "start": 6.79,
+    "end": 7.45,
+    "level": 1,
+    "duration": "14 g",
+    "summary": false
+   },
+   {
+    "name": "Collegamento cavi",
+    "start": 7.43,
+    "end": 7.97,
+    "level": 0,
+    "duration": "10 g",
+    "summary": true
+   },
+   {
+    "name": "Realizzazione terminali",
+    "start": 7.45,
+    "end": 7.95,
+    "level": 1,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Collegamento in fibra ottica",
+    "start": 7.43,
+    "end": 7.97,
+    "level": 0,
+    "duration": "10 g",
+    "summary": true
+   },
+   {
+    "name": "Posa di cavi in fibra ottica",
+    "start": 7.45,
+    "end": 7.95,
+    "level": 1,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Collaudi e test",
+    "start": 5.29,
+    "end": 8.26,
+    "level": 0,
+    "duration": "64 g",
+    "summary": true
+   },
+   {
+    "name": "Prove di carico su piastra",
+    "start": 5.31,
+    "end": 5.57,
+    "level": 1,
+    "duration": "6 g",
+    "summary": false
+   },
+   {
+    "name": "Collaudo e prove funzionali",
+    "start": 7.95,
+    "end": 8.24,
+    "level": 1,
+    "duration": "7 g",
+    "summary": false
+   },
+   {
+    "name": "Collaudo cavi in media tensione",
+    "start": 7.95,
+    "end": 8.24,
+    "level": 1,
+    "duration": "7 g",
+    "summary": false
+   },
+   {
+    "name": "Collaudo cavi in fibra ottica",
+    "start": 7.95,
+    "end": 8.24,
+    "level": 1,
+    "duration": "7 g",
+    "summary": false
+   },
+   {
+    "name": "Smobilizzo del cantiere e ripristini",
+    "start": 8.28,
+    "end": 9.19,
+    "level": 0,
+    "duration": "20 g",
+    "summary": true
+   },
+   {
+    "name": "Scavo di pulizia generale dell’area del cantiere",
+    "start": 8.31,
+    "end": 8.7,
+    "level": 1,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Rinterro di scavo",
+    "start": 8.31,
+    "end": 8.7,
+    "level": 1,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di tappeto erboso",
+    "start": 8.31,
+    "end": 8.7,
+    "level": 1,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Smobilizzo del cantiere",
+    "start": 8.77,
+    "end": 9.17,
+    "level": 1,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Altra sezione del cronoprogramma (pag. 70)",
+    "separator": true,
+    "start": 0,
+    "end": 0,
+    "level": 0
+   },
+   {
+    "name": "Area di presidio",
+    "start": 0.11,
+    "end": 0.81,
+    "level": 0,
+    "duration": "14 g",
+    "summary": true
+   },
+   {
+    "name": "Scavo di pulizia generale dell’area del cantiere",
+    "start": 0.13,
+    "end": 0.26,
+    "level": 2,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione della recinzione e degli accessi al cantiere",
+    "start": 0.26,
+    "end": 0.59,
+    "level": 2,
+    "duration": "8 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di impianto elettrico del cantiere",
+    "start": 0.69,
+    "end": 0.79,
+    "level": 2,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di impianto idrico del cantiere presidio",
+    "start": 0.69,
+    "end": 0.79,
+    "level": 2,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di impianto di messa a terra del cantiere",
+    "start": 0.69,
+    "end": 0.79,
+    "level": 2,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione della viabilità del cantiere",
+    "start": 0.46,
+    "end": 0.63,
+    "level": 2,
+    "duration": "5 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di una stazione elettrica di utenza",
+    "start": 0.8,
+    "end": 4.8,
+    "level": 0,
+    "duration": "85 g",
+    "summary": true
+   },
+   {
+    "name": "Opere Civili",
+    "start": 0.8,
+    "end": 4.8,
+    "level": 2,
+    "duration": "85 g",
+    "summary": true
+   },
+   {
+    "name": "Scavo di sbancamento",
+    "start": 0.82,
+    "end": 0.99,
+    "level": 3,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Opere di recinzione e di accesso",
+    "start": 0.92,
+    "end": 1.09,
+    "level": 3,
+    "duration": "5 g",
+    "summary": false
+   },
+   {
+    "name": "Posa ferri per fondazioni apparecchiature stazione di utenza",
+    "start": 1.15,
+    "end": 1.55,
+    "level": 3,
+    "duration": "10 g",
+    "summary": false
+   },
+   {
+    "name": "Getto in calcestruzzo per strutture in fondazione",
+    "start": 1.62,
+    "end": 1.71,
+    "level": 3,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Lavorazione e posa ferri di armatura per solaio in c.a. o prefabbric",
+    "start": 1.71,
+    "end": 1.88,
+    "level": 3,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di solaio in c.a. in opera o prefabbricato",
+    "start": 1.88,
+    "end": 2.01,
+    "level": 3,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di tamponature esterne",
+    "start": 2.08,
+    "end": 2.24,
+    "level": 3,
+    "duration": "5 g",
+    "summary": false
+   },
+   {
+    "name": "Realizzazione di impianto di messa a terra",
+    "start": 2.31,
+    "end": 2.37,
+    "level": 3,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Scavo a sezione ristretta",
+    "start": 2.37,
+    "end": 2.57,
+    "level": 3,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Sistema di smaltimento acque meteoriche",
+    "start": 2.37,
+    "end": 2.57,
+    "level": 3,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Rinterro di scavo",
+    "start": 2.57,
+    "end": 2.7,
+    "level": 3,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di massetto per esterni",
+    "start": 2.77,
+    "end": 2.84,
+    "level": 3,
+    "duration": "2 g",
+    "summary": false
+   },
+   {
+    "name": "Formazione di manto di usura e collegamento",
+    "start": 4.62,
+    "end": 4.78,
+    "level": 3,
+    "duration": "5 g",
+    "summary": false
+   },
+   {
+    "name": "Opere Elettriche",
+    "start": 2.81,
+    "end": 4.28,
+    "level": 2,
+    "duration": "31 g",
+    "summary": true
+   },
+   {
+    "name": "Montaggio apparecchiature elettromeccaniche AT stazione di ute",
+    "start": 2.84,
+    "end": 3.17,
+    "level": 3,
+    "duration": "8 g",
+    "summary": false
+   },
+   {
+    "name": "Installazione Quadro di distribuzione MT",
+    "start": 3.23,
+    "end": 3.39,
+    "level": 3,
+    "duration": "5 g",
+    "summary": false
+   },
+   {
+    "name": "Installazione apparecchiature BT",
+    "start": 3.46,
+    "end": 3.63,
+    "level": 3,
+    "duration": "5 g",
+    "summary": false
+   },
+   {
+    "name": "Sistema di accumulo BESS",
+    "start": 3.69,
+    "end": 3.79,
+    "level": 3,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Installazione dei sistemi di distribuzione in C.A. e C.C",
+    "start": 3.79,
+    "end": 3.96,
+    "level": 3,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Installazione Impianti Tecnologici",
+    "start": 3.96,
+    "end": 4.09,
+    "level": 3,
+    "duration": "4 g",
+    "summary": false
+   },
+   {
+    "name": "Installazione cavo di collegamento interrato AT",
+    "start": 4.15,
+    "end": 4.25,
+    "level": 3,
+    "duration": "3 g",
+    "summary": false
+   },
+   {
+    "name": "Collaudi e test",
+    "start": 4.23,
+    "end": 4.57,
+    "level": 0,
+    "duration": "6 g",
+    "summary": true
+   },
+   {
+    "name": "Collaudo e prove funzionali della rete di terra",
+    "start": 4.25,
+    "end": 4.55,
+    "level": 2,
+    "duration": "6 g",
+    "summary": false
+   },
+   {
+    "name": "Collaudo e prove funzionali della stazione di utenza",
+    "start": 4.25,
+    "end": 4.55,
+    "level": 2,
+    "duration": "6 g",
+    "summary": false
+   },
+   {
+    "name": "Smobilizzo del cantiere e ripristini",
+    "start": 4.82,
+    "end": 5.04,
+    "level": 0,
+    "duration": "5 g",
+    "summary": true
+   },
+   {
+    "name": "Smobilizzo del cantiere",
+    "start": 4.85,
+    "end": 5.01,
+    "level": 2,
+    "duration": "5 g",
+    "summary": false
+   }
+  ],
+  "unit": "month",
+  "months": 9.19,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/592187",
+   "page": 69,
+   "document": "RELAZIONE TECNICA",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "s1",
+     "start": 0.0,
+     "end": 0.231
+    },
+    {
+     "label": "s2",
+     "start": 0.231,
+     "end": 0.462
+    },
+    {
+     "label": "s3",
+     "start": 0.462,
+     "end": 0.692
+    },
+    {
+     "label": "s4",
+     "start": 0.692,
+     "end": 0.923
+    },
+    {
+     "label": "s5",
+     "start": 0.923,
+     "end": 1.154
+    },
+    {
+     "label": "s6",
+     "start": 1.154,
+     "end": 1.385
+    },
+    {
+     "label": "s7",
+     "start": 1.385,
+     "end": 1.615
+    },
+    {
+     "label": "s8",
+     "start": 1.615,
+     "end": 1.846
+    },
+    {
+     "label": "s9",
+     "start": 1.846,
+     "end": 2.077
+    },
+    {
+     "label": "s10",
+     "start": 2.077,
+     "end": 2.308
+    },
+    {
+     "label": "s11",
+     "start": 2.308,
+     "end": 2.538
+    },
+    {
+     "label": "s12",
+     "start": 2.538,
+     "end": 2.769
+    },
+    {
+     "label": "s13",
+     "start": 2.769,
+     "end": 3.0
+    },
+    {
+     "label": "s14",
+     "start": 3.0,
+     "end": 3.231
+    },
+    {
+     "label": "s15",
+     "start": 3.231,
+     "end": 3.462
+    },
+    {
+     "label": "s16",
+     "start": 3.462,
+     "end": 3.692
+    },
+    {
+     "label": "s17",
+     "start": 3.692,
+     "end": 3.923
+    },
+    {
+     "label": "s18",
+     "start": 3.923,
+     "end": 4.154
+    },
+    {
+     "label": "s19",
+     "start": 4.154,
+     "end": 4.385
+    },
+    {
+     "label": "s20",
+     "start": 4.385,
+     "end": 4.615
+    },
+    {
+     "label": "s21",
+     "start": 4.615,
+     "end": 4.846
+    },
+    {
+     "label": "s22",
+     "start": 4.846,
+     "end": 5.077
+    },
+    {
+     "label": "s23",
+     "start": 5.077,
+     "end": 5.308
+    },
+    {
+     "label": "s24",
+     "start": 5.308,
+     "end": 5.538
+    },
+    {
+     "label": "s25",
+     "start": 5.538,
+     "end": 5.769
+    },
+    {
+     "label": "s26",
+     "start": 5.769,
+     "end": 6.0
+    },
+    {
+     "label": "s27",
+     "start": 6.0,
+     "end": 6.231
+    },
+    {
+     "label": "s28",
+     "start": 6.231,
+     "end": 6.462
+    },
+    {
+     "label": "s29",
+     "start": 6.462,
+     "end": 6.692
+    },
+    {
+     "label": "s30",
+     "start": 6.692,
+     "end": 6.923
+    },
+    {
+     "label": "s31",
+     "start": 6.923,
+     "end": 7.154
+    },
+    {
+     "label": "s32",
+     "start": 7.154,
+     "end": 7.385
+    },
+    {
+     "label": "s33",
+     "start": 7.385,
+     "end": 7.615
+    },
+    {
+     "label": "s34",
+     "start": 7.615,
+     "end": 7.846
+    },
+    {
+     "label": "s35",
+     "start": 7.846,
+     "end": 8.077
+    },
+    {
+     "label": "s36",
+     "start": 8.077,
+     "end": 8.308
+    },
+    {
+     "label": "s37",
+     "start": 8.308,
+     "end": 8.538
+    },
+    {
+     "label": "s38",
+     "start": 8.538,
+     "end": 8.769
+    },
+    {
+     "label": "s39",
+     "start": 8.769,
+     "end": 9.0
+    },
+    {
+     "label": "s40",
+     "start": 9.0,
+     "end": 9.231
+    },
+    {
+     "label": "s41",
+     "start": 9.231,
+     "end": 9.462
+    }
+   ],
+   "unita": "mesi"
+  },
+  "duration": {
+   "text": "18 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 14 giorni (2), 10 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/654987",
+    "page": 29,
+    "document": "Integrazioni del 27/06/2022 STMG",
+    "excerpt": "soggetto non comunichi al gestore di rete l’inizio dei lavori per la realizzazione dell’impianto di produzione di energia elettrica entro 18 (diciotto) mesi dalla data di comunicazione di accettazione del preventivo."
+   }
+  },
+  "milestones": [],
+  "document": null,
+  "note": null,
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 232,
+  "pagine": 3371,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "Repower Renewable S.p.A.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 42.0,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "CASAMASSIMA",
+   "esito": "nuovo_verificato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "BA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Puglia",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Accumulo",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "103 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
