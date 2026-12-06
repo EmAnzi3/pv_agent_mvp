@@ -5,7 +5,7 @@
  "title": "Progetto di un impianto eolico costituito da 6 aerogeneratori di potenza unitaria pari a 6 MW, per una potenza complessiva di 36 MW, da realizzarsi nei comuni di Cellere (VT) e Ischia di Castro (VT), con opere connessione alla RTN ricadenti anche nei comuni di Valentano (VT), Piansano (VT), Arlena di Castro (VT) e Tuscania (VT), così come modificato con integrazioni del 20/02/2026.",
  "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9012",
  "source": "mase",
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "sintesi": [
   {
    "key": "potenza",
@@ -23,13 +23,25 @@
    "key": "wtg",
    "label": "Aerogeneratori",
    "value": "10",
-   "status": "da documenti",
-   "sub": "3,60 MW ciascuno · altezza mozzo 119 m · diametro rotore 150 m · Valore prevalente negli elaborati; altri valori: 6 (20), 74 (13), 49 (6)",
+   "status": "da verificare",
+   "sub": "3,60 MW ciascuno · altezza mozzo 119 m · diametro rotore 150 m · Valore più ricorrente negli elaborati; altri valori: 6 (71), 74 (14), 3 (10)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/712640",
     "page": 1,
     "document": "Studio di impatto ambientale",
     "excerpt": "ai sensi del Dlgs. n.387 del 2003, composto da n°10 aerogeneratori, per una potenza di 60 MW, sito nel comune di Cellere(VT)"
+   }
+  },
+  {
+   "key": "impianto",
+   "label": "Impianto",
+   "value": "Offshore",
+   "status": "da documenti",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/712640",
+    "page": 46,
+    "document": "Studio di impatto ambientale",
+    "excerpt": "tutto il Lazio i 270 MW del parco eolico offshore di Civitavecchia."
    }
   },
   {
@@ -86,7 +98,7 @@
     {
      "type": "PEC",
      "value": "cogeinenergy@pec.it",
-     "occurrences": 300,
+     "occurrences": 302,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/712640",
       "page": 1,
@@ -250,12 +262,56 @@
  "esecuzione": null,
  "registro": null,
  "tempistica": {
-  "righe": [],
-  "durata_cantiere": "6 mesi (cronoprogramma)",
-  "autorizzazione": null,
-  "note": [
-   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  "righe": [
+   {
+    "voce": "Atto autorizzativo",
+    "livello": "documentata",
+    "valore": "Determina n. G13710 del 07/10/2026",
+    "dettaglio": null,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1438532",
+     "page": 1,
+     "document": "Parere della Regione Lazio, in data 09/10/2026",
+     "excerpt": "Si trasmette la Determina n G13710 del 07/10/2026 relativa all'intervento in oggetto richiamato"
+    }
+   },
+   {
+    "voce": "Inizio lavori",
+    "livello": "stimata",
+    "valore": "non prima di ottobre 2026",
+    "dettaglio": "non prima dell'atto autorizzativo; nessun termine di inizio letto negli atti",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1438532",
+     "page": 1,
+     "document": "Parere della Regione Lazio, in data 09/10/2026",
+     "excerpt": "Si trasmette la Determina n G13710 del 07/10/2026 relativa all'intervento in oggetto richiamato"
+    }
+   },
+   {
+    "voce": "Fine lavori",
+    "livello": "stimata",
+    "valore": "non prima di aprile 2027",
+    "dettaglio": "inizio stimato + durata del cantiere: 6 mesi (cronoprogramma)",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/712488",
+     "page": 6,
+     "document": "Cronoprogramma delle attività",
+     "excerpt": ""
+    }
+   }
   ],
+  "durata_cantiere": "6 mesi (cronoprogramma)",
+  "autorizzazione": {
+   "atto": "Determina n. G13710",
+   "data": "07/10/2026",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1438532",
+    "page": 1,
+    "document": "Parere della Regione Lazio, in data 09/10/2026",
+    "excerpt": "Si trasmette la Determina n G13710 del 07/10/2026 relativa all'intervento in oggetto richiamato"
+   }
+  },
+  "note": [],
   "legenda": {
    "documentata": "data scritta nei documenti",
    "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
@@ -556,9 +612,9 @@
  },
  "documentazione": {
   "documenti": 318,
-  "pagine": 3082,
-  "completa": false,
-  "da_leggere": 18
+  "pagine": 3399,
+  "completa": true,
+  "da_leggere": 0
  },
  "confronto": [
   {
@@ -569,7 +625,7 @@
   {
    "campo": "power_mw",
    "valore_attuale": 36.0,
-   "esito": "conflittuale"
+   "esito": "confermato"
   },
   {
    "campo": "municipalities",
@@ -589,12 +645,16 @@
  ],
  "da_verificare": [
   {
+   "label": "Aerogeneratori",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
    "label": "Durata cantiere",
    "reason": "valori diversi negli elaborati"
   },
   {
    "label": "Recapiti",
-   "reason": "394 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "408 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
