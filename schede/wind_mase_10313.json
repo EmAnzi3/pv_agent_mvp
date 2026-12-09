@@ -1,0 +1,470 @@
+{
+ "schema": "pv-scheda/2.0",
+ "dossier_schema": "pv-dossier/1.0",
+ "project_key": "wind:mase_10313",
+ "title": "Impianto Eolico formato da 5 aerogeneratori, di potenza nominale pari a 6,1 MW, per una potenza complessiva di 30,5 MW e opere di connessione RTN sito nel comune di Berchidda (SS)",
+ "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10313",
+ "source": "mase",
+ "updated": "2026-12-09",
+ "sintesi": [
+  {
+   "key": "potenza",
+   "label": "Potenza",
+   "status": "verificato",
+   "value": "30,5 MW",
+   "sub": null,
+   "source": {
+    "document": "titolo del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10313",
+    "excerpt": "30,5 MW"
+   }
+  },
+  {
+   "key": "wtg",
+   "label": "Aerogeneratori",
+   "value": "5",
+   "status": "da documenti",
+   "sub": "6,10 MW ciascuno · altezza mozzo 101 m · diametro rotore 158 m · Valore prevalente negli elaborati; altri valori: 1 (4), 6 (2), 9 (2)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/993484",
+    "page": 2,
+    "document": "Avviso al Pubblico del 11/03/2024",
+    "excerpt": "Comune/i, aree marine) e prevede la realizzazione di un nuovo parco eolico composto da 5 aerogeneratori collegati alla stazione di consegna di Calangianus (SS) mediante line a in cavidotto sotterraneo."
+   }
+  },
+  {
+   "key": "cantiere",
+   "label": "Durata cantiere",
+   "value": "10 mesi",
+   "status": "da verificare",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 18 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/993401",
+    "page": 70,
+    "document": "SA_R1 c QUADRO AMBIENTALE_signed_signed",
+    "excerpt": "La durata degli impatti potenziali è classificata come a breve termine, in quanto l’intera fase di costruzione durerà al massimo circa 8/10 mesi. E comunque si sottolinea che durante l’intera durata della fase di costruz"
+   }
+  }
+ ],
+ "ubicazione": {
+  "regione": "Sardegna",
+  "provincia": "SS",
+  "comuni": [
+   "Berchidda"
+  ],
+  "coordinate": {
+   "lat": 40.91342,
+   "lon": 9.16907,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/993412",
+    "page": 3,
+    "document": "R02 - Relazione connessione RTN-signed_signed",
+    "excerpt": "Longitudine 40°54'48.32\"N 9°10'8.67\"E"
+   }
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.91342,9.16907",
+  "maps_precision": "coordinate",
+  "mappa_ufficiale": null,
+  "connessione": null,
+  "lotti": []
+ },
+ "soggetti": [
+  {
+   "name": "I.V.P.C. Power 8 S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Proponente"
+   ],
+   "vat": "02523350649",
+   "vat_group": false,
+   "verified": true,
+   "esecuzione": null,
+   "office": "Via Fersina 23 38123 Trento Tn",
+   "contacts": [
+    {
+     "type": "PEC",
+     "value": "ivpcpower8@pec.ivpc.com",
+     "occurrences": 11,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/993411",
+      "page": 2,
+      "document": "R01 - Calcoli preliminari Cadute tensione-signed_signed",
+      "excerpt": "PEC: ivpcpower8@pec.ivpc.com"
+     }
+    }
+   ],
+   "source": {
+    "document": "scheda ufficiale del procedimento",
+    "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10313"
+   }
+  }
+ ],
+ "altri_soggetti": [
+  {
+   "name": "Ing. Vincenzo Castellano",
+   "kind": "persona",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "vincas@saetrasporti.it",
+     "occurrences": 37,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/993416",
+      "page": 3,
+      "document": "R06 - Studio di fattibilità del trasporto - Berchidda-signed_signed",
+      "excerpt": "BERCHIDDA (SS) Parco Eolico di BERCHIDDA – Rev. 0 – Redatto da Ing. Vincenzo Castellano – Email: vincas@saetrasporti.it"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
+ "stato": null,
+ "esecuzione": null,
+ "registro": null,
+ "tempistica": {
+  "righe": [],
+  "durata_cantiere": "12 mesi (cronoprogramma)",
+  "autorizzazione": null,
+  "note": [
+   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  ],
+  "legenda": {
+   "documentata": "data scritta nei documenti",
+   "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
+   "stimata": "stima: atto + durata del cantiere; un intervallo, non una data certa"
+  }
+ },
+ "cronoprogramma": {
+  "bars": [
+   {
+    "name": "Wind Farm Project - Progetto Parco Eolico",
+    "start": 0.0,
+    "end": 11.52,
+    "level": 0,
+    "summary": false,
+    "duration": "232 g"
+   },
+   {
+    "name": "Realizzazione Area di Cantiere (Site Camp)",
+    "start": 0.0,
+    "end": 0.63,
+    "level": 0,
+    "summary": false,
+    "duration": "15 g"
+   },
+   {
+    "name": "Strade",
+    "start": 0.62,
+    "end": 6.72,
+    "level": 0,
+    "summary": false,
+    "duration": "122 g"
+   },
+   {
+    "name": "Strade interne e piazzole di montaggio",
+    "start": 0.62,
+    "end": 5.63,
+    "level": 0,
+    "summary": false,
+    "duration": "102 g"
+   },
+   {
+    "name": "Realizzazione e completamento di strade (interne)",
+    "start": 5.62,
+    "end": 6.42,
+    "level": 0,
+    "summary": false,
+    "duration": "0 g"
+   },
+   {
+    "name": "Adeguamento viabilità esterna e opere necessarie per il trasporto aerogeneratori",
+    "start": 5.62,
+    "end": 6.42,
+    "level": 0,
+    "summary": false
+   },
+   {
+    "name": "Autorizzazione sismica",
+    "start": 1.37,
+    "end": 9.37,
+    "level": 0,
+    "summary": false,
+    "duration": "0 g"
+   },
+   {
+    "name": "Montaggio aerogeneratori",
+    "start": 7.87,
+    "end": 9.87,
+    "level": 0,
+    "summary": false,
+    "duration": "40 g"
+   },
+   {
+    "name": "Ripristino e sistemazione aree temporanee",
+    "start": 9.37,
+    "end": 11.87,
+    "level": 0,
+    "summary": false,
+    "duration": "50 g"
+   },
+   {
+    "name": "Cavi di media tensione e fibra ottica",
+    "start": 0.62,
+    "end": 7.12,
+    "level": 0,
+    "summary": false,
+    "duration": "133 g"
+   },
+   {
+    "name": "Realizzazione cavidotti",
+    "start": 0.62,
+    "end": 5.88,
+    "level": 0,
+    "summary": false,
+    "duration": "105 g"
+   },
+   {
+    "name": "Interno parco",
+    "start": 0.62,
+    "end": 5.88,
+    "level": 0,
+    "summary": false,
+    "duration": "105 g"
+   },
+   {
+    "name": "Da SSE Calangianus a BR01",
+    "start": 1.37,
+    "end": 7.12,
+    "level": 0,
+    "summary": false,
+    "duration": "115 g"
+   },
+   {
+    "name": "Realizzazione terminazioni cavi elettrici e attestazioni Fibre ottiche",
+    "start": 7.12,
+    "end": 8.62,
+    "level": 0,
+    "summary": false,
+    "duration": "32 g"
+   },
+   {
+    "name": "Wind Farm - Sottostazione elettrica",
+    "start": 0.62,
+    "end": 8.37,
+    "level": 0,
+    "summary": false,
+    "duration": "157 g"
+   },
+   {
+    "name": "Realizzazione opere",
+    "start": 0.62,
+    "end": 8.37,
+    "level": 0,
+    "summary": false,
+    "duration": "157 g"
+   },
+   {
+    "name": "Attività preliminari",
+    "start": 0.62,
+    "end": 0.98,
+    "level": 0,
+    "summary": false,
+    "duration": "7 g"
+   },
+   {
+    "name": "Preparazione delle aree di stazione e strada di accesso",
+    "start": 0.97,
+    "end": 6.87,
+    "level": 0,
+    "summary": false,
+    "duration": "116 g"
+   },
+   {
+    "name": "Realizzazione edificio di stazione",
+    "start": 1.37,
+    "end": 5.38,
+    "level": 0,
+    "summary": false,
+    "duration": "79 g"
+   },
+   {
+    "name": "Realizzazione fondazione trasformatore",
+    "start": 1.37,
+    "end": 3.38,
+    "level": 0,
+    "summary": false,
+    "duration": "43 g"
+   },
+   {
+    "name": "Fondazioni e basamenti apparecchiature At ed MT",
+    "start": 1.62,
+    "end": 6.13,
+    "level": 0,
+    "summary": false,
+    "duration": "90 g"
+   },
+   {
+    "name": "Montaggi elettromeccanici area stazione di produzione",
+    "start": 4.87,
+    "end": 7.37,
+    "level": 0,
+    "summary": false,
+    "duration": "50 g"
+   },
+   {
+    "name": "Commissioning",
+    "start": 7.37,
+    "end": 8.37,
+    "level": 0,
+    "summary": false,
+    "duration": "20 g"
+   }
+  ],
+  "unit": "month",
+  "months": 11.87,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/993419",
+   "page": 2,
+   "document": "R09 - Cronoprogramma degli interventi-signed_signed",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": "Mese",
+   "etichette": [
+    {
+     "label": "1",
+     "start": 0.0,
+     "end": 1.0
+    },
+    {
+     "label": "2",
+     "start": 1.0,
+     "end": 2.0
+    },
+    {
+     "label": "3",
+     "start": 2.0,
+     "end": 3.0
+    },
+    {
+     "label": "4",
+     "start": 3.0,
+     "end": 4.0
+    },
+    {
+     "label": "5",
+     "start": 4.0,
+     "end": 5.0
+    },
+    {
+     "label": "6",
+     "start": 5.0,
+     "end": 6.0
+    },
+    {
+     "label": "7",
+     "start": 6.0,
+     "end": 7.0
+    },
+    {
+     "label": "8",
+     "start": 7.0,
+     "end": 8.0
+    },
+    {
+     "label": "9",
+     "start": 8.0,
+     "end": 9.0
+    },
+    {
+     "label": "10",
+     "start": 9.0,
+     "end": 10.0
+    },
+    {
+     "label": "11",
+     "start": 10.0,
+     "end": 11.0
+    },
+    {
+     "label": "12",
+     "start": 11.0,
+     "end": 12.0
+    }
+   ],
+   "unita": "mesi"
+  },
+  "duration": {
+   "text": "10 mesi",
+   "status": "da verificare",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 18 mesi (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/993401",
+    "page": 70,
+    "document": "SA_R1 c QUADRO AMBIENTALE_signed_signed",
+    "excerpt": "La durata degli impatti potenziali è classificata come a breve termine, in quanto l’intera fase di costruzione durerà al massimo circa 8/10 mesi. E comunque si sottolinea che durante l’intera durata della fase di costruz"
+   }
+  },
+  "milestones": [],
+  "document": {
+   "document": "R09 - Cronoprogramma degli interventi-signed_signed",
+   "url": "https://va.mite.gov.it/File/Documento/993419"
+  },
+  "note": null,
+  "altri": [],
+  "durate_fasi": [],
+  "metodo": "diagramma vettoriale"
+ },
+ "documentazione": {
+  "documenti": 93,
+  "pagine": 1116,
+  "completa": true,
+  "da_leggere": 0
+ },
+ "confronto": [
+  {
+   "campo": "proponent",
+   "valore_attuale": "IVPC POWER 8 S.p.A.",
+   "esito": "confermato"
+  },
+  {
+   "campo": "power_mw",
+   "valore_attuale": 30.5,
+   "esito": "confermato"
+  },
+  {
+   "campo": "municipalities",
+   "valore_attuale": "BERCHIDDA",
+   "esito": "confermato"
+  },
+  {
+   "campo": "province",
+   "valore_attuale": "SS",
+   "esito": "confermato"
+  },
+  {
+   "campo": "region",
+   "valore_attuale": "Sardegna",
+   "esito": "non_determinabile"
+  }
+ ],
+ "da_verificare": [
+  {
+   "label": "Durata cantiere",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
+   "label": "Recapiti",
+   "reason": "32 recapiti non attribuibili a un soggetto preciso: non mostrati"
+  }
+ ],
+ "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
+}
