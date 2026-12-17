@@ -91,14 +91,14 @@
 "window": null
 },
 "prj:20cbeecf81fa1799": {
-"level": "Media",
-"phase": "possibile",
-"phase_label": "Avvio possibile entro 12 mesi",
+"level": "Bassa",
+"phase": "autorizzato",
+"phase_label": "Autorizzato, date non note",
 "reasons": [
 "Atto autorizzativo: decreto n. 18582 del 16/12/2025"
 ],
-"score": 4,
-"window": "avvio stimato non prima di 12/2025, entro il 16/12/2026 (validità dell'atto)"
+"score": 3,
+"window": "termine dell'atto 16/12/2026 superato: verificare proroghe"
 },
 "prj:22b9595b8c86c8c2": {
 "level": null,
@@ -1200,6 +1200,14 @@
 "score": 9,
 "window": "verifica di ottemperanza in corso"
 },
+"url:0118f1362f18ad6b": {
+"level": null,
+"phase": "in_iter",
+"phase_label": "In iter autorizzativo",
+"reasons": [],
+"score": 0,
+"window": null
+},
 "url:01673f9b31c3f931": {
 "level": null,
 "phase": "in_iter",
@@ -1937,6 +1945,16 @@
 "reasons": [],
 "score": 0,
 "window": null
+},
+"url:22fce17d32a0e3aa": {
+"level": "Media",
+"phase": "possibile",
+"phase_label": "Avvio possibile entro 12 mesi",
+"reasons": [
+"Atto autorizzativo: Provvedimento Autorizzatorio Unico Regionale n. G12376 del 11/10/2021"
+],
+"score": 4,
+"window": "date di progetto superate (avvio previsto 10/03/2022), ultimo atto del 11/12/2026: verificare lo stato"
 },
 "url:238a2b25a8fdb927": {
 "level": null,
@@ -5622,7 +5640,7 @@
 "phase": "autorizzato",
 "phase_label": "Autorizzato, date non note",
 "reasons": [
-"Atto autorizzativo: Determinazione n. G060717 del 21/05/2021",
+"Atto autorizzativo: Determina n. G14510 del 21/10/2026",
 "Incentivo FER X assegnato (FER X transitorio – fotovoltaico (PC_FTV_2025_01), posizione 170)"
 ],
 "score": 7,
@@ -5714,6 +5732,14 @@
 ],
 "score": 4,
 "window": "date di progetto superate (avvio previsto 19/10/2026), ultimo atto del 09/11/2026: verificare lo stato"
+},
+"url:b8984dfc0a604b76": {
+"level": null,
+"phase": "in_iter",
+"phase_label": "In iter autorizzativo",
+"reasons": [],
+"score": 0,
+"window": null
 },
 "url:b8cd7d46a8455093": {
 "level": null,
@@ -6038,13 +6064,15 @@
 },
 "url:c44af777b571c090": {
 "level": null,
-"phase": "in_iter",
-"phase_label": "In iter autorizzativo",
+"phase": "realizzato",
+"phase_label": "Probabilmente realizzato (da verificare)",
+"presunto": true,
 "reasons": [
+"Atto autorizzativo: Determina n. 573 del 14/06/2024",
 "Attenzione: il titolo del procedimento riporta «archiviato»: verificare se il progetto è ancora attivo"
 ],
-"score": -3,
-"window": null
+"score": 0,
+"window": "La fine lavori prevista (10/04/2025) è passata e non ci sono documenti successivi: verificare se l'impianto è in esercizio."
 },
 "url:c54a401852c0e299": {
 "level": "Bassa",
@@ -6666,9 +6694,10 @@
 "phase": "possibile",
 "phase_label": "Avvio possibile entro 12 mesi",
 "reasons": [
-"Atto autorizzativo: Determinazione n. G11936 del 04/10/2021"
+"Atto autorizzativo: Determinazione n. G11936 del 04/10/2021",
+"Impresa indicata negli elaborati: TeaTek S.p.A."
 ],
-"score": 4,
+"score": 5,
 "window": "avvio stimato non prima di 10/2021; termine dell'atto non indicato nei documenti"
 },
 "url:df9adf6f2950dca0": {
@@ -7186,6 +7215,14 @@
 "score": 10,
 "window": "avvio stimato non prima di 07/2024, entro il 23/07/2029 (validità dell'atto)"
 },
+"url:f28a0b21fe2b39b1": {
+"level": null,
+"phase": "in_iter",
+"phase_label": "In iter autorizzativo",
+"reasons": [],
+"score": 0,
+"window": null
+},
 "url:f2901961c3528fd6": {
 "level": null,
 "phase": "in_iter",
@@ -7613,5 +7650,5 @@
 "window": null
 }
 },
-"updated": "2026-12-16"
+"updated": "2026-12-17"
 }
