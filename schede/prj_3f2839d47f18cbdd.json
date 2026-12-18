@@ -5,7 +5,7 @@
  "title": "Impianto fotovoltaico a terra integrato con accumulo (BESS) per la produzione di energia elettrica da fonte fotovoltaica della potenza fotovoltaica pari a 15.438,2 kW e potenza nominale pari a 11.900,0 kW + 4.390,0 kW di BESS da realizzarsi in provincia di Mantova nel comune di Casaloldo e relative opere di rete.",
  "source_url": "https://www.silvia.servizirl.it/silviaweb/#/scheda-sintesi?idTipoEnte=6&idTipoProcedura=3&idProgetto=15315&idProvenienza=2",
  "source": "lombardia",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "sintesi": [
   {
    "key": "potenza",
@@ -32,11 +32,24 @@
    }
   },
   {
+   "key": "area",
+   "label": "Superficie complessiva",
+   "value": "17,1 ha",
+   "status": "da documenti",
+   "sub": null,
+   "source": {
+    "url": "https://www.silvia.servizirl.it/silviaweb/downloadDocumento.html?idEdma=318345599&nomeFile=re-23058-v-07-00%20verifica%20invarianza%20idraulica.pdf.p7m",
+    "page": 35,
+    "document": "Studio di impatto ambientale - re-23058-v-07-00 verifica invarianza idraulica.pdf.p7m",
+    "excerpt": "Mantova. L’area complessiva, intesa come area, recintata, che ospiterà il campo fotovoltaico a terra interessa una superficie recintata di circa 17,1 ha. L’invarianza idraulica prevede di dimensionare le opere idrauliche"
+   }
+  },
+  {
    "key": "accumulo",
    "label": "Accumulo",
-   "value": "4,39 MW / 4,6 MWh",
+   "value": "4,39 MW",
    "status": "da documenti",
-   "sub": "Valore prevalente negli elaborati; altri valori: 17,475 MW (10), 7,1 MW (10), 11,9 MW (3)",
+   "sub": "Valore prevalente negli elaborati; altri valori: 7,1 MW (8), 17,475 MW (7), 11,9 MW (3)",
    "source": {
     "url": "https://www.silvia.servizirl.it/silviaweb/downloadDocumento.html?idEdma=469448669&nomeFile=20260518110515_pd_2026_721.rtf.pdf.p7m",
     "page": 2,
@@ -48,8 +61,8 @@
    "key": "cantiere",
    "label": "Durata cantiere",
    "value": "14 mesi",
-   "status": "da verificare",
-   "sub": "Valore più ricorrente negli elaborati; altri valori: 109 giorni (circa 4 mesi) (2), 186 giorni (circa 6 mesi) (2), 11 mesi (1)",
+   "status": "da documenti",
+   "sub": "Valore prevalente negli elaborati; altri valori: 11 mesi (1)",
    "source": {
     "url": "https://www.silvia.servizirl.it/silviaweb/downloadDocumento.html?idEdma=377542020&nomeFile=re-23058-v-09-00%20relazione%20sulla%20biodiversit%C3%A0-signed.pdf.p7m",
     "page": 62,
@@ -67,7 +80,7 @@
   "coordinate": {
    "lat": 45.24963,
    "lon": 10.49127,
-   "tipo": "centro del perimetro pubblicato dal portale regionale (6 riferimenti concordi)",
+   "tipo": "centro del perimetro pubblicato dal portale regionale (8 riferimenti concordi)",
    "source": {
     "url": "https://www.silvia.servizirl.it/silviaviewer40/?config=config_read.json&parameters=%7B'serviceLMOperator':'include','appProcedura':%7B'id_procedura':'15315'%7D%7D",
     "page": null,
@@ -97,7 +110,7 @@
     {
      "type": "PEC",
      "value": "zeitaspv1@legalmail.it",
-     "occurrences": 20,
+     "occurrences": 21,
      "source": {
       "url": "https://www.silvia.servizirl.it/silviaweb/downloadDocumento.html?idEdma=469448529&nomeFile=notifica%20e%20trasmissione%20pd_721_2026.pdf.p7m",
       "page": 1,
@@ -119,7 +132,7 @@
     {
      "type": "E-mail",
      "value": "zeitaliaspv1@ze-energy.com",
-     "occurrences": 5,
+     "occurrences": 6,
      "source": {
       "url": "https://www.silvia.servizirl.it/silviaweb/downloadDocumento.html?idEdma=377541564&nomeFile=pratica_fera402338_20011.pdf.p7m",
       "page": 3,
@@ -141,7 +154,7 @@
     {
      "type": "Telefono",
      "value": "3513969492",
-     "occurrences": 1,
+     "occurrences": 2,
      "source": {
       "url": "https://www.silvia.servizirl.it/silviaweb/downloadDocumento.html?idEdma=319182695&nomeFile=istanza_paur.pdf.p7m",
       "page": 1,
@@ -199,6 +212,30 @@
   }
  ],
  "altri_soggetti": [
+  {
+   "name": "Engeo S.r.l.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "info@engeo.it",
+     "occurrences": 20,
+     "source": {
+      "url": "https://www.silvia.servizirl.it/silviaweb/downloadDocumento.html?idEdma=318345597&nomeFile=re-23058-v-06-00%20relazione%20geologico-geotecnica%20sismica%20dell%27impianto.pdf.p7m",
+      "page": 69,
+      "document": "Studio di impatto ambientale - re-23058-v-06-00 relazione geologico-geotecnica sismica dell'impianto.pdf.p7m",
+      "excerpt": "via Adorni,2 - 43121 Prma info@engeo.it"
+     }
+    }
+   ],
+   "source": null
+  },
   {
    "name": "Ing. Giulia Saccani",
    "kind": "persona",
@@ -355,8 +392,8 @@
   "asse": null,
   "duration": {
    "text": "14 mesi",
-   "status": "da verificare",
-   "hint": "Valore più ricorrente negli elaborati; altri valori: 3 giorni (2), 109 giorni (circa 4 mesi) (2), 186 giorni (circa 6 mesi) (2)",
+   "status": "da documenti",
+   "hint": "Valore prevalente negli elaborati; altri valori: 11 mesi (1)",
    "source": {
     "url": "https://www.silvia.servizirl.it/silviaweb/downloadDocumento.html?idEdma=377542020&nomeFile=re-23058-v-09-00%20relazione%20sulla%20biodiversit%C3%A0-signed.pdf.p7m",
     "page": 62,
@@ -381,9 +418,9 @@
  },
  "documentazione": {
   "documenti": 150,
-  "pagine": 1399,
+  "pagine": 1639,
   "completa": false,
-  "da_leggere": 28
+  "da_leggere": 29
  },
  "confronto": [
   {
@@ -414,12 +451,12 @@
  ],
  "da_verificare": [
   {
-   "label": "Durata cantiere",
-   "reason": "valori diversi negli elaborati"
+   "label": "Superficie pannelli",
+   "reason": "valore letto (17 ha) prossimo all'area totale: non mostrato"
   },
   {
    "label": "Recapiti",
-   "reason": "88 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "90 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
