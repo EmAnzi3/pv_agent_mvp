@@ -1,17 +1,17 @@
 {
   "summary": {
-    "generated_at": "2026-12-04 16:06:02",
-    "snapshot_file": "projects_snapshot_20261204_150502.csv",
-    "total_records": 1600,
-    "punctual_records": 1518,
+    "generated_at": "2026-12-10 16:26:50",
+    "snapshot_file": "projects_snapshot_20261210_152548.csv",
+    "total_records": 1611,
+    "punctual_records": 1529,
     "terna_records": 82,
-    "total_mw_punctual": 41458.035,
+    "total_mw_punctual": 41839.158,
     "total_mw_terna": 141032.873,
     "source_counts": [
       {
         "source": "mase",
         "label": "MASE",
-        "count": 330
+        "count": 341
       },
       {
         "source": "lazio",
@@ -41,7 +41,7 @@
       {
         "source": "puglia",
         "label": "Puglia",
-        "count": 65
+        "count": 64
       },
       {
         "source": "emilia_romagna",
@@ -61,7 +61,7 @@
       {
         "source": "sardegna",
         "label": "Sardegna",
-        "count": 16
+        "count": 17
       },
       {
         "source": "basilicata",
@@ -87,33 +87,33 @@
     "regions": [
       {
         "region": "Sicilia",
-        "punctual_count": 374,
-        "punctual_mw": 12456.554,
+        "punctual_count": 376,
+        "punctual_mw": 12651.824,
         "terna_count": 5,
         "terna_mw": 34436.303,
         "terna_practices": 0,
-        "total_mw": 46892.857,
-        "priority_score": 38.0
+        "total_mw": 47088.127,
+        "priority_score": 38.3
       },
       {
         "region": "Lazio",
-        "punctual_count": 338,
-        "punctual_mw": 6804.537,
+        "punctual_count": 340,
+        "punctual_mw": 6878.095,
         "terna_count": 5,
         "terna_mw": 5749.157,
         "terna_practices": 0,
-        "total_mw": 12553.694,
-        "priority_score": 24.9
+        "total_mw": 12627.252,
+        "priority_score": 25.0
       },
       {
         "region": "Puglia",
-        "punctual_count": 169,
-        "punctual_mw": 7715.821,
+        "punctual_count": 170,
+        "punctual_mw": 7735.651,
         "terna_count": 5,
         "terna_mw": 36229.383,
         "terna_practices": 0,
-        "total_mw": 43945.204,
-        "priority_score": 23.4
+        "total_mw": 43965.034,
+        "priority_score": 23.5
       },
       {
         "region": "Toscana",
@@ -124,6 +124,16 @@
         "terna_practices": 0,
         "total_mw": 8963.56,
         "priority_score": 19.6
+      },
+      {
+        "region": "Sardegna",
+        "punctual_count": 40,
+        "punctual_mw": 1302.491,
+        "terna_count": 5,
+        "terna_mw": 16754.551,
+        "terna_practices": 0,
+        "total_mw": 18057.042,
+        "priority_score": 6.7
       },
       {
         "region": "Emilia-Romagna",
@@ -146,23 +156,13 @@
         "priority_score": 6.6
       },
       {
-        "region": "Sardegna",
-        "punctual_count": 36,
-        "punctual_mw": 1229.516,
-        "terna_count": 5,
-        "terna_mw": 16754.551,
-        "terna_practices": 0,
-        "total_mw": 17984.067,
-        "priority_score": 6.4
-      },
-      {
         "region": "Basilicata",
-        "punctual_count": 42,
-        "punctual_mw": 967.477,
+        "punctual_count": 43,
+        "punctual_mw": 986.967,
         "terna_count": 5,
         "terna_mw": 10524.385,
         "terna_practices": 0,
-        "total_mw": 11491.862,
+        "total_mw": 11511.352,
         "priority_score": 5.2
       },
       {
@@ -187,13 +187,13 @@
       },
       {
         "region": "Calabria",
-        "punctual_count": 26,
+        "punctual_count": 27,
         "punctual_mw": 578.479,
         "terna_count": 5,
         "terna_mw": 2194.508,
         "terna_practices": 0,
         "total_mw": 2772.987,
-        "priority_score": 2.3
+        "priority_score": 2.4
       },
       {
         "region": "Piemonte",
@@ -908,8 +908,8 @@
       ]
     },
     "quality": {
-      "punctual_records": 1518,
-      "missing_mw": 141,
+      "punctual_records": 1529,
+      "missing_mw": 142,
       "missing_region": 0,
       "missing_province": 7,
       "missing_municipality": 15,
@@ -921,13 +921,13 @@
       {
         "source": "mase",
         "source_label": "MASE",
-        "count": 330,
-        "missing_mw": 1,
+        "count": 341,
+        "missing_mw": 2,
         "missing_province": 0,
         "missing_municipality": 0,
         "province_deduced": 0,
         "municipalities_deduced": 0,
-        "completeness_pct": 99.9
+        "completeness_pct": 99.8
       },
       {
         "source": "lazio",
@@ -987,7 +987,7 @@
       {
         "source": "puglia",
         "source_label": "Puglia",
-        "count": 65,
+        "count": 64,
         "missing_mw": 1,
         "missing_province": 0,
         "missing_municipality": 3,
@@ -1031,13 +1031,13 @@
       {
         "source": "sardegna",
         "source_label": "Sardegna",
-        "count": 16,
+        "count": 17,
         "missing_mw": 1,
         "missing_province": 2,
         "missing_municipality": 2,
         "province_deduced": 1,
         "municipalities_deduced": 0,
-        "completeness_pct": 89.6
+        "completeness_pct": 90.2
       },
       {
         "source": "basilicata",
@@ -1931,6 +1931,37 @@
         "https://regionelazio.app.box.com/v/VIA-106-2020"
       ],
       "project_key": "url:84f856b1a51e4bb6"
+    },
+    {
+      "source": "mase_provvedimenti",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto di un impianto agrovoltaico denominato \"PV Borgo Schirò\", di potenza pari a 134,97 MW, con sistema di accumulo integrato da 148,608 MW e relative opere di connessione alla RTN, da realizzarsi nei Comuni",
+      "proponent": "DREN SOLARE 16 SRL",
+      "region": "Sicilia",
+      "province": "PA",
+      "municipalities": "Monreale",
+      "project_type": "Valutazione Impatto Ambientale (PNIEC-PNRR)",
+      "power_mw": 134.97,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6642",
+      "updated_at": "2026-12-10T15:25:44.954688",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase_provvedimenti"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto di un impianto agrovoltaico denominato \"PV Borgo Schirò\", di potenza pari a 134,97 MW, con sistema di accumulo integrato da 148,608 MW e relative opere di connessione alla RTN, da realizzarsi nei Comuni"
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6642"
+      ],
+      "project_key": "url:47e64dbfdf1942ed"
     },
     {
       "source": "sicilia",
@@ -4197,7 +4228,7 @@
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8011"
       ],
       "project_key": "url:00886a0272e000cf",
-      "procedure_status": "Verifica amministrativa, Conclusa"
+      "procedure_status": "Istruttoria tecnica CTPNRR-PNIEC, Conclusa"
     },
     {
       "source": "mase",
@@ -5167,35 +5198,40 @@
       "project_key": "prj:7637914cfa9a82ca"
     },
     {
-      "source": "sistema_puglia_energia",
-      "source_group": "puglia",
-      "source_label": "Puglia",
-      "title": "grv solar salento 1 s.r.l - Veglie, Salice Salentino, Erchie, Avetrana - 70 MW",
-      "proponent": "grv solar salento 1 s.r.l",
+      "source": "mase",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Progetto di un nuovo impianto integrato agrovoltaico e delle relative opere e delle infrastrutture connesse, denominato \"Ervesa\", con potenza nominale pari a 70 MW di cui 20 MW in storage, sito nei Comuni di Veglie (LE), Erchie (BR), Salice Salentino (LE), e Avetrana (TA).",
+      "proponent": "GRV Solar Salento 1 S.r.l.",
       "region": "Puglia",
       "province": "LE",
-      "municipalities": "Veglie, Salice Salentino, Erchie, Avetrana",
-      "project_type": "Autorizzazione Unica",
+      "municipalities": "VEGLIE",
+      "project_type": "Verifica di Ottemperanza (PNIEC-PNRR)",
       "power_mw": 70.0,
       "status": "",
-      "url": "https://www.sistema.puglia.it/portal/page/portal/SistemaPuglia/DettaglioInfo?id=64053",
-      "updated_at": "2026-05-01T19:17:06.517825",
+      "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8031",
+      "updated_at": "2026-12-10T15:22:07.608695",
       "numero_pratiche": 0,
       "is_terna": false,
       "is_punctual": true,
       "province_deduced": false,
       "municipalities_deduced": false,
       "_merged_sources": [
+        "mase",
         "sistema_puglia_energia"
       ],
-      "_dedupe_group_size": 1,
+      "_dedupe_group_size": 2,
       "_dedupe_titles": [
+        "Progetto di un nuovo impianto integrato agrovoltaico e delle relative opere e delle infrastrutture connesse, denominato \"Ervesa\", con potenza nominale pari a 70 MW di cui 20 MW in storage, sito nei Comuni di Veglie (LE), Erchie (BR), Salice Salentino (LE), e Avetrana (TA).",
         "grv solar salento 1 s.r.l - Veglie, Salice Salentino, Erchie, Avetrana - 70 MW"
       ],
       "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Oggetti/Info/8031",
         "https://www.sistema.puglia.it/portal/page/portal/SistemaPuglia/DettaglioInfo?id=64053"
       ],
-      "project_key": "url:10101f5ea44adc35"
+      "project_key": "url:10101f5ea44adc35",
+      "procedure_status": "Verifica amministrativa, Conclusa",
+      "_project_key_previous_run": "url:10101f5ea44adc35"
     },
     {
       "source": "lazio",
@@ -6697,6 +6733,37 @@
       "project_key": "prj:364b367c09a11998"
     },
     {
+      "source": "mase_provvedimenti",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto di un impianto agro-fotovoltaico denominato \"Demetra - Kore\" di potenza 60,3 MW e relative opere di connessione alla RTN da realizzarsi nei comuni di Carlentini (SR) e Melilli (SR).",
+      "proponent": "RWE Renewables Italia S.r.l.",
+      "region": "Sicilia",
+      "province": "SR",
+      "municipalities": "Carlentini",
+      "project_type": "Valutazione Impatto Ambientale (PNIEC-PNRR)",
+      "power_mw": 60.3,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6637",
+      "updated_at": "2026-12-10T15:25:44.954688",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase_provvedimenti"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto di un impianto agro-fotovoltaico denominato \"Demetra - Kore\" di potenza 60,3 MW e relative opere di connessione alla RTN da realizzarsi nei comuni di Carlentini (SR) e Melilli (SR)."
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6637"
+      ],
+      "project_key": "url:5d4fd3c78b23996d"
+    },
+    {
       "source": "lazio",
       "source_group": "lazio",
       "source_label": "Lazio",
@@ -6819,7 +6886,7 @@
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8091"
       ],
       "project_key": "url:a8d4eb4e4b7e9fce",
-      "procedure_status": "Istruttoria tecnica CTPNRR-PNIEC, Conclusa"
+      "procedure_status": "In predisposizione provvedimento, Conclusa"
     },
     {
       "source": "mase",
@@ -7955,7 +8022,7 @@
       "source": "mase",
       "source_group": "mase",
       "source_label": "MASE",
-      "title": "Progetto di un impianto fotovoltaico di potenza 54,84 MWp e delle relative opere di connessione alla RTN da realizzarsi nel Comune di Taranto (TA) - Isola amministrativa Sezione B - località Mennole e Palombara.",
+      "title": "Verifica di Assoggettabilità a VIA (PNIEC-PNRR): Progetto di un impianto fotovoltaico di potenza 54,84 MWp e delle relative opere di connessione alla RTN da realizzarsi nel Comune di Taranto (TA) - Isola amministrativa Sezione B - località Mennole e Palomb",
       "proponent": "C.I.S.A. S.p.A.",
       "region": "Puglia",
       "province": "TA",
@@ -7971,17 +8038,22 @@
       "province_deduced": false,
       "municipalities_deduced": false,
       "_merged_sources": [
-        "mase"
+        "mase",
+        "mase_provvedimenti"
       ],
-      "_dedupe_group_size": 1,
+      "_dedupe_group_size": 3,
       "_dedupe_titles": [
-        "Progetto di un impianto fotovoltaico di potenza 54,84 MWp e delle relative opere di connessione alla RTN da realizzarsi nel Comune di Taranto (TA) - Isola amministrativa Sezione B - località Mennole e Palombara."
+        "Progetto di un impianto fotovoltaico di potenza 54,84 MWp e delle relative opere di connessione alla RTN da realizzarsi nel Comune di Taranto (TA) - Isola amministrativa Sezione B - località Mennole e Palombara.",
+        "Progetto di un impianto fotovoltaico di potenza pari a 54,84 MW e delle relative opere di connessione alla RTN, da realizzarsi nel Comune di Taranto (TA).",
+        "Verifica di Assoggettabilità a VIA (PNIEC-PNRR): Progetto di un impianto fotovoltaico di potenza 54,84 MWp e delle relative opere di connessione alla RTN da realizzarsi nel Comune di Taranto (TA) - Isola amministrativa Sezione B - località Mennole e Palomb"
       ],
       "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6638",
+        "https://va.mite.gov.it/it-IT/Oggetti/Info/11842",
         "https://va.mite.gov.it/it-IT/Oggetti/Info/11876"
       ],
       "project_key": "url:f1a75c3a5b2f9b94",
-      "procedure_status": "In predisposizione provvedimento"
+      "procedure_status": "Conclusa, Archiviata"
     },
     {
       "source": "mase_provvedimenti",
@@ -9631,7 +9703,7 @@
       "power_mw": 49.374,
       "status": "",
       "url": "https://regionelazio.app.box.com/v/VIA-040-2021",
-      "updated_at": "2026-12-04T14:41:16.966367",
+      "updated_at": "2026-12-10T15:11:06.626484",
       "numero_pratiche": 0,
       "is_terna": false,
       "is_punctual": true,
@@ -9734,12 +9806,13 @@
       "_merged_sources": [
         "mase_provvedimenti"
       ],
-      "_dedupe_group_size": 1,
+      "_dedupe_group_size": 2,
       "_dedupe_titles": [
         "Provvedimento Unico in materia Ambientale (PNIEC-PNRR): Progetto di un impianto agrivoltaico denominato \"Morrone\" di potenza di picco pari a 49,01 MW e delle relative opere di connessione alla RTN, nei comuni di San Martino in Pensilis (CB) e Larino (CB)."
       ],
       "_dedupe_urls": [
-        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6477"
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6477",
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6643"
       ],
       "project_key": "url:824c2c9ad7b1077d"
     },
@@ -11824,7 +11897,7 @@
         "https://va.mite.gov.it/it-IT/Oggetti/Info/11757"
       ],
       "project_key": "url:5482c5d58b132f8d",
-      "procedure_status": "Archiviata, Conclusa"
+      "procedure_status": "Conclusa, Archiviata"
     },
     {
       "source": "mase_provvedimenti",
@@ -12075,6 +12148,37 @@
       ],
       "project_key": "url:a7720b3562302a2b",
       "procedure_status": "Istruttoria tecnica CTPNRR-PNIEC"
+    },
+    {
+      "source": "mase_provvedimenti",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Provvedimento Unico in materia Ambientale (PNIEC-PNRR): Progetto per la realizzazione di un impianto fotovoltaico in area industriale, connesso alla RTN, della potenza nominale di 41,590 MWp, sito nel comune di Tarquinia (VT) e delle relative opere di conn",
+      "proponent": "Rosa del Deserto 1 S.r.l.",
+      "region": "Lazio",
+      "province": "RM",
+      "municipalities": "Tarquinia, Civitavecchia",
+      "project_type": "Provvedimento Unico in materia Ambientale (PNIEC-PNRR)",
+      "power_mw": 41.59,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6639",
+      "updated_at": "2026-12-10T15:25:44.954688",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase_provvedimenti"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Provvedimento Unico in materia Ambientale (PNIEC-PNRR): Progetto per la realizzazione di un impianto fotovoltaico in area industriale, connesso alla RTN, della potenza nominale di 41,590 MWp, sito nel comune di Tarquinia (VT) e delle relative opere di conn"
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6639"
+      ],
+      "project_key": "url:7dfa89c9dced19e0"
     },
     {
       "source": "sistema_puglia_energia",
@@ -15900,6 +16004,37 @@
       "project_key": "url:3e3753276b0b1bfc"
     },
     {
+      "source": "mase_provvedimenti",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Valutazione Impatto Ambientale (PNIEC-PNRR): Impianto fotovoltaico denominato \"Casaccia\" di potenza di 31,968 MW da realizzarsi in località Casaccia nel comune di Roma e delle relative opere di connessione alla RTN. Codice pratica MYTERNA n. 202203369.",
+      "proponent": "SPV Tech S.r.l.",
+      "region": "Lazio",
+      "province": "RM",
+      "municipalities": "Roma",
+      "project_type": "Valutazione Impatto Ambientale (PNIEC-PNRR)",
+      "power_mw": 31.968,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6645",
+      "updated_at": "2026-12-10T15:25:44.954688",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase_provvedimenti"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Valutazione Impatto Ambientale (PNIEC-PNRR): Impianto fotovoltaico denominato \"Casaccia\" di potenza di 31,968 MW da realizzarsi in località Casaccia nel comune di Roma e delle relative opere di connessione alla RTN. Codice pratica MYTERNA n. 202203369."
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6645"
+      ],
+      "project_key": "url:81511ac047733c6f"
+    },
+    {
       "source": "mase",
       "source_group": "mase",
       "source_label": "MASE",
@@ -18289,7 +18424,7 @@
       "power_mw": 25.0,
       "status": "",
       "url": "https://regionelazio.app.box.com/v/VIA-108-2020",
-      "updated_at": "2026-12-04T14:41:16.966367",
+      "updated_at": "2026-12-10T15:11:06.626484",
       "numero_pratiche": 0,
       "is_terna": false,
       "is_punctual": true,
@@ -20841,7 +20976,7 @@
       "power_mw": 19.999,
       "status": "",
       "url": "https://regionelazio.app.box.com/v/VIA-012-2025",
-      "updated_at": "2026-12-04T14:41:16.966367",
+      "updated_at": "2026-12-10T15:11:06.626484",
       "numero_pratiche": 0,
       "is_terna": false,
       "is_punctual": true,
@@ -21961,6 +22096,37 @@
       "project_key": "url:4ec223d2cdbf8300"
     },
     {
+      "source": "mase_provvedimenti",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto per impianto agrivoltaico denominato \"Manimuzzi\" di potenza pari a 19,83 MWp e delle relative opere di connessione alla RTN da realizzarsi nei Comuni di Collepasso (LE) e Casarano (LE).",
+      "proponent": "EG ETRURIA S.r.l.",
+      "region": "Puglia",
+      "province": "LE",
+      "municipalities": "Collepasso",
+      "project_type": "Valutazione Impatto Ambientale (PNIEC-PNRR)",
+      "power_mw": 19.83,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6656",
+      "updated_at": "2026-12-10T15:25:44.954688",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase_provvedimenti"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto per impianto agrivoltaico denominato \"Manimuzzi\" di potenza pari a 19,83 MWp e delle relative opere di connessione alla RTN da realizzarsi nei Comuni di Collepasso (LE) e Casarano (LE)."
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6656"
+      ],
+      "project_key": "url:c91b2c61c386a58b"
+    },
+    {
       "source": "lombardia",
       "source_group": "lombardia",
       "source_label": "Lombardia",
@@ -22084,6 +22250,37 @@
         "https://viavas.regione.campania.it/opencms/opencms/VIAVAS/VIA_files_new/Progetti/prg_10183_prot_2026.631142_del_16-07-2026.via"
       ],
       "project_key": "url:b6990ca6ae873c0b"
+    },
+    {
+      "source": "mase",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Progetto di un impianto fotovoltaico denominato \"Chilivani\" della potenza nominale di 19,8 MWp e delle relative opere di connessione all RTN, da realizzarsi in località \"Campu de fora\", nella zona industriale Clilivani nel Comune di Ozieri (SS)",
+      "proponent": "Sarda Energy S.r.l.",
+      "region": "Sardegna",
+      "province": "SS",
+      "municipalities": "OZIERI",
+      "project_type": "Valutazione Impatto Ambientale (PNIEC-PNRR)",
+      "power_mw": 19.8,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11571",
+      "updated_at": "2026-05-01T19:20:36.387478",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Progetto di un impianto fotovoltaico denominato \"Chilivani\" della potenza nominale di 19,8 MWp e delle relative opere di connessione all RTN, da realizzarsi in località \"Campu de fora\", nella zona industriale Clilivani nel Comune di Ozieri (SS)"
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Oggetti/Info/11571"
+      ],
+      "project_key": "url:73d4fd323db19acd"
     },
     {
       "source": "emilia_romagna",
@@ -22301,8 +22498,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8680"
       ],
-      "project_key": "url:abedd9176ea57161",
-      "procedure_status": "Verifica amministrativa, Conclusa"
+      "project_key": "url:abedd9176ea57161"
     },
     {
       "source": "mase_provvedimenti",
@@ -22396,8 +22592,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8621"
       ],
-      "project_key": "url:a82fe0a8aa3fc343",
-      "procedure_status": "Conclusa"
+      "project_key": "url:a82fe0a8aa3fc343"
     },
     {
       "source": "Calabria",
@@ -22432,6 +22627,37 @@
         "https://www.regione.calabria.it/provvedimenti-regionali/provvedimento-autorizzatorio-unico-regionale-paur-ai-sensi-dellart-27bis-del-d-lgs-152-2006-e-s-m-i-relativo-al-progetto-di-costruzione-ed-esercizio-di-un-impianto-agrivoltaico/"
       ],
       "project_key": "url:332365d934b36197"
+    },
+    {
+      "source": "mase_provvedimenti",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto per la realizzazione di un impianto agrivoltaico e delle relative opere di connessione alla RTN, della potenza di 19,49 MW, da realizzarsi nel Comune di Venosa (PZ).",
+      "proponent": "MYT Renewables Development 5 S.r.l. (ex. METKA EGN Renewables Development Italy S.r.l.",
+      "region": "Basilicata",
+      "province": "PZ",
+      "municipalities": "Venosa",
+      "project_type": "Valutazione Impatto Ambientale (PNIEC-PNRR)",
+      "power_mw": 19.49,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6650",
+      "updated_at": "2026-12-10T15:25:44.954688",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase_provvedimenti"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto per la realizzazione di un impianto agrivoltaico e delle relative opere di connessione alla RTN, della potenza di 19,49 MW, da realizzarsi nel Comune di Venosa (PZ)."
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6650"
+      ],
+      "project_key": "url:ab1d47da2286838b"
     },
     {
       "source": "toscana",
@@ -22586,8 +22812,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8376"
       ],
-      "project_key": "url:60ea3b1a759497f8",
-      "procedure_status": "Conclusa"
+      "project_key": "url:60ea3b1a759497f8"
     },
     {
       "source": "lazio",
@@ -22773,8 +22998,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/9278"
       ],
-      "project_key": "url:c5b762245e8a5050",
-      "procedure_status": "Archiviata, Conclusa"
+      "project_key": "url:c5b762245e8a5050"
     },
     {
       "source": "lombardia",
@@ -22929,8 +23153,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8375"
       ],
-      "project_key": "url:4899ebcd0f32eab8",
-      "procedure_status": "Conclusa"
+      "project_key": "url:4899ebcd0f32eab8"
     },
     {
       "source": "Calabria",
@@ -23156,8 +23379,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8018"
       ],
-      "project_key": "url:825d32415b5135bf",
-      "procedure_status": "Istruttoria tecnica CTPNRR-PNIEC, Conclusa"
+      "project_key": "url:825d32415b5135bf"
     },
     {
       "source": "lombardia",
@@ -23438,8 +23660,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8347"
       ],
-      "project_key": "url:9c32f356c11adae9",
-      "procedure_status": "Archiviata, Conclusa"
+      "project_key": "url:9c32f356c11adae9"
     },
     {
       "source": "toscana",
@@ -23507,6 +23728,37 @@
       "project_key": "prj:2d2357c98ec2c3a9"
     },
     {
+      "source": "mase",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Progetto di un impianto agrivoltaico denominato \"Pianu 'e Monte\" della potenza nominale di 18,164 MWp e delle relative opere di connessione alla RTN da realizzarsi nel nel Comune di Sassari (SS).",
+      "proponent": "SARDEGNA GREEN 8 S.R.L",
+      "region": "Sardegna",
+      "province": "SS",
+      "municipalities": "SASSARI",
+      "project_type": "Valutazione Impatto Ambientale (PNIEC-PNRR)",
+      "power_mw": 18.164,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11546",
+      "updated_at": "2026-05-01T19:20:36.387478",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Progetto di un impianto agrivoltaico denominato \"Pianu 'e Monte\" della potenza nominale di 18,164 MWp e delle relative opere di connessione alla RTN da realizzarsi nel nel Comune di Sassari (SS)."
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Oggetti/Info/11546"
+      ],
+      "project_key": "url:d3dceae301a4bd7a"
+    },
+    {
       "source": "toscana_atos",
       "source_group": "toscana",
       "source_label": "Toscana",
@@ -23569,6 +23821,37 @@
       "project_key": "url:12a5b7876794218a"
     },
     {
+      "source": "Sardegna",
+      "source_group": "Sardegna",
+      "source_label": "Sardegna",
+      "title": "PAUR volontario - impianto agro fotovoltaico denominato “SERRAMANNA AGRIPV” località \"Fattoria del Re” nel Comune di Serramanna",
+      "proponent": "PV Mars S.r.l.",
+      "region": "Sardegna",
+      "province": "SU",
+      "municipalities": "Serramanna",
+      "project_type": "PAUR",
+      "power_mw": 18.011,
+      "status": "",
+      "url": "https://portal.sardegnasira.it/-/paur-volontario-impianto-agro-fotovoltaico-denominato-serramanna-agripv-localita-fattoria-del-re-nel-comune-di-serramanna",
+      "updated_at": "2026-12-10T15:12:55.322388",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "Sardegna"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "PAUR volontario - impianto agro fotovoltaico denominato “SERRAMANNA AGRIPV” località \"Fattoria del Re” nel Comune di Serramanna"
+      ],
+      "_dedupe_urls": [
+        "https://portal.sardegnasira.it/-/paur-volontario-impianto-agro-fotovoltaico-denominato-serramanna-agripv-localita-fattoria-del-re-nel-comune-di-serramanna"
+      ],
+      "project_key": "prj:e0583a57a7983d3b"
+    },
+    {
       "source": "mase",
       "source_group": "mase",
       "source_label": "MASE",
@@ -23597,8 +23880,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8424"
       ],
-      "project_key": "url:3cf00dca0c207341",
-      "procedure_status": "Conclusa, Archiviata, In attesa parere altra Amministrazione"
+      "project_key": "url:3cf00dca0c207341"
     },
     {
       "source": "Basilicata",
@@ -23942,8 +24224,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/11402"
       ],
-      "project_key": "url:fec3cce525c18126",
-      "procedure_status": "Istruttoria tecnica CTPNRR-PNIEC"
+      "project_key": "url:fec3cce525c18126"
     },
     {
       "source": "Calabria",
@@ -24417,6 +24698,37 @@
       "project_key": "prj:954f0cc2f6f377cd"
     },
     {
+      "source": "mase",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Progetto di un impianto agrivoltaico da 17 MWp denominato \"sa Uppere\" e delle relative opere di connessione alla RTN, da realizzarsi nel comune di Ozieri (SS)",
+      "proponent": "FISANUGREEN S.R.L",
+      "region": "Sardegna",
+      "province": "SS",
+      "municipalities": "OZIERI",
+      "project_type": "Valutazione Impatto Ambientale (PNIEC-PNRR)",
+      "power_mw": 17.0,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11848",
+      "updated_at": "2026-05-01T19:20:36.387478",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Progetto di un impianto agrivoltaico da 17 MWp denominato \"sa Uppere\" e delle relative opere di connessione alla RTN, da realizzarsi nel comune di Ozieri (SS)"
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Oggetti/Info/11848"
+      ],
+      "project_key": "url:114e0b54987972d4"
+    },
+    {
       "source": "Sardegna",
       "source_group": "Sardegna",
       "source_label": "Sardegna",
@@ -24570,8 +24882,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8263"
       ],
-      "project_key": "url:98576e8a62eb2ce6",
-      "procedure_status": "Archiviata, Conclusa"
+      "project_key": "url:98576e8a62eb2ce6"
     },
     {
       "source": "emilia_romagna",
@@ -25171,7 +25482,6 @@
         "https://www.sistema.puglia.it/portal/page/portal/SistemaPuglia/DettaglioInfo?id=63446"
       ],
       "project_key": "url:b606c3b5ad4de15f",
-      "procedure_status": "Istruttoria tecnica CTPNRR-PNIEC, Conclusa",
       "_project_key_previous_run": "url:b606c3b5ad4de15f"
     },
     {
@@ -25358,8 +25668,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8274"
       ],
-      "project_key": "url:4358db3c5f30ffea",
-      "procedure_status": "Conclusa"
+      "project_key": "url:4358db3c5f30ffea"
     },
     {
       "source": "lazio",
@@ -26230,8 +26539,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8409"
       ],
-      "project_key": "url:989bde8da3d002e5",
-      "procedure_status": "Verifica amministrativa, Conclusa"
+      "project_key": "url:989bde8da3d002e5"
     },
     {
       "source": "lombardia",
@@ -26386,8 +26694,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8394"
       ],
-      "project_key": "url:aa61ca1e19b1985c",
-      "procedure_status": "Conclusa"
+      "project_key": "url:aa61ca1e19b1985c"
     },
     {
       "source": "lombardia",
@@ -26511,8 +26818,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/8133"
       ],
-      "project_key": "url:985e4183d1e45ebe",
-      "procedure_status": "Conclusa"
+      "project_key": "url:985e4183d1e45ebe"
     },
     {
       "source": "sicilia",
@@ -30916,7 +31222,7 @@
       "power_mw": 8.619,
       "status": "",
       "url": "https://regionelazio.box.com/v/VIA-130-2020",
-      "updated_at": "2026-12-04T14:41:16.966367",
+      "updated_at": "2026-12-10T15:11:06.626484",
       "numero_pratiche": 0,
       "is_terna": false,
       "is_punctual": true,
@@ -31257,7 +31563,7 @@
       "power_mw": 8.208,
       "status": "",
       "url": "https://regionelazio.app.box.com/v/VIA-044-2022",
-      "updated_at": "2026-12-04T14:41:16.966367",
+      "updated_at": "2026-12-10T15:11:06.626484",
       "numero_pratiche": 0,
       "is_terna": false,
       "is_punctual": true,
@@ -34296,7 +34602,7 @@
       "power_mw": 6.004,
       "status": "",
       "url": "https://regionelazio.app.box.com/v/VIA-015-2024",
-      "updated_at": "2026-12-04T14:41:16.966367",
+      "updated_at": "2026-12-10T15:11:06.626484",
       "numero_pratiche": 0,
       "is_terna": false,
       "is_punctual": true,
@@ -38837,7 +39143,7 @@
       "_merged_sources": [
         "lazio"
       ],
-      "_dedupe_group_size": 6,
+      "_dedupe_group_size": 7,
       "_dedupe_titles": [
         "Realizzazione Impianto fotovoltaico da 3 MWp in loc. Strada Provinciale - Volta Determinazione n. G10024 del 07/09/2016"
       ],
@@ -38847,7 +39153,8 @@
         "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=105",
         "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=106",
         "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=107",
-        "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=108"
+        "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=108",
+        "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=109"
       ],
       "project_key": "prj:53ae9fef06b4cf3c"
     },
@@ -43684,13 +43991,14 @@
       "_merged_sources": [
         "lazio"
       ],
-      "_dedupe_group_size": 6,
+      "_dedupe_group_size": 7,
       "_dedupe_titles": [
         "Realizzazione di una piattaforma di recupero materie post-consumo per la plastica proveniente da raccolta differenziata e realizzazione di un impianto fotovoltaico da 43,2 KWp in loc. Fontignani Via del Ponte Malnome Determinazione n. G11246 del 07/08/2017 - Rinviato a V.I.A."
       ],
       "_dedupe_urls": [
         "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=100",
         "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=101",
+        "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=102",
         "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=96",
         "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=97",
         "https://www.regione.lazio.it/imprese/tutela-ambientale-difesa-suolo/valutazione-impatto-ambientale-progetti?pagina=98",
@@ -47832,6 +48140,37 @@
       "project_key": "url:f1e6c7c063c0cead"
     },
     {
+      "source": "mase_provvedimenti",
+      "source_group": "mase",
+      "source_label": "MASE",
+      "title": "Provvedimento Unico in materia Ambientale (PNIEC-PNRR): Progetto per la realizzazione e l' esercizio di un impianto agrovoltaico e delle opere strettamente necessarie, denominato \"Mezzaricotta\", ubicato nei Comuni di Crotone e Scandale (KR).",
+      "proponent": "Mezzaricotta Energia S.r.l.",
+      "region": "Calabria",
+      "province": "KR",
+      "municipalities": "Crotone, Scandale",
+      "project_type": "Provvedimento Unico in materia Ambientale (PNIEC-PNRR)",
+      "power_mw": null,
+      "status": "",
+      "url": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6644",
+      "updated_at": "2026-12-10T15:25:44.954688",
+      "numero_pratiche": 0,
+      "is_terna": false,
+      "is_punctual": true,
+      "province_deduced": false,
+      "municipalities_deduced": false,
+      "_merged_sources": [
+        "mase_provvedimenti"
+      ],
+      "_dedupe_group_size": 1,
+      "_dedupe_titles": [
+        "Provvedimento Unico in materia Ambientale (PNIEC-PNRR): Progetto per la realizzazione e l' esercizio di un impianto agrovoltaico e delle opere strettamente necessarie, denominato \"Mezzaricotta\", ubicato nei Comuni di Crotone e Scandale (KR)."
+      ],
+      "_dedupe_urls": [
+        "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioUltimiProvvedimenti/6644"
+      ],
+      "project_key": "url:2d906a3c947fd0d1"
+    },
+    {
       "source": "piemonte",
       "source_group": "piemonte",
       "source_label": "Piemonte",
@@ -48449,8 +48788,7 @@
       "_dedupe_urls": [
         "https://va.mite.gov.it/it-IT/Oggetti/Info/11908"
       ],
-      "project_key": "src:d8a969356e3db2b1",
-      "procedure_status": "Archiviata"
+      "project_key": "src:d8a969356e3db2b1"
     },
     {
       "source": "emilia_romagna",
@@ -51911,19 +52249,19 @@
     }
   ],
   "data_quality": {
-    "generated_at": "2026-12-04T16:06:02",
+    "generated_at": "2026-12-10T16:26:50",
     "input_file": "reports\\site\\data.json",
-    "records_before": 2309,
-    "records_after": 1903,
-    "merged_or_removed": 406,
-    "accepted_pairs": 687,
-    "rejected_pairs": 2167,
+    "records_before": 2322,
+    "records_after": 1910,
+    "merged_or_removed": 412,
+    "accepted_pairs": 703,
+    "rejected_pairs": 2171,
     "field_repairs": 75,
     "manual_actions": 14,
     "manual_proponent_overrides": 10,
     "manual_excluded_records": 4,
-    "suspicious_rows": 9,
-    "top_projects_excluded_suspicious": 9,
+    "suspicious_rows": 10,
+    "top_projects_excluded_suspicious": 10,
     "project_key_splits": 342,
     "project_key_conflict_groups": 73,
     "version": "v16",
@@ -51945,13 +52283,13 @@
       "bad_proponent_values_are_cleared": true
     },
     "mase_proponent_enrichment": {
-      "generated_at": "2026-12-04T16:06:15",
+      "generated_at": "2026-12-10T16:27:03",
       "targets": 0,
       "recovered": 0,
       "failed": 0,
       "still_missing": 0,
       "audit": "reports\\mase_proponent_enrichment.csv"
     },
-    "derived_fields_rebuilt_at": "2026-12-04T18:18:47"
+    "derived_fields_rebuilt_at": "2026-12-10T17:23:57"
   }
 }
