@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T15:38:35+01:00",
+  "generated_at": "2026-12-22T10:17:14+01:00",
   "mode": "due",
-  "duration_seconds": 791.4,
+  "duration_seconds": 801.2,
   "outcome": "partial",
   "canonical": {
     "projects": 51,
@@ -11,23 +11,23 @@
     "version": "0.5.0"
   },
   "institutional": {
-    "due": 21,
-    "executed": 21,
-    "findings": 277,
-    "new_or_changed": 18,
-    "errors": 2,
+    "due": 20,
+    "executed": 20,
+    "findings": 403,
+    "new_or_changed": 180,
+    "errors": 3,
     "data_health": {
       "channel_or_market_only": 4,
-      "project_data": 10,
-      "empty_success": 5,
-      "error": 2
+      "project_data": 9,
+      "empty_success": 4,
+      "error": 3
     }
   },
   "company": {
     "due": 56,
     "executed": 56,
     "findings": 94,
-    "new_or_changed": 32,
+    "new_or_changed": 20,
     "errors": 2
   },
   "execution_queue": {
@@ -35,13 +35,14 @@
     "open_scope_count": 72
   },
   "digest": {
-    "events": 50,
-    "actionable_events": 48,
-    "non_actionable_events": 2,
+    "events": 200,
+    "actionable_events": 199,
+    "non_actionable_events": 1,
     "action_types": {
-      "canonical_update_review": 16,
-      "company_project_signal": 15,
-      "company_network_update": 17
+      "canonical_update_review": 179,
+      "company_project_signal": 10,
+      "discovery_refresh_review": 1,
+      "company_network_update": 9
     }
   },
   "guard": "Review-only: raw finding e digest non modificano automaticamente il canonico. Uno scope esecutivo si chiude solo con evidenza project-specific A1/A2."
