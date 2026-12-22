@@ -358,6 +358,8 @@ class ToscanaAtosCollector(BaseCollector):
             timeout=REQUEST_TIMEOUT,
         )
         initial.raise_for_status()
+        if "offline.php" in initial.url:     # the site redirects every page there when it is down
+            raise RuntimeError("ATOS: sito offline (offline.php)")
 
         payload = [
             ("n_page", "1"),

@@ -979,6 +979,10 @@ class SardegnaCollector(BaseCollector):
                 value = re.sub(r"\s+per\s+la\s+quale.*$", "", value, flags=re.IGNORECASE)
                 value = self._clean_text(value).strip(" .,:;")
 
+                # «dalla società proponente nel mese di dicembre 2026» is a date, not a company
+                if re.match(r"(?:nel\s+mese|in\s+data|entro|dal\s+\d|il\s+\d)\b", value, flags=re.IGNORECASE):
+                    continue
+
                 if 2 <= len(value) <= 180:
                     return value
 

@@ -270,6 +270,28 @@ def html_record_table(title: str, records: list[dict[str, Any]], max_rows: int =
     """
 
 
+def unread_sources(path: Path) -> list[dict[str, Any]]:
+    """Sources that gave no data in the last run (written by app/main.py), with the last good reading."""
+    try:
+        status = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    return [{"source": k, **v} for k, v in sorted(status.items()) if isinstance(v, dict) and not v.get("ok")]
+
+
+def html_unread_sources(rows: list[dict[str, Any]]) -> str:
+    if not rows:
+        return ""
+    body = "".join(
+        f"<tr><td>{esc(r['source'])}</td><td>{esc(r.get('reason') or 'n/d')}</td>"
+        f"<td>{esc('/'.join(reversed((r.get('last_ok') or '')[:10].split('-'))) or 'non nota')}</td></tr>" for r in rows)
+    return (f"<section><h2>Fonti non lette in questo aggiornamento ({len(rows)})</h2>"
+            "<p class=\"small\">I progetti di queste fonti restano nel radar con gli ultimi dati letti: "
+            "novità e modifiche successive a quella data non ci sono.</p>"
+            "<table><thead><tr><th>Fonte</th><th>Motivo</th><th>Ultima lettura riuscita</th></tr></thead>"
+            f"<tbody>{body}</tbody></table></section>")
+
+
 def html_changed_table(changed: list[dict[str, Any]], max_rows: int = 500) -> str:
     if not changed:
         return "<h2>Record modificati</h2><p>Nessun record.</p>"
@@ -484,6 +506,7 @@ ul {{
     </p>
   </section>
 
+  {html_unread_sources(result.get("unread_sources", []))}
   <section>{html_progress_table(result.get("progress", []), result.get("progress_note", ""))}</section>
   <section>{html_progress_table(result.get("realized", []), REALIZED_NOTE, "Progetti realizzati")}</section>
   <section>{html_record_table("Nuovi progetti", added)}</section>
@@ -588,13 +611,14 @@ def write_json(path: Path, result: dict[str, Any], since: str = "") -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
-def _generated_at(path: Path) -> str:
+def _generated_at(path: Path, full: bool = False) -> str:
     try:
         data = json.loads(path.read_text(encoding="utf-8-sig"))
     except (OSError, ValueError):
         return ""
     summary = data.get("summary") if isinstance(data, dict) else None
-    return clean((summary or {}).get("generated_at"))[:10]
+    value = clean((summary or {}).get("generated_at"))
+    return value if full else value[:10]
 
 
 def main() -> int:
@@ -604,6 +628,7 @@ def main() -> int:
     parser.add_argument("--out-html", required=True)
     parser.add_argument("--out-csv", required=True)
     parser.add_argument("--out-json", help="news for the dashboard «La mia zona» (docs/changes_latest.json)")
+    parser.add_argument("--source-status", default="data/source_status.json", help="outcome of each source, from the pipeline")
     parser.add_argument("--no-signals", action="store_true", help="skip the «avanzamenti verso il cantiere» section")
     args = parser.parse_args()
 
@@ -615,11 +640,13 @@ def main() -> int:
         try:
             sys.path.insert(0, str(Path(__file__).resolve().parent))
             from pv_signals import progress
-            rows, result["progress_note"] = progress(new_records)
+            rows, result["progress_note"] = progress(new_records, _generated_at(Path(args.old), full=True))
             result["realized"] = [r for r in rows if r.get("kind") == "realizzato"]
             result["progress"] = [r for r in rows if r.get("kind") != "realizzato"]
         except Exception as exc:  # the report must come out anyway
             result["progress"], result["progress_note"] = [], f"Segnali di cantiere non disponibili ({exc})"[:200]
+
+    result["unread_sources"] = unread_sources(Path(args.source_status))
 
     html_path = Path(args.out_html)
     csv_path = Path(args.out_csv)
@@ -639,6 +666,7 @@ def main() -> int:
     print(f"removed: {len(result['removed'])}")
     print(f"progress: {len(result.get('progress', []))}")
     print(f"realized: {len(result.get('realized', []))}")
+    print(f"unread_sources: {', '.join(r['source'] for r in result['unread_sources']) or 'nessuna'}")
     print(f"html: {html_path}")
     print(f"csv: {csv_path}")
 

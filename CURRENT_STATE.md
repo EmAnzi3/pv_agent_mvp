@@ -75,3 +75,9 @@ Il vecchio host `www.sistemapiemonte.it` ha mostrato un failure DNS durante il r
 ## Aggiornamento automatico del codice nei run locali (23/11/2026)
 
 - `aggiorna_dashboard_senza_docker.bat` e `aggiorna_wind_radar.bat` chiamano `scripts\pull_before_run.bat` all'avvio: pull solo se non ci sono modifiche locali in sospeso, altrimenti avviso e pausa. `analizza_fonti_locali.bat` faceva già `git pull --ff-only`.
+
+## Stato fonti e ricontrollo schede (22/12/2026)
+
+- Toscana ATOS offline alla fonte (verificato il 22/12/2026 da GitHub e da un PC in Italia). Nessun intervento sul codice: riprende da solo quando il sito torna.
+- `app/main.py` scrive l'esito di ogni fonte in `data/source_status.json`; il report FV elenca quelle non lette. Zero progetti restituiti vale come «non letta».
+- Code notturne: `queue --fill-refresh 10` riserva 10 posti al ricontrollo delle schede dei progetti vicini al cantiere e gli assegna quelli liberi.

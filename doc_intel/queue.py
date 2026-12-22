@@ -73,12 +73,21 @@ def _load(path: Path) -> dict:
         return {}
 
 
+def near_site(mem: Path, state_prefix: str = "") -> set[str]:
+    """Projects close to the building site (readiness Alta / Media): their cards are re-checked first."""
+    rd = _load(mem / "readiness" / f"{state_prefix}index.json").get("projects") or {}
+    return {k for k, v in rd.items() if isinstance(v, dict) and v.get("level") in ("Alta", "Media")}
+
+
 def plan(data_json: str | Path, memory_dir: str | Path, max_items: int = 35, mode: str = "both",
          retry_days: int = 14, today: date | None = None, record: bool = True,
-         local: bool = False, region: str | None = None, state_prefix: str = "") -> list[dict[str, Any]]:
+         local: bool = False, region: str | None = None, state_prefix: str = "",
+         fill_refresh: int | None = None) -> list[dict[str, Any]]:
     """Return up to ``max_items`` records to analyse: [{url, project_key, reason, power_mw}].
 
-    mode: 'new' (only projects never seen before), 'backlog' (only older ones), 'both', 'refresh'."""
+    mode: 'new' (only projects never seen before), 'backlog' (only older ones), 'both', 'refresh'.
+    fill_refresh=N (mode 'both'): N places are kept for re-checking the cards of near-site projects, and any
+    place left free by new and backlog projects goes to re-checks too (near-site first, then oldest check)."""
     today = today or date.today()
     mem = Path(memory_dir)
     # the wind census keeps its own queue state (state_prefix='wind_'), so the two batches never edit the same file
@@ -121,7 +130,8 @@ def plan(data_json: str | Path, memory_dir: str | Path, max_items: int = 35, mod
         (new if is_new and not first_run else backlog).append({**item, "reason": "new" if is_new and not first_run else "backlog"})
     # records may carry a queue priority (wind census: FER X, post-VIA, onshore first); then highest power
     backlog.sort(key=lambda x: (-(x.get("priority") or 0), -(x["power_mw"] or 0)))
-    refresh.sort(key=lambda x: attempts.get(x["project_key"], {}).get("last") or "")
+    near = near_site(mem, state_prefix)
+    refresh.sort(key=lambda x: (x["project_key"] not in near, attempts.get(x["project_key"], {}).get("last") or ""))
     chosen: list[dict] = []
     if mode in ("new", "both"):
         chosen += new
@@ -129,6 +139,10 @@ def plan(data_json: str | Path, memory_dir: str | Path, max_items: int = 35, mod
         chosen += backlog
     if mode == "refresh":
         chosen += refresh
+    if mode == "both" and fill_refresh is not None:
+        kept = min(fill_refresh, sum(1 for x in refresh if x["project_key"] in near), max_items)
+        chosen = chosen[:max_items - kept]
+        chosen += refresh[:max_items - len(chosen)]
     chosen = chosen[:max_items]
     if record:
         for it in chosen:

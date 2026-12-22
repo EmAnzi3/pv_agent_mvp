@@ -17,6 +17,7 @@ from app.collectors.sistema_puglia_energia import SistemaPugliaEnergiaCollector
 from app.collectors.lazio import LazioCollector
 from app.collectors.sardegna import SardegnaCollector
 from app.collectors.toscana import ToscanaCollector
+from app.source_status import readable, record as record_source
 from app.collectors.toscana_atos import ToscanaAtosCollector
 from app.collectors.piemonte import PiemonteCollector
 from app.collectors.campania import CampaniaCollector
@@ -132,6 +133,15 @@ def clean_debug_dirs_only() -> None:
             logger.warning("Impossibile eliminare cartella debug %s: %s", item, exc)
 
 
+def note_source(source: str, items: int, error: str = "") -> None:
+    """Outcome of the source for the change report; never stops the run."""
+    try:
+        if not record_source(source, items, error)["ok"]:
+            logger.warning("Fonte non letta: %s (%s). Restano i dati precedenti.", source, error or "nessun progetto")
+    except OSError as exc:
+        logger.warning("Stato fonte non salvato: %s", exc)
+
+
 def run_once() -> None:
     clean_reports_dir()
     init_db()
@@ -153,12 +163,15 @@ def run_once() -> None:
                 results = collector.fetch()
             except Exception as exc:
                 failed_collectors.append(collector.source_name)
+                note_source(collector.source_name, 0, readable(exc))
                 logger.exception(
                     "Collector %s fallito: %s. La pipeline prosegue con le altre fonti.",
                     collector.source_name,
                     exc,
                 )
                 continue
+
+            note_source(collector.source_name, len(results))
 
             try:
                 summary = pipeline.process_collector_results(

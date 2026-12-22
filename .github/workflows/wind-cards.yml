@@ -52,11 +52,11 @@ jobs:
           IN_MODE: ${{ inputs.mode }}
           IN_REGION: ${{ inputs.region }}
         run: |
-          MODE=both; MAX=40; RETRY=14   # 40 a night: backlog closed in about three weeks (same 5 in parallel, so MASE load per minute is unchanged)
+          MODE=both; MAX=40; RETRY=14; FILL=10   # new and backlog first; 10 places (and the free ones) re-check cards, near-site first
           if [ "$EVENT" = "schedule" ] && [ "$SCHED" = "30 3 * * 0" ]; then MODE=refresh; MAX=30; RETRY=6; fi
           if [ "$EVENT" = "workflow_dispatch" ]; then MODE="${IN_MODE:-both}"; MAX="${IN_MAX:-40}"; fi
           if [ ! -f .mem/wind/census.json ]; then echo "count=0" >> "$GITHUB_OUTPUT"; echo "::warning title=wind-cards::census not built yet"; exit 0; fi
-          python -m doc_intel queue --data .mem/wind/census.json --memory .mem --state-prefix wind_ --max "$MAX" --mode "$MODE" --retry-days "$RETRY" --region "${IN_REGION:-}" --github-output "$GITHUB_OUTPUT"
+          python -m doc_intel queue --data .mem/wind/census.json --memory .mem --state-prefix wind_ --max "$MAX" --mode "$MODE" --retry-days "$RETRY" --fill-refresh "$FILL" --region "${IN_REGION:-}" --github-output "$GITHUB_OUTPUT"
           python -m doc_intel queue-status --data .mem/wind/census.json --memory .mem
       - name: Save queue state
         run: |
