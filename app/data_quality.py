@@ -369,7 +369,7 @@ _POWER_NUMBER_RE = r"\d+(?:[\.,'â€™]\d+)*(?:[\.,]\d+)?"
 
 # V10: fonti per cui il titolo procedurale Ã¨ considerato piÃ¹ affidabile
 # del campo estratto quando c'Ã¨ una discordanza esplicita e verificabile.
-TRUST_TITLE_MW_SOURCES = {"emilia_romagna", "emilia romagna"}
+TRUST_TITLE_MW_SOURCES = {"emilia_romagna", "emilia romagna", "sardegna"}
 TRUST_TITLE_PROVINCE_SOURCES = {"lazio"}
 
 
@@ -577,6 +577,10 @@ def bad_proponent_reason(value: Any) -> str:
         flags=re.IGNORECASE,
     ):
         return "date_only"
+
+    # «presentata dalla società proponente nel mese di dicembre 2026»: a date phrase read as a company
+    if re.fullmatch(r"(?:nel mese di|in data|entro il|dal|il)\b.{0,40}\d{4}", cleaned, flags=re.IGNORECASE):
+        return "date_phrase"
 
     if re.fullmatch(r"[0-9\s./:-]+", cleaned):
         return "numeric_only"
@@ -931,6 +935,41 @@ def same_plant_cross_source(a: dict[str, Any], b: dict[str, Any], ca: dict[str, 
     return bool(ca["province_norm"]) and ca["province_norm"] == cb["province_norm"]
 
 
+QUOTED_NAME_RE = re.compile(r"[\"“”«]\s*([^\"“”«»]{2,60}?)\s*[\"“”»]")
+NAME_NOISE_RE = re.compile(r"\b(impianto|agro|agri|foto|fotovoltaico|agrofotovoltaico|agrivoltaico|agrovoltaico|agrifv|fv|denominato|progetto)\b")
+
+
+def quoted_plant_name(title: str) -> str:
+    """'Verifica - Impianto "Agrofotovoltaico ORI 1" ...' and '... denominato "ORI 1", ...' -> 'ori 1'."""
+    m = QUOTED_NAME_RE.search(title or "")
+    return " ".join(NAME_NOISE_RE.sub(" ", norm_text(m.group(1))).split()) if m else ""
+
+
+def same_plant_sardegna(a: dict[str, Any], b: dict[str, Any], ca: dict[str, Any], cb: dict[str, Any]) -> bool:
+    """The Sardegna portal lists one plant as a notice (page and documents) and as a row of the project search
+    (no page of its own), or publishes a second notice for it. The database keeps rows already read, so the
+    merge done by the collector is not enough. Same power (to 0.05%) and:
+    - notice + search row: same plant name, or same company in a shared municipality;
+    - two notices: same plant name and same company."""
+    if ca["source_norm"] != "sardegna" or cb["source_norm"] != "sardegna" or ca["mw"] is None or cb["mw"] is None:
+        return False
+    if abs(ca["mw"] - cb["mw"]) > max(0.002, 0.0005 * max(ca["mw"], cb["mw"])):
+        return False
+    na, nb = quoted_plant_name(ca["title"]), quoted_plant_name(cb["title"])
+    if na and nb and na != nb:
+        return False
+    pa, pb = (proponent_compact(c["proponent"].split("%")[0]) for c in (ca, cb))
+    if pa and pb and pa != pb:
+        return False
+    same_name, same_company = bool(na) and na == nb, bool(pa) and pa == pb
+    notice_a, notice_b = "/-/" in ca["url"], "/-/" in cb["url"]
+    if notice_a and notice_b:
+        return same_name and same_company
+    if not (notice_a or notice_b):
+        return False
+    return same_name or (same_company and bool(_places(a, ca) & _places(b, cb)))
+
+
 def should_merge(a: dict[str, Any], b: dict[str, Any]) -> tuple[bool, str, int]:
     ca = canonical_record(a)
     cb = canonical_record(b)
@@ -1033,6 +1072,8 @@ def should_merge(a: dict[str, Any], b: dict[str, Any]) -> tuple[bool, str, int]:
         return True, "+".join(reasons), score
     if not ca["is_terna_aggregate"] and same_plant_cross_source(a, b, ca, cb):
         return True, "+".join(reasons + ["same_plant_cross_source"]), max(score, 75)
+    if same_plant_sardegna(a, b, ca, cb):
+        return True, "+".join(reasons + ["same_plant_sardegna"]), max(score, 75)
     if ca["title_norm"] and ca["title_norm"] == cb["title_norm"] and score >= 75:
         return True, "+".join(reasons), score
     if (
@@ -1154,9 +1195,15 @@ def enforce_unique_project_keys(rows: list[dict[str, Any]]) -> tuple[list[dict[s
 
 
 
+def search_row_without_page(row: dict[str, Any]) -> bool:
+    """Sardegna: the row of the project search; the notice of the same plant, with page and documents, comes first."""
+    c = canonical_record(row)
+    return c["source_norm"] == "sardegna" and "/-/" not in c["url"]
+
+
 def merge_group(rows: list[dict[str, Any]]) -> dict[str, Any]:
     # V17: the preferred source (see source_rank) gives the record its address and fields; the others fill gaps
-    ordered = sorted(rows, key=lambda r: (source_rank(r), -completeness_score(r)))
+    ordered = sorted(rows, key=lambda r: (source_rank(r), search_row_without_page(r), -completeness_score(r)))
     base = ordered[0].copy()
     for row in ordered:
         for k, v in row.items():
@@ -1190,6 +1237,16 @@ def merge_group(rows: list[dict[str, Any]]) -> dict[str, Any]:
         mw_values = [canonical_record(base)["mw"]]          # the preferred source's own value, not a mix
     if mw_values:
         set_field_if_present(base, MW_FIELDS, Counter(round(x, 3) for x in mw_values).most_common(1)[0][0])
+    if len(rows) > 1 and all(c["source_norm"] == "sardegna" for c in canonicals):
+        places: dict[str, str] = {}                        # the search row lists all the municipalities
+        for row in ordered:
+            raw = row.get("municipalities") or ""
+            for x in (raw if isinstance(raw, list) else re.split(r"[,;/]", str(raw))):
+                x = str(x).strip()
+                if x:
+                    places.setdefault(normalize_municipality(x), x.title() if x.isupper() else x)
+        if places:
+            base["municipalities"] = ", ".join(places.values())
     base["_merged_sources"] = list(dict.fromkeys(c["source"] for c in canonicals if c["source"]))
     base["_dedupe_group_size"] = len(rows)
     base["_dedupe_titles"] = sorted({c["title"] for c in canonicals if c["title"]})[:10]
@@ -1226,6 +1283,9 @@ def build_candidate_pairs(rows: list[dict[str, Any]]) -> set[tuple[int, int]]:
         # similarity or conflicts.
         if "mase" in c["source_norm"] and c["mw"] is not None and c["province_norm"]:
             blocks[f"mase_cross_source_mw_prov:{c['province_norm']}:{round(c['mw'], 3)}"].append(i)
+
+        if c["source_norm"] == "sardegna" and c["mw"] is not None:
+            blocks[f"sardegna_mw:{round(c['mw'], 1)}"].append(i)
 
         tokens = sorted(title_tokens(c["title"]))
         if len(tokens) >= 3:

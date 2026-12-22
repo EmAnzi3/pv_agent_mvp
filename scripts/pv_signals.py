@@ -2,8 +2,9 @@
 
 The PV report compares the published docs/data.json with the new one. The site signals (priority from
 readiness, FER X, EPC found in the documents, press news) live on the memory branch doc-intel-state and
-change every night, so they are compared at the same two moments: the state of the memory branch when
-docs/data.json was last published (git log) and its state now. Nothing is stored locally; if GitHub is
+change every night, so they are compared at the same two moments: the state of the memory branch when the
+previous docs/data.json was generated and its state now. (Not when it was committed: publishing days after
+the run, or just before the next one, left a gap whose signals were never reported.) Nothing is stored locally; if GitHub is
 not reachable the section is left out with a note.
 """
 from __future__ import annotations
@@ -12,6 +13,7 @@ import json
 import subprocess
 import time
 import urllib.request
+from datetime import datetime, timezone
 from typing import Any
 
 REPO = "EmAnzi3/pv_agent_mvp"
@@ -54,6 +56,21 @@ def last_publish(path: str = "docs/data.json") -> str | None:
         return r.stdout.strip() or None
     except Exception:
         return None
+
+
+def as_utc(local: str) -> str | None:
+    """'2026-12-10 16:26:50' (clock of the PC in Italy) -> '2026-12-10T15:26:50Z'."""
+    try:
+        t = datetime.fromisoformat(str(local).strip())
+    except ValueError:
+        return None
+    if t.tzinfo is None:
+        try:
+            from zoneinfo import ZoneInfo
+            t = t.replace(tzinfo=ZoneInfo("Europe/Rome"))
+        except Exception:            # Windows without tzdata: the PC clock is the Italian one
+            t = t.astimezone()
+    return t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def snapshot(state: dict) -> dict:
@@ -105,9 +122,9 @@ def compare(prev: dict, cur: dict) -> dict[str, list[dict]]:
     return out
 
 
-def progress(new_records: list[dict]) -> tuple[list[dict], str]:
+def progress(new_records: list[dict], old_generated_at: str | None = None) -> tuple[list[dict], str]:
     """Rows for the report (record + changes), sorted by MW, and a note on the comparison window."""
-    since = last_publish()
+    since = as_utc(old_generated_at or "") or last_publish()
     try:
         cur = snapshot(memory_state())
         prev = snapshot(memory_state(since)) if since else {}
@@ -119,4 +136,4 @@ def progress(new_records: list[dict]) -> tuple[list[dict], str]:
     rows = [{"record": by_key[k], "diffs": ch, "kind": "realizzato" if ch[0]["label"] == REALIZED else "avanzamento"}
             for k, ch in compare(prev, cur).items() if k in by_key]
     rows.sort(key=lambda r: -float(r["record"].get("power_mw") or 0))
-    return rows, f"Rispetto alla pubblicazione del {since[8:10]}/{since[5:7]}/{since[:4]}: priorità cantiere salita, FER X, EPC trovato nei documenti, nuove notizie di stampa."
+    return rows, f"Rispetto all'aggiornamento del {since[8:10]}/{since[5:7]}/{since[:4]}: priorità cantiere salita, FER X, EPC trovato nei documenti, nuove notizie di stampa."

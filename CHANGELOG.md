@@ -4,6 +4,11 @@ Formato consigliato: voci brevi, orientate a cosa cambia per il progetto.
 
 ## Unreleased
 
+- 2026-12-22 — Avanzamenti FV: il confronto parte dalla data dei dati precedenti (`generated_at`), non dal commit che li ha pubblicati; pubblicando giorni dopo il run gli avanzamenti andavano persi (report del 10 e 21/12 a zero). `docs/changes_latest.json` ricalcolato dal 04/12: 40 avanzamenti, 3 realizzati, 23 nuovi.
+- 2026-12-22 — Sardegna: doppioni uniti anche nella pulizia dei dati (`app/data_quality.py`), perché il database conserva le righe già lette: ORI 1, Inconel Sassari, Mores Tre Monti e i due avvisi di San Marco (Alghero). Una data («nel mese di dicembre 2026») non è più letta come proponente. Potenza dal titolo quando l'avviso viene rinominato (Green and Blue Saccheddu: 23,09 MW, era 19,78).
+- 2026-12-22 — Schede: ogni notte 10 posti FV e 10 eolici (più quelli liberi) ricontrollano le schede già fatte, prima i progetti vicini al cantiere.
+- 2026-12-22 — Report FV: sezione «Fonti non lette in questo aggiornamento» con la data dell'ultima lettura riuscita (`data/source_status.json`, locale). Toscana ATOS risponde «Siamo temporaneamente offline»: i 250 impianti restano nel radar con gli ultimi dati letti.
+
 - 2026-11-27 — Sardegna: lo stesso impianto presente sia tra gli avvisi sia nella ricerca progetti non genera più due record (es. «ORI 1» 44,7426 MWp; Inconel, Sassari, 24,893 MWp). Serve stessa potenza più un altro indizio (nome dell'impianto, proponente o un comune); la riga della ricerca completa i campi vuoti dell'avviso (proponente, comuni, provincia) e viene scartata. Al primo aggiornamento il report segnerà le righe doppie come rimosse.
 
 - 2026-11-27 — Report cambiamenti FV: i titoli delle sezioni «Avanzamenti verso il cantiere» e «Progetti realizzati» mostravano il link dell'ultimo progetto della tabella (variabile sovrascritta nel ciclo). Sardegna: proponente letto anche con forma societaria troncata nell'avviso («proposto dalla Società CCEN ORISTANO 1 S.r., denominato…» → «CCEN ORISTANO 1 S.r.l.»); il testo libero dopo «dalla Società» si ferma a «denominato» / «con sede».
