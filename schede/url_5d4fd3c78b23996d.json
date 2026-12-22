@@ -5,14 +5,14 @@
  "title": "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto di un impianto agro-fotovoltaico denominato \"Demetra - Kore\" di potenza 60,3 MW e relative opere di connessione alla RTN da realizzarsi nei comuni di Carlentini (SR) e Melilli (SR).",
  "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9841",
  "source": "mase",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "sintesi": [
   {
    "key": "potenza",
    "label": "Potenza",
    "status": "verificato",
    "value": "60,3 MW",
-   "sub": null,
+   "sub": "Suddivisa in 3 lotti",
    "source": {
     "document": "titolo del procedimento",
     "url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9841",
@@ -36,7 +36,7 @@
    "label": "Superficie complessiva",
    "value": "89,8 ha",
    "status": "da verificare",
-   "sub": "Valore più ricorrente negli elaborati; altri valori: 80,5 ha (3), 69,351 ha (3), 170 ha (2)",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 80,5 ha (3), 69,351 ha (3), 170 ha (3)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1456487",
     "page": 5,
@@ -48,8 +48,8 @@
    "key": "pannelli",
    "label": "Superficie coperta dai pannelli",
    "value": "29 ha",
-   "status": "da documenti",
-   "sub": "32% dell'area",
+   "status": "da verificare",
+   "sub": "32% dell'area · Valore più ricorrente negli elaborati; altri valori: 26,3 ha (1)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/870596",
     "page": 154,
@@ -75,7 +75,7 @@
    "label": "Durata cantiere",
    "value": "18 mesi",
    "status": "da verificare",
-   "sub": "Valore più ricorrente negli elaborati; altri valori: 12 mesi (1)",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 12 mesi (1), 8 mesi (1)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1456487",
     "page": 15,
@@ -94,7 +94,7 @@
   "coordinate": {
    "lat": 37.25229,
    "lon": 14.97528,
-   "tipo": "coordinate del sito dichiarate negli elaborati (10 riferimenti concordi)",
+   "tipo": "coordinate del sito dichiarate negli elaborati (12 riferimenti concordi)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/870595",
     "page": 5,
@@ -123,8 +123,7 @@
    "name": "RWE Renewables Italia S.r.l.",
    "kind": "società",
    "roles": [
-    "Proponente",
-    "Geologo"
+    "Proponente"
    ],
    "vat": null,
    "vat_group": false,
@@ -135,7 +134,7 @@
     {
      "type": "PEC",
      "value": "rwerenewablesitaliasrl@legalmail.it",
-     "occurrences": 89,
+     "occurrences": 142,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/870541",
       "page": 1,
@@ -186,6 +185,17 @@
       "document": "PVDEKO-S12.01-00 Carta forestale delle aree boscate LR 16_96",
       "excerpt": "L P.IVA/C.F. 06400370968 L PEC: rwerenewabiesiteliasri@legalmaii.it"
      }
+    },
+    {
+     "type": "E-mail",
+     "value": "rwerenevablesitaliasri@legalmaii.it",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/870623",
+      "page": 1,
+      "document": "PVDEKO-P12.01-00 Inquadramento territoriale CTR",
+      "excerpt": "P.IVAIC.F. 06400370968 PEC: rwerenevablesitaliasri@legalmaii.it"
+     }
     }
    ],
    "source": {
@@ -194,10 +204,10 @@
    }
   },
   {
-   "name": "Arch.Fasano Ciro",
-   "kind": "persona",
+   "name": "Helios S.r.l.",
+   "kind": "società",
    "roles": [
-    "Progettista"
+    "Geologo"
    ],
    "vat": null,
    "vat_group": false,
@@ -206,10 +216,10 @@
    "office": null,
    "contacts": [],
    "source": {
-    "url": "https://va.mite.gov.it/File/Documento/870561",
-    "page": 1,
-    "document": "PVDEKO-S38.03-00 Carta_Idrogeologica",
-    "excerpt": "Progettista: Arch.Fasano Ciro"
+    "url": "https://va.mite.gov.it/File/Documento/1307513",
+    "page": 2,
+    "document": "Integrazioni del 06/08/2025 Appendice F - Relazione Geologica",
+    "excerpt": "Relazione Geologica HELIOS SRL"
    }
   },
   {
@@ -244,6 +254,25 @@
    }
   },
   {
+   "name": "Arch.Fasano Ciro",
+   "kind": "persona",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/870561",
+    "page": 1,
+    "document": "PVDEKO-S38.03-00 Carta_Idrogeologica",
+    "excerpt": "Progettista: Arch.Fasano Ciro"
+   }
+  },
+  {
    "name": "Horus S.r.l.",
    "kind": "società",
    "roles": [
@@ -260,37 +289,6 @@
     "page": 1,
     "document": "Integrazioni de 20/06/2024 - Relazione archeologica (VPIA)",
     "excerpt": "Progettazione:"
-   }
-  },
-  {
-   "name": "Dott. Domenico La Ferla",
-   "kind": "persona",
-   "roles": [
-    "Geologo"
-   ],
-   "vat": null,
-   "vat_group": false,
-   "verified": false,
-   "esecuzione": null,
-   "office": null,
-   "contacts": [
-    {
-     "type": "E-mail",
-     "value": "domenicolaferla@tin.it",
-     "occurrences": 2,
-     "source": {
-      "url": "https://va.mite.gov.it/File/Documento/870595",
-      "page": 2,
-      "document": "PVDEKO-S05.01-00 Relazione Idraulica",
-      "excerpt": "Ufficio C.da Mostringiano s.n.c. 96010 Priolo Gargallo (SR) e-mail: domenicolaferla@tin.it cell. 339.2135785"
-     }
-    }
-   ],
-   "source": {
-    "url": "https://va.mite.gov.it/File/Documento/870595",
-    "page": 32,
-    "document": "PVDEKO-S05.01-00 Relazione Idraulica",
-    "excerpt": "IL GEOLOGO"
    }
   }
  ],
@@ -520,7 +518,7 @@
   "duration": {
    "text": "18 mesi",
    "status": "da verificare",
-   "hint": "Valore più ricorrente negli elaborati; altri valori: 10 giorni (1), 12 mesi (1)",
+   "hint": "Valore più ricorrente negli elaborati; altri valori: 10 giorni (1), 12 mesi (1), 8 mesi (1)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1456487",
     "page": 15,
@@ -545,9 +543,9 @@
  },
  "documentazione": {
   "documenti": 269,
-  "pagine": 2036,
+  "pagine": 2846,
   "completa": false,
-  "da_leggere": 149
+  "da_leggere": 30
  },
  "confronto": [
   {
@@ -582,6 +580,10 @@
    "reason": "valori diversi negli elaborati"
   },
   {
+   "label": "Superficie coperta dai pannelli",
+   "reason": "valori diversi negli elaborati"
+  },
+  {
    "label": "Pali da infiggere (tracker)",
    "reason": "valori diversi negli elaborati"
   },
@@ -591,7 +593,7 @@
   },
   {
    "label": "Recapiti",
-   "reason": "635 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "680 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
