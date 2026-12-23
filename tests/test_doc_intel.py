@@ -751,6 +751,46 @@ class MemoryAndDeletion(unittest.TestCase):
             self.assertEqual(d2["acquisition"]["states"], {"reused": 4})   # 4 distinct URLs, 5 references
             self.assertEqual(len(d2["facts"]), len(d1["facts"]))  # dossier rebuilt from memory
 
+    def test_only_a_few_maps_are_downloaded_and_the_cap_leaves_work_to_do(self):
+        from unittest import mock
+        titles = {U + "11": "20 - Elaborati di Progetto - Carta dei vincoli dell'area",
+                  U + "12": "20 - Elaborati di Progetto - Relazione generale",
+                  U + "13": "20 - Elaborati di Progetto - Carta con localizzazione georeferenziata",
+                  U + "21": "99 - Altra Documentazione - Quadro economico"}
+        original = MaseAdapter.discover
+
+        def discover(ad, identity):
+            disc = original(ad, identity)
+            for doc in disc.documents:
+                doc.title = titles.get(doc.url, doc.title)
+            return disc
+        with mock.patch.object(MaseAdapter, "discover", discover), tempfile.TemporaryDirectory() as d:
+            s1 = FakeSession(dict(self.pdfs))
+            d1 = self._run(d, s1, max_maps=1)
+            self.assertNotIn(U + "11", s1.calls)                 # the map without the position is not requested
+            self.assertIn(U + "13", s1.calls)
+            self.assertGreaterEqual(d1["acquisition"]["skipped_by_title"], 1)
+            # maps already read keep their facts, at no request, even if no new map is allowed
+            s2 = FakeSession(dict(self.pdfs))
+            d2 = self._run(d, s2, max_maps=0)
+            self.assertEqual((s2.calls, len(d2["facts"])), ([], len(d1["facts"])))
+        with mock.patch.object(MaseAdapter, "discover", discover), tempfile.TemporaryDirectory() as d:
+            d3 = self._run(d, FakeSession(dict(self.pdfs)), max_maps=0, max_docs=1)
+            self.assertGreaterEqual(d3["acquisition"].get("deferred_by_deadline", 0), 1)   # queue: "incomplete"
+
+    def test_thematic_map_titles(self):
+        from doc_intel.pipeline import is_thematic_map, map_rank
+        for t in ("12 - Studio Preliminare Ambientale - Carta degli Habitat", "20 - Elaborati di Progetto - PAI Carta dei dissesti",
+                  "20 - Elaborati di Progetto - Piano Paesaggistico - Carta dei  ...", "20 - Elaborati di Progetto - Vincolo Idrogeologico",
+                  "12 - Studio Preliminare Ambientale - Uso del suolo", "RS06EPD0012A0 CARTA DEI VINCOLI"):
+            self.assertTrue(is_thematic_map(t), t)
+        for t in ("07 - Sintesi non Tecnica - Sintesi non tecnica", "20 - Elaborati di Progetto - Relazione geologica e carta geomorfologica",
+                  "20 - Elaborati di Progetto - Cronoprogramma", "99 - Altra Documentazione - Carta d'identità",
+                  "21 - Documentazione Tecnico-Ambientale - Relazione paesaggistica", "20 - Elaborati di Progetto - Piano particellare",
+                  "20 - Elaborati di Progetto - Richiesta svincolo Vincolo Idrogeologico"):
+            self.assertFalse(is_thematic_map(t), t)
+        self.assertLess(map_rank("x - Carta con localizzazione georeferenziata"), map_rank("x - Carta degli habitat"))
+
     def test_reanalyse_extracts_again_even_if_bytes_unchanged(self):
         with tempfile.TemporaryDirectory() as d:
             self._run(d, FakeSession(dict(self.pdfs)))

@@ -4,6 +4,8 @@ Formato consigliato: voci brevi, orientate a cosa cambia per il progetto.
 
 ## Unreleased
 
+- 2026-12-23 — Run locali sulla Sicilia (SI-VVI): delle carte tematiche (habitat, PAI, vincoli, paesaggio) se ne leggono al massimo 2 per progetto, prima quelle georeferenziate; il 23/12 erano 65 documenti su 150 e circa l'80% dei MB. Tetti invariati (3 progetti e 150 documenti al giorno). Le carte già lette restano nella scheda. I documenti rimasti fuori dal tetto ora risultano «da leggere» e il progetto riprende al run successivo (prima restavano indietro senza segnalazione).
+
 - 2026-12-22 — Avanzamenti FV: il confronto parte dalla data dei dati precedenti (`generated_at`), non dal commit che li ha pubblicati; pubblicando giorni dopo il run gli avanzamenti andavano persi (report del 10 e 21/12 a zero). `docs/changes_latest.json` ricalcolato dal 04/12: 40 avanzamenti, 3 realizzati, 23 nuovi.
 - 2026-12-22 — Sardegna: doppioni uniti anche nella pulizia dei dati (`app/data_quality.py`), perché il database conserva le righe già lette: ORI 1, Inconel Sassari, Mores Tre Monti e i due avvisi di San Marco (Alghero). Una data («nel mese di dicembre 2026») non è più letta come proponente. Potenza dal titolo quando l'avviso viene rinominato (Green and Blue Saccheddu: 23,09 MW, era 19,78).
 - 2026-12-22 — Schede: ogni notte 10 posti FV e 10 eolici (più quelli liberi) ricontrollano le schede già fatte, prima i progetti vicini al cantiere.

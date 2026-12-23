@@ -47,6 +47,7 @@ def run(record_url: str, store_dir: str, data_json: str | None = None, ocr: bool
         registry: str | None = None, registry_client=None,
         time_budget_s: float | None = None, get_html: Callable[[str], str] | None = None,
         skip_titles: str | None = None, max_new_docs: int | None = None, skip_zip_drawings: bool = False,
+        max_maps: int | None = None,
         fetcher: Fetcher | None = None, log: Callable[[str], None] = print) -> dict[str, Any]:
     t0 = time.time()
     store = Store(store_dir)
@@ -82,7 +83,22 @@ def run(record_url: str, store_dir: str, data_json: str | None = None, ocr: bool
         skipped_titles, docs = len(docs) - len(keep), keep
         if skipped_titles:
             log(f"[discover] {skipped_titles} elaborati grafici non scaricati")
+    skipped_maps = 0
+    if max_maps is not None:
+        # thematic maps (habitat, PAI, constraints...) weigh most of the download and say nothing about the works:
+        # only a few are read, for the position. Maps already analysed stay in: their facts cost no request.
+        mdocs = manifest.get("documents", {})
+        read = {d.url for d in docs if (mdocs.get(d.url, {}).get("processed") or {}).get("complete")}
+        maps = [d for d in docs if is_thematic_map(d.title)]
+        unread_maps = sorted((d for d in maps if d.url not in read), key=lambda d: map_rank(d.title))
+        room = max(0, max_maps - (len(maps) - len(unread_maps)))
+        drop = {d.url for d in unread_maps[room:]}
+        docs = [d for d in docs if d.url not in drop]
+        skipped_maps = len(drop)
+        if skipped_maps:
+            log(f"[discover] {skipped_maps} carte tematiche non scaricate")
     done_urls: set[str] = set()
+    over_cap = 0
     if max_docs:
         # portals with a daily cap: documents already analysed are reused WITHOUT any request, and the cap
         # applies to the documents still to read, so a large project advances run after run
@@ -93,6 +109,7 @@ def run(record_url: str, store_dir: str, data_json: str | None = None, ocr: bool
         if len(todo) > max_docs:
             # under a download cap the most informative documents go first (stable order otherwise)
             rank = lambda d: 0 if PRIORITY_DOCS.search(d.title or "") else 1
+            over_cap = len(todo) - max_docs
             todo = sorted(todo, key=rank)[:max_docs]
             log(f"[discover] limite documenti: {max_docs} nuovi (i piu' informativi per primi); "
                 f"{len(done_urls)} gia' letti riusati senza scaricarli")
@@ -242,7 +259,7 @@ def run(record_url: str, store_dir: str, data_json: str | None = None, ocr: bool
     sha_aliases: dict[str, list[str]] = {}
     inventory = []
     by_sha: dict[str, str] = {}
-    acq = {"skipped_by_title": skipped_titles, "declared_total": sum(p["declared"] or 0 for p in disc.procedures), "procedures": disc.procedures,
+    acq = {"skipped_by_title": skipped_titles + skipped_maps, "declared_total": sum(p["declared"] or 0 for p in disc.procedures), "procedures": disc.procedures,
            "discovery_errors": list(disc.errors), "info_links": identity.raw.get("info_links"),
            "references": len(disc.documents), "processed_references": len(docs), "download_failures": 0,
            "distinct_sha256": 0, "duplicate_references": 0, "pdf_files": 0, "pages_total": 0,
@@ -252,6 +269,8 @@ def run(record_url: str, store_dir: str, data_json: str | None = None, ocr: bool
            "facts_from_older_extractor": sum(1 for _, p_ in by_url.values()
                                              if p_ and p_.get("extractor_version") != EXTRACTOR_VERSION),
            "extractor_version": EXTRACTOR_VERSION}
+    if over_cap:                      # left out by the daily cap: the queue continues the project at the next run
+        acq["deferred_by_deadline"] = over_cap
     for ref, res, payload in results:
         entry = {"url": ref.url, "procedure_id": ref.procedure_id, "title": ref.title,
                  "index_page": ref.index_page, "index_date": ref.extra.get("index_date"),
@@ -347,6 +366,30 @@ def run(record_url: str, store_dir: str, data_json: str | None = None, ocr: bool
 
 
 PRIORITY_DOCS = re.compile(r"(?i)relazion|cron?o?\s*programma|sintesi|istanza|decreto|provvedimento|parere|determin|autorizzaz|computo|quadro\s+economico|preventivo")
+# thematic maps, by the document's own name (after the portal category «20 - Elaborati di Progetto - »)
+MAP_TITLES = re.compile(r"(?i)\bcarta\s+(?!d.?\s?identit|intestata|libera|semplice|bollata)|^PAI\b|\bmappa\b|\bmosaico\b|^natura\s+2000|"
+                        r"^piano\s+paesaggistico\b|^uso\s+del\s+suolo|^reticolo\s+idrografico|^vincolo\s+idrogeologico$|"
+                        r"^regimi\s+normativi|^corografia")
+MAP_NOT = re.compile(r"(?i)relazion|studio|valutazion|istanza|richiesta|parere|nulla\s*osta|autorizzaz|decreto|cron?o?\s*programma|sintesi")
+
+
+def _own_title(title: str | None) -> str:
+    return re.sub(r"^\d{2}\s+-\s+.+?\s+-\s+", "", title or "").strip()
+
+
+def is_thematic_map(title: str | None) -> bool:
+    t = _own_title(title)
+    return bool(MAP_TITLES.search(t)) and not MAP_NOT.search(t)
+
+
+def map_rank(title: str | None) -> int:
+    """Maps most likely to carry the plant's coordinates first; those of the grid connection last."""
+    t = _own_title(title).lower()
+    if re.search(r"opere\s+(?:di\s+)?(?:conness|rete)|cavidott|\brtn\b", t):
+        return 3
+    return 0 if re.search(r"georeferenz|localizzaz", t) else 1 if re.search(r"esposizion|pendenz|altimetr|impianto", t) else 2
+
+
 DRAWING_TITLES = (r"\btav(?:ola)?\.?\s*\d|\btav\b|planimetr|layout|elaborat\w*\s+grafic|sezion[ei]\b|prospett|ortofoto|"
                   r"inquadramento|particolar\w*\s+costruttiv|cartograf|fotoinserim|rendering|profil[oi]\s+longitudinal")
 SCHED_RE = re.compile(r"(?i)cron?o?\s*programma|gantt|diagramma\s+(?:dei\s+)?lavori|programma\s+(?:dei\s+)?lavori")

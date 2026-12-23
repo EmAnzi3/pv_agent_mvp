@@ -127,6 +127,11 @@ def _forget_attempt(store: Path, key: str, prefix: str = "") -> None:
 LIMITED_PORTALS = {"si-vvi.regione.sicilia.it": {"projects": 3, "docs": 150}}   # 3 projects from 2026-11-02 (a week without blocks); downloads cap unchanged
 
 
+# thematic maps read per project on those portals: on 2026-12-23 they were 65 of 150 documents and 80% of the
+# megabytes, while 22 of 24 Sicilian cards take the position from the reports
+MAPS_PER_PROJECT = 2
+
+
 def _quota_file(store: Path) -> Path:
     return store.parent / "portal_quota.json"
 
@@ -253,6 +258,7 @@ def main(data: str, max_items: int, budget_min: float, store_dir: str | None = N
                     workers=1 if limited else 3, registry="vies",
                     max_docs=left if limited else None,
                     skip_titles=DRAWING_TITLES if limited else None, skip_zip_drawings=True,
+                    max_maps=MAPS_PER_PROJECT if limited else None,
                     time_budget_s=budget_min * 60, reanalyse=recompute)
             if limited:
                 # only real downloads count (documents already read are reused without any request)
