@@ -5,14 +5,14 @@
  "title": "Impianto di produzione di energia elettrica da fonte eolica denominato \"Venusia\", costituito da 10 aerogeneratori, ciascuno di potenza pari a 4,5 MW, per una potenza complessiva di 45 MW.",
  "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7125",
  "source": "mase",
- "updated": "2026-11-22",
+ "updated": "2026-12-24",
  "sintesi": [
   {
    "key": "potenza",
    "label": "Potenza",
    "status": "da documenti",
    "value": "4,5 MW",
-   "sub": "Valore ricorrente negli elaborati (66 volte); il titolo riporta 45 MW (probabile refuso).",
+   "sub": "Valore ricorrente negli elaborati (70 volte); il titolo riporta 45 MW (probabile refuso).",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1297216",
     "page": 6,
@@ -60,13 +60,12 @@
   }
  ],
  "ubicazione": {
-  "regione": "Puglia",
-  "provincia": "TA",
+  "regione": "Basilicata",
+  "provincia": "PZ",
   "comuni": [
    "Venosa",
-   "Melfi",
-   "Rapolla",
-   "Maschito"
+   "Maschito",
+   "Melfi"
   ],
   "coordinate": {
    "lat": 40.92432,
@@ -154,7 +153,7 @@
     {
      "type": "PEC",
      "value": "rwerenewablesitaliasrl@legalmail.it",
-     "occurrences": 234,
+     "occurrences": 235,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/1363716",
       "page": 1,
@@ -454,12 +453,56 @@
  "esecuzione": null,
  "registro": null,
  "tempistica": {
-  "righe": [],
-  "durata_cantiere": "18 mesi (cronoprogramma)",
-  "autorizzazione": null,
-  "note": [
-   "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
+  "righe": [
+   {
+    "voce": "Atto autorizzativo",
+    "livello": "documentata",
+    "valore": "determinazione n. 27917/DICA del 12/10/2022",
+    "dettaglio": null,
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1452397",
+     "page": 2,
+     "document": "Allegato alla Comunicazione VA esito valutazione MASE_2026-0242782 - par_1157-ID_VIP13087-13089-13090_VO_signed-prot",
+     "excerpt": "- con determinazione della Presidenza del Consiglio dei Ministri n. 27917/DICA del 12/10/2022 è stata rilasciata, in favore della società RWE Renewables Italia S.r.l. (di seguito il proponente), giudizio"
+    }
+   },
+   {
+    "voce": "Inizio lavori",
+    "livello": "stimata",
+    "valore": "non prima di ottobre 2022",
+    "dettaglio": "non prima dell'atto autorizzativo; nessun termine di inizio letto negli atti",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/1452397",
+     "page": 2,
+     "document": "Allegato alla Comunicazione VA esito valutazione MASE_2026-0242782 - par_1157-ID_VIP13087-13089-13090_VO_signed-prot",
+     "excerpt": "- con determinazione della Presidenza del Consiglio dei Ministri n. 27917/DICA del 12/10/2022 è stata rilasciata, in favore della società RWE Renewables Italia S.r.l. (di seguito il proponente), giudizio"
+    }
+   },
+   {
+    "voce": "Fine lavori",
+    "livello": "stimata",
+    "valore": "non prima di marzo 2024",
+    "dettaglio": "inizio stimato + durata del cantiere: 18 mesi (cronoprogramma)",
+    "source": {
+     "url": "https://va.mite.gov.it/File/Documento/357720",
+     "page": 2,
+     "document": "Cronoprogramma",
+     "excerpt": ""
+    }
+   }
   ],
+  "durata_cantiere": "18 mesi (cronoprogramma)",
+  "autorizzazione": {
+   "atto": "determinazione n. 27917/DICA",
+   "data": "12/10/2022",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1452397",
+    "page": 2,
+    "document": "Allegato alla Comunicazione VA esito valutazione MASE_2026-0242782 - par_1157-ID_VIP13087-13089-13090_VO_signed-prot",
+    "excerpt": "- con determinazione della Presidenza del Consiglio dei Ministri n. 27917/DICA del 12/10/2022 è stata rilasciata, in favore della società RWE Renewables Italia S.r.l. (di seguito il proponente), giudizio"
+   }
+  },
+  "note": [],
   "legenda": {
    "documentata": "data scritta nei documenti",
    "prescritta": "termine imposto dall'atto, calcolato dalla sua data",
@@ -677,8 +720,8 @@
   "metodo": "diagramma vettoriale"
  },
  "documentazione": {
-  "documenti": 702,
-  "pagine": 10004,
+  "documenti": 714,
+  "pagine": 10039,
   "completa": true,
   "da_leggere": 0
  },
@@ -695,17 +738,17 @@
   },
   {
    "campo": "municipalities",
-   "valore_attuale": "",
-   "esito": "nuovo_verificato"
+   "valore_attuale": "VENOSA, RAPOLLA",
+   "esito": "conflittuale"
   },
   {
    "campo": "province",
-   "valore_attuale": "TA",
-   "esito": "non_determinabile"
+   "valore_attuale": "PZ",
+   "esito": "confermato"
   },
   {
    "campo": "region",
-   "valore_attuale": "Puglia",
+   "valore_attuale": "Basilicata",
    "esito": "non_determinabile"
   }
  ],
