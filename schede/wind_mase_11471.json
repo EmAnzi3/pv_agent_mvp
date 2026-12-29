@@ -5,7 +5,7 @@
  "title": "Progetto di un impianto eolico denominato \"San Severo Wind Farm\", costituito da 11 aerogeneratori di potenza nominale pari a 7,2 MW, per una potenza complessiva di 79,2 MW, da realizzarsi nei Comuni di San Severo (FG) e Foggia (FG), e delle relative opere di connessione alla RTN, ricadenti nei medesimi comuni.",
  "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/11471",
  "source": "mase",
- "updated": "2026-11-11",
+ "updated": "2026-12-29",
  "sintesi": [
   {
    "key": "potenza",
@@ -24,7 +24,7 @@
    "label": "Aerogeneratori",
    "value": "11",
    "status": "da documenti",
-   "sub": "7,20 MW ciascuno · altezza mozzo 114 m · diametro rotore 172 m · Valore prevalente negli elaborati; altri valori: 6 (8), 5 (3), 8 (1)",
+   "sub": "7,20 MW ciascuno · altezza mozzo 114 m · diametro rotore 172 m · Valore prevalente negli elaborati; altri valori: 6 (8), 101 (4), 5 (4)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1219348",
     "page": 7,
@@ -37,12 +37,12 @@
    "label": "Durata cantiere",
    "value": "24 mesi",
    "status": "da documenti",
-   "sub": null,
+   "sub": "Valore prevalente negli elaborati; altri valori: 17 mesi (4), 12 MESE (3), 19 MESE (3)",
    "source": {
-    "url": "https://va.mite.gov.it/File/Documento/1265684",
-    "page": 17,
-    "document": "Parere della Regione Puglia Dipartimento ambiente, paesaggio e qualità urbana Sezione Autorizzazioni Ambientali, in data 16/06/2025",
-    "excerpt": "Il requisito non è soddisfatto. Nella documentazione allegata sono indicati la durata complessiva e la stima dei tempi di esecuzione dei lavori, pari a 24 mesi. Inoltre, si specifica che si prevede di evitare l'avvio del"
+    "url": "https://va.mite.gov.it/File/Documento/1452459",
+    "page": 5,
+    "document": "Integrazioni del 06/11/2026 - ETC_SAN_REL_POLVERI - STIMA DELLE EMISSIONI DI POLVERI IN FASE DI CANTIERE",
+    "excerpt": "3.2 Cronoprogramma Il cronoprogramma di progetto (elaborato REL26) prevede 24 mesi complessivi; le lavorazioni che generano polveri si concentrano nei primi 17 mesi:"
    }
   }
  ],
@@ -54,9 +54,9 @@
    "Foggia"
   ],
   "coordinate": {
-   "lat": 41.58755,
-   "lon": 15.49839,
-   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (83 riferimenti concordi)",
+   "lat": 41.58592,
+   "lon": 15.50101,
+   "tipo": "posizione indicativa ricavata dalle coordinate negli elaborati (152 riferimenti concordi)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1219347",
     "page": 2,
@@ -64,10 +64,20 @@
     "excerpt": "Inquadramento Vincolistico"
    }
   },
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.58755,15.49839",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.58592,15.50101",
   "maps_precision": "coordinate",
   "mappa_ufficiale": null,
-  "connessione": null,
+  "connessione": {
+   "lat": 41.57714,
+   "lon": 15.47472,
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1452469",
+    "page": 66,
+    "document": "Integrazioni del 06/11/2026 - PIANO DI MONITORAGGIO AMBIENTALE",
+    "excerpt": "539.587"
+   },
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.57714,15.47472"
+  },
   "lotti": []
  },
  "soggetti": [
@@ -86,7 +96,7 @@
     {
      "type": "PEC",
      "value": "etcsanseverowindfarm@pec.it",
-     "occurrences": 690,
+     "occurrences": 1090,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/1219348",
       "page": 2,
@@ -123,13 +133,38 @@
    }
   }
  ],
- "altri_soggetti": [],
+ "altri_soggetti": [
+  {
+   "name": "Tozzi Green S.p.A.",
+   "kind": "società",
+   "roles": [],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [
+    {
+     "type": "E-mail",
+     "value": "lorenzofusco@gmail.com",
+     "occurrences": 1,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1452464",
+      "page": 315,
+      "document": "Integrazioni del 06/11/2026 - STUDIO DI INCIDENZA - VALUTAZIONE APPROPRIATA",
+      "excerpt": "Via Aldo Moro 1, Sessa Aurunca 81037 (CE) — lorenzofusco@gmail.com 315"
+     }
+    }
+   ],
+   "source": null
+  }
+ ],
  "stato": null,
  "esecuzione": null,
  "registro": null,
  "tempistica": {
   "righe": [],
-  "durata_cantiere": "24 mesi",
+  "durata_cantiere": "12 mesi (cronoprogramma)",
   "autorizzazione": null,
   "note": [
    "Nessun atto autorizzativo nei documenti analizzati: procedimento in corso o atto non pubblicato; le date di cantiere non sono stimabili."
@@ -141,20 +176,322 @@
   }
  },
  "cronoprogramma": {
-  "bars": [],
+  "bars": [
+   {
+    "name": "Esecuzione lavori",
+    "start": 0.39,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "24 mesi"
+   },
+   {
+    "name": "Area cabina utente e cabina di sezionamento 36 kV",
+    "start": 6.29,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "7 mesi"
+   },
+   {
+    "name": "Installazione apparecchiature elettriche",
+    "start": 6.29,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "6 mesi"
+   },
+   {
+    "name": "Stesura cavi 36 kV",
+    "start": 11.47,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Collegamento cavi",
+    "start": 11.47,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Completamento meccanico cabine",
+    "start": 11.47,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Area Campo Eolico",
+    "start": 0.39,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "18 mesi"
+   },
+   {
+    "name": "Accantieramento",
+    "start": 0.39,
+    "end": 2.32,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Preparazione stradale",
+    "start": 2.34,
+    "end": 8.24,
+    "level": 0,
+    "summary": false,
+    "duration": "6 mesi"
+   },
+   {
+    "name": "Preparazione piazzole",
+    "start": 2.34,
+    "end": 9.23,
+    "level": 0,
+    "summary": false,
+    "duration": "7 mesi"
+   },
+   {
+    "name": "Fondazioni aerogeneratori",
+    "start": 3.33,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "9 mesi"
+   },
+   {
+    "name": "Posa cavi elettrici",
+    "start": 11.47,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "6 mesi"
+   },
+   {
+    "name": "Installazione aerogeneratori",
+    "start": 11.47,
+    "end": 12.37,
+    "level": 0,
+    "summary": false,
+    "duration": "6 mesi"
+   },
+   {
+    "name": "Altra sezione del cronoprogramma (pag. 137)",
+    "separator": true,
+    "start": 0,
+    "end": 0,
+    "level": 0
+   },
+   {
+    "name": "Esecuzione lavori",
+    "start": 0.33,
+    "end": 12.25,
+    "level": 0,
+    "summary": false,
+    "duration": "24 mesi"
+   },
+   {
+    "name": "Area cabina utente e cabina di sezionamento 36 kV",
+    "start": 0.33,
+    "end": 1.31,
+    "level": 0,
+    "summary": false,
+    "duration": "7 mesi"
+   },
+   {
+    "name": "Stesura cavi 36 kV",
+    "start": 0.33,
+    "end": 1.31,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Collegamento cavi",
+    "start": 0.33,
+    "end": 1.31,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Completamento meccanico cabine",
+    "start": 0.33,
+    "end": 1.31,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Area Campo Eolico",
+    "start": 0.33,
+    "end": 6.28,
+    "level": 0,
+    "summary": false,
+    "duration": "18 mesi"
+   },
+   {
+    "name": "Posa cavi elettrici",
+    "start": 0.33,
+    "end": 5.29,
+    "level": 0,
+    "summary": false,
+    "duration": "6 mesi"
+   },
+   {
+    "name": "Installazione aerogeneratori",
+    "start": 0.33,
+    "end": 5.29,
+    "level": 0,
+    "summary": false,
+    "duration": "6 mesi"
+   },
+   {
+    "name": "Completamento meccanico cabine",
+    "start": 4.32,
+    "end": 6.28,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Commissioning e Avviamento",
+    "start": 5.31,
+    "end": 12.25,
+    "level": 0,
+    "summary": false,
+    "duration": "7 mesi"
+   },
+   {
+    "name": "Commissioning",
+    "start": 5.31,
+    "end": 8.29,
+    "level": 0,
+    "summary": false,
+    "duration": "4 mesi"
+   },
+   {
+    "name": "Stazione pronta per energizzazione",
+    "start": 6.31,
+    "end": 8.29,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Entrata in esercizio",
+    "start": 8.32,
+    "end": 10.3,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Completamento, collaudo e avviamento",
+    "start": 10.32,
+    "end": 12.25,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   },
+   {
+    "name": "Entrata in esercizio commerciale",
+    "start": 10.32,
+    "end": 12.25,
+    "level": 0,
+    "summary": false,
+    "duration": "2 mesi"
+   }
+  ],
   "unit": "month",
-  "months": 1,
-  "source": null,
-  "asse": null,
+  "months": 12.37,
+  "source": {
+   "url": "https://va.mite.gov.it/File/Documento/1452464",
+   "page": 112,
+   "document": "Integrazioni del 06/11/2026 - STUDIO DI INCIDENZA - VALUTAZIONE APPROPRIATA",
+   "excerpt": ""
+  },
+  "asse": {
+   "titolo": null,
+   "etichette": [
+    {
+     "label": "1",
+     "start": 0.0,
+     "end": 1.0
+    },
+    {
+     "label": "MESE 2",
+     "start": 1.0,
+     "end": 2.0
+    },
+    {
+     "label": "MESE 3",
+     "start": 2.0,
+     "end": 3.0
+    },
+    {
+     "label": "MESE 4",
+     "start": 3.0,
+     "end": 4.0
+    },
+    {
+     "label": "MESE 5",
+     "start": 4.0,
+     "end": 5.0
+    },
+    {
+     "label": "MESE 6",
+     "start": 5.0,
+     "end": 6.0
+    },
+    {
+     "label": "MESE 7",
+     "start": 6.0,
+     "end": 7.0
+    },
+    {
+     "label": "MESE 8",
+     "start": 7.0,
+     "end": 8.0
+    },
+    {
+     "label": "MESE 9",
+     "start": 8.0,
+     "end": 9.0
+    },
+    {
+     "label": "MESE 10",
+     "start": 9.0,
+     "end": 10.0
+    },
+    {
+     "label": "MESE 11",
+     "start": 10.0,
+     "end": 11.0
+    },
+    {
+     "label": "MESE 12",
+     "start": 11.0,
+     "end": 12.0
+    }
+   ],
+   "unita": "mesi"
+  },
   "duration": {
    "text": "24 mesi",
-   "status": "da verificare",
-   "hint": "Valore più ricorrente negli elaborati; altri valori: 1 mese (1)",
+   "status": "da documenti",
+   "hint": "Valore prevalente negli elaborati; altri valori: 17 mesi (4), 12 MESE (3), 19 MESE (3)",
    "source": {
-    "url": "https://va.mite.gov.it/File/Documento/1265684",
-    "page": 17,
-    "document": "Parere della Regione Puglia Dipartimento ambiente, paesaggio e qualità urbana Sezione Autorizzazioni Ambientali, in data 16/06/2025",
-    "excerpt": "Il requisito non è soddisfatto. Nella documentazione allegata sono indicati la durata complessiva e la stima dei tempi di esecuzione dei lavori, pari a 24 mesi. Inoltre, si specifica che si prevede di evitare l'avvio del"
+    "url": "https://va.mite.gov.it/File/Documento/1452459",
+    "page": 5,
+    "document": "Integrazioni del 06/11/2026 - ETC_SAN_REL_POLVERI - STIMA DELLE EMISSIONI DI POLVERI IN FASE DI CANTIERE",
+    "excerpt": "3.2 Cronoprogramma Il cronoprogramma di progetto (elaborato REL26) prevede 24 mesi complessivi; le lavorazioni che generano polveri si concentrano nei primi 17 mesi:"
    }
   },
   "milestones": [],
@@ -162,7 +499,7 @@
    "document": "Relazione Cronoprogramma",
    "url": "https://va.mite.gov.it/File/Documento/1219343"
   },
-  "note": "Le fasi del cronoprogramma non sono leggibili automaticamente (allegato in formato immagine o non presente). Il documento è indicato sotto.",
+  "note": null,
   "altri": [
    {
     "document": "Relazione Cronoprogramma",
@@ -170,11 +507,11 @@
    }
   ],
   "durate_fasi": [],
-  "metodo": null
+  "metodo": "diagramma vettoriale"
  },
  "documentazione": {
-  "documenti": 77,
-  "pagine": 1060,
+  "documenti": 134,
+  "pagine": 2387,
   "completa": true,
   "da_leggere": 0
  },
@@ -208,7 +545,7 @@
  "da_verificare": [
   {
    "label": "Recapiti",
-   "reason": "12 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "504 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
