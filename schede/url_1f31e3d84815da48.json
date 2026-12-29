@@ -5,7 +5,7 @@
  "title": "Valutazione Impatto Ambientale (PNIEC-PNRR): Progetto di un impianto agrivoltaico dalla potenza complessiva di 23,8 MW e delle relative opere di connessione alla RTN, da realizzarsi nei Comuni di San Vero Milis, Narbolia e Tramatza (OR).",
  "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/10218",
  "source": "mase",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sintesi": [
   {
    "key": "potenza",
@@ -34,14 +34,27 @@
   {
    "key": "area",
    "label": "Superficie complessiva",
-   "value": "35 ha",
+   "value": "35,72 ha",
+   "status": "da documenti",
+   "sub": "Valore prevalente negli elaborati; altri valori: 39 ha (1)",
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1464575",
+    "page": 4,
+    "document": "Allegato al Decreto Direttoriale - Parere MiC del 27/10/2026",
+    "excerpt": "“Spinarba” presso l’Azienda Agricola Guiso. L’impianto, articolato in 3 campi di potenza complessiva pari a 23,8 MW, occuperà complessivamente un’area di circa 35,72 ha di terreni agricoli e comporterà la posa in opera d"
+   }
+  },
+  {
+   "key": "pali",
+   "label": "Pali da infiggere (tracker)",
+   "value": "618",
    "status": "da documenti",
    "sub": null,
    "source": {
-    "url": "https://va.mite.gov.it/File/Documento/1464574",
-    "page": 7,
-    "document": "Allegato al Decreto Direttoriale - Parere CT PNRR-PNIEC del 16/04/2026",
-    "excerpt": "SS131 Occidentale Sarda (Carlo Felice), senza alcun attraversamento di centro abitato. La superficie complessiva dell’area di intervento è pari a circa 35 ha. In linea d’aria, l’area di intervento dista circa 2,5 km dal "
+    "url": "https://va.mite.gov.it/File/Documento/907278",
+    "page": 5,
+    "document": "Relazione di compatibilità idraulica",
+    "excerpt": "6. n. 3 Cabine ENEL (cabine di consegna); 7. n. 618 pali di fondazione (profilo “I”) e relative strutture di sostegno ad inseguimento monoassiale (trackers);"
    }
   },
   {
@@ -49,7 +62,7 @@
    "label": "Accumulo",
    "value": "55,932 MW",
    "status": "da verificare",
-   "sub": "Valore più ricorrente negli elaborati; altri valori: 12,5 MW (2), 34,315 MW (1)",
+   "sub": "Valore più ricorrente negli elaborati; altri valori: 34,315 MW (2), 12,5 MW (2), 160,745 MW (1)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1464574",
     "page": 20,
@@ -62,7 +75,7 @@
    "label": "Durata cantiere",
    "value": "41 settimane (circa 9 mesi)",
    "status": "da documenti",
-   "sub": "Valore prevalente negli elaborati; altri valori: 7 mesi (3), 12 mesi (1), 4 mesi (1)",
+   "sub": "Valore prevalente negli elaborati; altri valori: 7 mesi (6), 12 mesi (2), 4 mesi (2)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1464574",
     "page": 12,
@@ -80,9 +93,9 @@
    "Tramatza"
   ],
   "coordinate": {
-   "lat": 40.01476,
-   "lon": 8.62804,
-   "tipo": "coordinate del sito dichiarate negli elaborati (65 riferimenti concordi)",
+   "lat": 40.01482,
+   "lon": 8.62828,
+   "tipo": "coordinate del sito dichiarate negli elaborati (73 riferimenti concordi)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1052658",
     "page": 8,
@@ -90,7 +103,7 @@
     "excerpt": "2.2. LOCALIZZAZIONE CATASTALE E URBANISTICA L’area oggetto dell’intervento ha coordinate geografiche: Latitudine 40° 0'53.91\"N, Longitudine 8°37'44.35\"E, risulta classificato, in base al Piano Urbanistico Comunale (PUC) "
    }
   },
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.01476,8.62804",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.01482,8.62828",
   "maps_precision": "coordinate",
   "mappa_ufficiale": null,
   "connessione": null,
@@ -146,30 +159,11 @@
    }
   },
   {
-   "name": "Tavolo Tecnico Sorgenia Renewables S.p.A.",
+   "name": "Agreenpower S.r.l.",
    "kind": "società",
    "roles": [
     "Progettista"
    ],
-   "vat": null,
-   "vat_group": false,
-   "verified": false,
-   "esecuzione": null,
-   "office": null,
-   "contacts": [],
-   "source": {
-    "url": "https://va.mite.gov.it/File/Documento/1052650",
-    "page": 34,
-    "document": "Integrazioni del 11/04/2024 - Relazione tecnica illustrativa",
-    "excerpt": "Si riporta di seguito un cenno alle opere di connessione elettrica lato Utente, in attesa di ricevere la progettazione definitiva dal capofila del Tavolo Tecnico Sorgenia Renewables S.p.A."
-   }
-  }
- ],
- "altri_soggetti": [
-  {
-   "name": "Agreenpower S.r.l.",
-   "kind": "società",
-   "roles": [],
    "vat": "03968630925",
    "vat_group": false,
    "verified": true,
@@ -179,7 +173,7 @@
     {
      "type": "PEC",
      "value": "rinnovabili@pec.agreenpower.it",
-     "occurrences": 9,
+     "occurrences": 16,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/907304",
       "page": 11,
@@ -200,10 +194,33 @@
     }
    ],
    "source": {
-    "document": "registro europeo VIES",
-    "url": "https://ec.europa.eu/taxation_customs/vies/"
+    "url": "https://va.mite.gov.it/File/Documento/1052666",
+    "page": 6,
+    "document": "Integrazioni del 11/04/2024 - Analisi delle ricadute socio-occupazionali",
+    "excerpt": "In particolare, la progettazione e sviluppo dell’iter autorizzativo vede coinvolta la società AGREENPOWER S.r.l. di Serramanna (SU) e i suoi tecnici e progettisti ed esperti aventi studi professionali in Padova, ing. Gio"
    }
   },
+  {
+   "name": "Tavolo Tecnico Sorgenia Renewables S.p.A.",
+   "kind": "società",
+   "roles": [
+    "Progettista"
+   ],
+   "vat": null,
+   "vat_group": false,
+   "verified": false,
+   "esecuzione": null,
+   "office": null,
+   "contacts": [],
+   "source": {
+    "url": "https://va.mite.gov.it/File/Documento/1052650",
+    "page": 34,
+    "document": "Integrazioni del 11/04/2024 - Relazione tecnica illustrativa",
+    "excerpt": "Si riporta di seguito un cenno alle opere di connessione elettrica lato Utente, in attesa di ricevere la progettazione definitiva dal capofila del Tavolo Tecnico Sorgenia Renewables S.p.A."
+   }
+  }
+ ],
+ "altri_soggetti": [
   {
    "name": "Ing. Giuseppe Pili",
    "kind": "persona",
@@ -756,7 +773,7 @@
   "duration": {
    "text": "41 settimane (circa 9 mesi)",
    "status": "da documenti",
-   "hint": "Valore prevalente negli elaborati; altri valori: 7 mesi (3), 12 mesi (1), 2 mesi (1)",
+   "hint": "Valore prevalente negli elaborati; altri valori: 7 mesi (6), 12 mesi (2), 2 mesi (2)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/1464574",
     "page": 12,
@@ -789,9 +806,9 @@
  },
  "documentazione": {
   "documenti": 168,
-  "pagine": 1581,
-  "completa": false,
-  "da_leggere": 48
+  "pagine": 2574,
+  "completa": true,
+  "da_leggere": 0
  },
  "confronto": [
   {
@@ -827,7 +844,7 @@
   },
   {
    "label": "Recapiti",
-   "reason": "8 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "20 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
