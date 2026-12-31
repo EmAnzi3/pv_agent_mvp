@@ -5,7 +5,7 @@
  "title": "Progetto di un impianto eolico composto da 11 aerogeneratori di potenza pari a 6,6 MW, per un potenza complessiva pari a 72,6 MW, e delle relative opere di connessione alla RTN, da realizzarsi nei Comuni di Montemilone (PZ) e di Venosa (PZ).",
  "source_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/7854",
  "source": "mase",
- "updated": "2026-11-14",
+ "updated": "2026-12-31",
  "sintesi": [
   {
    "key": "potenza",
@@ -24,7 +24,7 @@
    "label": "Aerogeneratori",
    "value": "11",
    "status": "da documenti",
-   "sub": "6,60 MW ciascuno · altezza mozzo 122,5 m · diametro rotore 155 m · Valore prevalente negli elaborati; altri valori: 10 (46), 7 (20), 12 (9)",
+   "sub": "6,60 MW ciascuno · altezza mozzo 122,5 m · diametro rotore 155 m · Valore prevalente negli elaborati; altri valori: 10 (52), 7 (22), 12 (11)",
    "source": {
     "url": "https://va.mite.gov.it/File/Documento/517970",
     "page": 2,
@@ -68,9 +68,9 @@
   "coordinate": {
    "lat": 41.06131,
    "lon": 15.93719,
-   "tipo": "baricentro dell'impianto dichiarato negli elaborati (180 riferimenti concordi)",
+   "tipo": "baricentro dell'impianto dichiarato negli elaborati (183 riferimenti concordi)",
    "source": {
-    "url": "https://va.mite.gov.it/File/Documento/485690",
+    "url": "https://va.mite.gov.it/File/Documento/485634",
     "page": 8,
     "document": "PIANO_DI_UTILIZZO_E_CARATTERIZZAZIONE_AMBIENTALE",
     "excerpt": "Ofanto. Le sue coordinate geografiche baricentriche approssimative sono espresse nel sistema di riferimento WGS 84: Lat. 41.061306°; Long. 15.937195°; ad una quota media di circa 300 m s.l.m.."
@@ -83,7 +83,7 @@
    "lat": 40.99688,
    "lon": 15.90151,
    "source": {
-    "url": "https://va.mite.gov.it/File/Documento/485690",
+    "url": "https://va.mite.gov.it/File/Documento/485634",
     "page": 10,
     "document": "PIANO_DI_UTILIZZO_E_CARATTERIZZAZIONE_AMBIENTALE",
     "excerpt": "Montemilone 40.996877°"
@@ -108,7 +108,7 @@
     {
      "type": "PEC",
      "value": "postmaster@pec.nausicaa-srl.it",
-     "occurrences": 244,
+     "occurrences": 262,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/719487",
       "page": 1,
@@ -248,7 +248,7 @@
      "value": "info@deltaohm.com",
      "occurrences": 20,
      "source": {
-      "url": "https://va.mite.gov.it/File/Documento/485699",
+      "url": "https://va.mite.gov.it/File/Documento/485643",
       "page": 22,
       "document": "Relazione_Previsionale_impatto_acustico",
       "excerpt": "Fax 0039-049635596 di Taratura e-mail: info@deltaohm.com"
@@ -259,7 +259,7 @@
      "value": "049897715",
      "occurrences": 6,
      "source": {
-      "url": "https://va.mite.gov.it/File/Documento/485699",
+      "url": "https://va.mite.gov.it/File/Documento/485643",
       "page": 22,
       "document": "Relazione_Previsionale_impatto_acustico",
       "excerpt": "35030 Caselle di Selvazzano (PD) Laboratorio Accreditato Athy yw LAT N° 124 Tel. 0039-0498977150 ."
@@ -281,12 +281,23 @@
     {
      "type": "PEC",
      "value": "giglioenergysrl@pec.it",
-     "occurrences": 2,
+     "occurrences": 6,
      "source": {
       "url": "https://va.mite.gov.it/File/Documento/504511",
       "page": 1,
       "document": "Osservazioni della Società Giglio Energy S.r.l. in data 08/06/2021",
       "excerpt": "Sede legale : Via del Seminario Maggiore n 115 - 85100 Potenza (PZ) - Italia PEC : giglioenergysrl@pec.it - C.F. e P IVA 02096090762"
+     }
+    },
+    {
+     "type": "Telefono",
+     "value": "0971283416",
+     "occurrences": 4,
+     "source": {
+      "url": "https://va.mite.gov.it/File/Documento/1454940",
+      "page": 12,
+      "document": "Osservazioni del Sig. Marco Caminiti, in qualità di legale rappresentante della Giglio Energy S.r.l., in data 17/11/2026",
+      "excerpt": "Tel. +39 0971 283416 - PEC: giglioenergysrl@pec.it - C.F. e P IVA 02096090762"
      }
     }
    ],
@@ -320,7 +331,7 @@
  "stato": {
   "level": "date_superate",
   "label": "Date di progetto superate: verificare lo stato",
-  "reason": "Avvio previsto il 14/02/2018, ma l'iter è proseguito; ultimo documento o atto del 19/10/2026: probabile slittamento, non ancora realizzato o in corso."
+  "reason": "Avvio previsto il 14/02/2018, ma l'iter è proseguito; ultimo documento o atto del 18/12/2026: probabile slittamento, non ancora realizzato o in corso."
  },
  "esecuzione": null,
  "registro": null,
@@ -340,172 +351,151 @@
  "cronoprogramma": {
   "bars": [
    {
-    "name": "Durata complessiva delle lavorazioni",
-    "start": 0.03,
-    "end": 12.04,
+    "name": "Accantieramenti",
+    "start": 0.14,
+    "end": 1.0,
     "level": 0,
-    "summary": true
-   },
-   {
-    "name": "Tracciamento e picchettamento",
-    "start": 0.03,
-    "end": 3.04,
-    "level": 1,
     "summary": false
    },
    {
-    "name": "Scavi",
-    "start": 0.03,
-    "end": 3.04,
-    "level": 1,
+    "name": "Realizzazione ed adeguamento",
+    "start": 0.14,
+    "end": 6.03,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Montaggio monconi",
-    "start": 3.03,
-    "end": 6.04,
-    "level": 1,
+    "name": "strade, realizzazione piazzole",
+    "start": 0.14,
+    "end": 6.03,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Armatura e casseratura",
-    "start": 3.03,
-    "end": 6.04,
-    "level": 1,
+    "name": "Realizzazione fondazioni",
+    "start": 1.03,
+    "end": 6.92,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Getto cls di fondazione",
-    "start": 6.03,
-    "end": 9.04,
-    "level": 1,
+    "name": "Realizzazione cavidotti MT ed AT e",
+    "start": 1.91,
+    "end": 7.81,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Reinterri",
-    "start": 9.03,
-    "end": 12.04,
-    "level": 1,
+    "name": "ripristino",
+    "start": 1.91,
+    "end": 7.81,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Montaggio I tronco a terra",
-    "start": 6.03,
-    "end": 9.04,
-    "level": 1,
+    "name": "Realizzazione sottostazione",
+    "start": 1.03,
+    "end": 9.88,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Montaggio II tronco a terra",
-    "start": 6.03,
-    "end": 9.04,
-    "level": 1,
+    "name": "(opera civili ed elettriche)",
+    "start": 1.03,
+    "end": 9.88,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Riporto in quota I tronco",
-    "start": 6.03,
-    "end": 9.04,
-    "level": 1,
+    "name": "Trasporto e Montaggio Aerogeneratori",
+    "start": 6.05,
+    "end": 12.39,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Riporto in quota II tronco",
-    "start": 6.03,
-    "end": 9.04,
-    "level": 1,
+    "name": "Opere RTN",
+    "start": 6.94,
+    "end": 12.39,
+    "level": 0,
     "summary": false
    },
    {
-    "name": "Montaggio testa del palo e riporto in quota",
-    "start": 6.03,
-    "end": 9.04,
-    "level": 1,
-    "summary": false
-   },
-   {
-    "name": "Tesatura corda di guardia",
-    "start": 6.03,
-    "end": 9.04,
-    "level": 1,
-    "summary": false
-   },
-   {
-    "name": "Traslazione e tesatura conduttori",
-    "start": 6.03,
-    "end": 9.04,
-    "level": 1,
+    "name": "Ripristino, avviamento e collaudo",
+    "start": 11.22,
+    "end": 12.39,
+    "level": 0,
     "summary": false
    }
   ],
   "unit": "month",
-  "months": 12.04,
+  "months": 12.39,
   "source": {
-   "url": "https://va.mite.gov.it/File/Documento/616903",
-   "page": 2,
-   "document": "Integrazioni del 11/04/2022 - CRONOPROGRAMMA_DELLE_ATTIVITA_RACCORDI",
+   "url": "https://va.mite.gov.it/File/Documento/485902",
+   "page": 6,
+   "document": "Cronoprogramma",
    "excerpt": ""
   },
   "asse": {
    "titolo": null,
    "etichette": [
     {
-     "label": "1",
+     "label": "M1",
      "start": 0.0,
      "end": 1.0
     },
     {
-     "label": "2",
+     "label": "M2",
      "start": 1.0,
      "end": 2.0
     },
     {
-     "label": "3",
+     "label": "M3",
      "start": 2.0,
      "end": 3.0
     },
     {
-     "label": "4",
+     "label": "M4",
      "start": 3.0,
      "end": 4.0
     },
     {
-     "label": "5",
+     "label": "M5",
      "start": 4.0,
      "end": 5.0
     },
     {
-     "label": "6",
+     "label": "M6",
      "start": 5.0,
      "end": 6.0
     },
     {
-     "label": "7",
+     "label": "M7",
      "start": 6.0,
      "end": 7.0
     },
     {
-     "label": "8",
+     "label": "M8",
      "start": 7.0,
      "end": 8.0
     },
     {
-     "label": "9",
+     "label": "M9",
      "start": 8.0,
      "end": 9.0
     },
     {
-     "label": "10",
+     "label": "M10",
      "start": 9.0,
      "end": 10.0
     },
     {
-     "label": "11",
+     "label": "M11",
      "start": 10.0,
      "end": 11.0
     },
     {
-     "label": "12",
+     "label": "M12",
      "start": 11.0,
      "end": 12.0
     }
@@ -549,16 +539,16 @@
     "url": "https://va.mite.gov.it/File/Documento/616902"
    },
    {
-    "document": "Cronoprogramma",
-    "url": "https://va.mite.gov.it/File/Documento/485902"
+    "document": "Integrazioni del 11/04/2022 - CRONOPROGRAMMA_DELLE_ATTIVITA_RACCORDI",
+    "url": "https://va.mite.gov.it/File/Documento/616903"
    }
   ],
   "durate_fasi": [],
   "metodo": "diagramma vettoriale"
  },
  "documentazione": {
-  "documenti": 727,
-  "pagine": 4046,
+  "documenti": 732,
+  "pagine": 4102,
   "completa": true,
   "da_leggere": 0
  },
@@ -592,7 +582,7 @@
  "da_verificare": [
   {
    "label": "Stato del progetto",
-   "reason": "Avvio previsto il 14/02/2018, ma l'iter è proseguito; ultimo documento o atto del 19/10/2026: probabile slittamento, non ancora realizzato o in corso."
+   "reason": "Avvio previsto il 14/02/2018, ma l'iter è proseguito; ultimo documento o atto del 18/12/2026: probabile slittamento, non ancora realizzato o in corso."
   },
   {
    "label": "Durata cantiere",
@@ -600,7 +590,7 @@
   },
   {
    "label": "Recapiti",
-   "reason": "279 recapiti non attribuibili a un soggetto preciso: non mostrati"
+   "reason": "281 recapiti non attribuibili a un soggetto preciso: non mostrati"
   }
  ],
  "avvertenza": "Dati estratti automaticamente dalla documentazione pubblica del procedimento: ogni valore rimanda a documento e pagina. I valori «da verificare» vanno controllati prima dell'uso."
